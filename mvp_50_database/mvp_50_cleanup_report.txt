@@ -1,0 +1,761 @@
+============================================================
+MVP 50 RECIPES — CLEANUP REPORT
+============================================================
+
+⚠️  ALL recipes start with is_published=false
+    Review each one and set is_published=true when ready.
+
+============================================================
+
+📝 Sabzavotli samsa (asosiy_taomlar)
+   ID: 157e6fbd-63fe-4033-addb-226696b1bda4
+   Ingredients: 17 | Instructions: 1
+   ❌ No image — needs a photo
+   ❌ Instructions are a USER COMMENT, not real steps — MUST REWRITE
+   ⚠️  No amount for: sabzavotli samsa
+   ⚠️  No amount for: har bir rangli qo'ng'iroq qalampiridan 1 dona
+   ⚠️  No amount for: tuz va qalampir
+   ⚠️  No amount for: sitrus va koriander
+   ⚠️  No amount for: samsa
+
+📝 Dolma sho'rpa yoki to'ldirilgan bulg'or qalampiri qo'shilgan o'zbek sho'rvasi (asosiy_taomlar)
+   ID: 6097885b-77b9-453d-a92c-d74004534bd8
+   Ingredients: 20 | Instructions: 9
+   ❌ No cooking time
+   ❌ No servings count
+   ⚠️  No amount for: yog'li dum yog'i
+   ⚠️  No amount for: katta piyoz
+   ⚠️  No amount for: to'la choy qoshiq
+   ⚠️  No amount for: go'shtga qo'shishdan oldin qora qalampir no'xatlarini maydalang yoki maydalang
+   ⚠️  No amount for: zira urug'ini go'shtga qo'shishdan oldin uni maydalang
+   ⚠️  No amount for: go'shtga qo'shishdan oldin korianderni maydalang yoki tayyor kukundan foydalaning
+   ⚠️  No amount for: kashnich
+   ⚠️  No amount for: ukrop
+   ⚠️  No amount for: rayhon/rayon
+   ⚠️  No amount for: pulpani olib tashlangandan keyin qo'y suyaklari
+   ⚠️  No amount for: katta bulg'or qalampiri
+   ⚠️  No amount for: o'rta kattalikdagi sabzi
+   ⚠️  No amount for: sarimsoq chinnigullari soni qo'ng'iroq qalampirlari soniga teng
+   ⚠️  No amount for: gilos pomidorlari
+   ⚠️  No amount for: tomat pastasi, to'ldirilgan choy qoshiq
+   ⚠️  No amount for: dungan qalampiri
+   ⚠️  No amount for: qozoningiz hajmiga qarab, siz biroz ko'proq suv ishlatishingiz mumkin.
+   ⚠️  No amount for: tuzlangan
+
+📝 Dimlama (asosiy_taomlar)
+   ID: 62334592-21df-4e90-8512-eec5137ac37f
+   Ingredients: 19 | Instructions: 1
+   ❌ No image — needs a photo
+   ⚠️  Only 1 instruction step — likely needs expansion
+   ⚠️  No amount for: dimlama
+   ⚠️  No amount for: 5-6 ta kichik bulg'or qalampiri
+   ⚠️  No amount for: 200-250 millilitr suv
+   ⚠️  No amount for: tuz va qalampir
+   ⚠️  No amount for: koreyscha uslubdagi baqlajon
+
+📝 Video retsepti: samsa "Parmuda" (asosiy_taomlar)
+   ID: 4194ca90-5a05-4fcb-9222-d9ca01bbe6fa
+   Ingredients: 17 | Instructions: 1
+   ❌ No image — needs a photo
+   ❌ No cooking time
+   ⚠️  Only 1 instruction step — likely needs expansion
+   ⚠️  No amount for: tuz va qalampir
+   ⚠️  No amount for: sitrus va koriander
+   ⚠️  No amount for: go'shtli pishirilgan mahsulotlar
+   ⚠️  No amount for: samsa
+   ⚠️  No amount for: go'shtli samsa
+   ⚠️  No amount for: beze va yong'oqlar bilan qobiqli pechene
+
+📝 O'zbek tilida lagman yoki vazhu (asosiy_taomlar)
+   ID: c4b68d75-6519-413a-a16d-bc9e3a651bfe
+   Ingredients: 19 | Instructions: 9
+   ❌ No cooking time
+   ❌ No servings count
+   ⚠️  No amount for: mol go'shti eng yumshoq va eng qimmat qismidir; siz ko'proq narsani olishingiz mumkin
+   ⚠️  No amount for: sariq piyoz
+   ⚠️  No amount for: sarimsoq
+   ⚠️  No amount for: tomat pastasi - to'liq darajadagi qoshiqlar va biroz ko'proq
+   ⚠️  No amount for: o'simlik yog'i, iloji bo'lsa ko'proq
+   ⚠️  No amount for: tayyor lagman
+   ⚠️  No amount for: tuz
+   ⚠️  No amount for: qora qalampir no'xatlari
+   ⚠️  No amount for: zira
+   ⚠️  No amount for: kashnich
+   ⚠️  No amount for: toshkentcha lagman yoki "vajdu" tayyor. yoqimli ishtaha!
+
+📝 Bosqichma-bosqich retsept: qovurilgan chuchvara (asosiy_taomlar)
+   ID: 966a178b-9a40-404e-a9a5-4e6a054815b2
+   Ingredients: 15 | Instructions: 0
+   ❌ No image — needs a photo
+   ❌ No cooking time
+   ❌ No instructions at all
+   ⚠️  No amount for: xamir: 400 gramm un, 170 millilitr iliq suv, 1 ta tuxum, 1 choy qoshiq tuz, 2 osh qoshiq o'simlik yog'i, nachinka: 400 gramm qiyma, 2 ta piyoz, , tuz, , qora achchiq qalampir, , qovurish yog'i.
+   ⚠️  No amount for: nachinka: 400 gramm qiyma, 2 ta piyoz, tuz, qora ziravorlar va qovurish uchun o'simlik yog'i.
+   ⚠️  No amount for: tatib ko'rish uchun
+   ⚠️  No amount for: qora allspice ta'miga ko'ra
+   ⚠️  No amount for: o'simlik yog'ini qovurish uchun
+   ⚠️  No amount for: go'sht
+   ⚠️  No amount for: xamir
+   ⚠️  No amount for: go'sht "konvertlari"
+
+📝 Mastava in Uzbek (asosiy_taomlar)
+   ID: eab9eec3-c5b5-4cb7-b1ad-3546dfa9cd59
+   Ingredients: 16 | Instructions: 2
+   ❌ No servings count
+   ⚠️  No amount for: mol go'shti yoki qo'y go'shti, suyaksiz
+   ⚠️  No amount for: guruch
+   ⚠️  No amount for: piyoz
+   ⚠️  No amount for: sabzi
+   ⚠️  No amount for: kartoshka
+   ⚠️  No amount for: bolgar qalampiri
+   ⚠️  No amount for: pomidorlar
+   ⚠️  No amount for: tomat pastasi
+   ⚠️  No amount for: o'simlik yog'i
+   ⚠️  No amount for: tuz
+   ⚠️  No amount for: qora qalampir no'xatlari
+   ⚠️  No amount for: zira
+   ⚠️  No amount for: kashnich urug'lari
+   ⚠️  No amount for: kashnich
+   ⚠️  No amount for: rayhon
+   ⚠️  No amount for: suv
+
+📝 Bosqichma-bosqich fotosurat retsepti: pechda katlama (asosiy_taomlar)
+   ID: bc17da53-0124-4cf0-bdbb-d4b70a47ccfb
+   Ingredients: 13 | Instructions: 0
+   ❌ No image — needs a photo
+   ❌ No cooking time
+   ❌ No servings count
+   ❌ No instructions at all
+   ⚠️  No amount for: non
+   ⚠️  No amount for: pechda
+   ⚠️  No amount for: video
+   ⚠️  No amount for: mazali
+   ⚠️  No amount for: katlama
+   ⚠️  No amount for: qo'ziqorinli qaymoqli sho'rva
+
+📝 O'zbek mastavasini qanday pishirish kerak (asosiy_taomlar)
+   ID: eccac2cd-b5d9-434a-87ac-49ebdc6feb15
+   Ingredients: 16 | Instructions: 13
+   ❌ No cooking time
+   ❌ No servings count
+
+📝 Katlama (asosiy_taomlar)
+   ID: 7ed16d87-322a-4911-9ab6-d3235633c764
+   Ingredients: 9 | Instructions: 0
+   ❌ No image — needs a photo
+   ❌ No cooking time
+   ❌ No instructions at all
+   ⚠️  No amount for: katlama
+   ⚠️  No amount for: qattiq xamir uchun 200 gramm margarin
+   ⚠️  No amount for: qovurish uchun o'simlik yog'i
+   ⚠️  No amount for: baqlajon ikrasi
+
+📝 Yengil mastava köfte bilan (asosiy_taomlar)
+   ID: 6eb90df9-c9fd-48f9-a4ed-b4a954053096
+   Ingredients: 13 | Instructions: 7
+   ❌ No servings count
+   ⚠️  No amount for: o'rta kattalikdagi piyoz
+   ⚠️  No amount for: o'rtacha kattalikdagi sabzi
+   ⚠️  No amount for: katta bulg'or qalampiri
+   ⚠️  No amount for: o'rtacha kattalikdagi pomidorlar, uchta o'rniga 2 ta pomidor olishingiz mumkin
+   ⚠️  No amount for: kichik kartoshka, jami taxminan 200 g olishingiz kerak
+   ⚠️  No amount for: guruchni osh qoshiqda o'lchash mumkin - sho'rva uchun sizga 4 osh qoshiq guruch kerak bo'ladi
+   ⚠️  No amount for: istalaurus varag'i
+   ⚠️  No amount for: köfte uchun tuz
+   ⚠️  No amount for: sho'rva uchun tuz, bir osh qoshiqdan biroz kamroq olish yaxshidir
+   ⚠️  No amount for: suv
+   ⚠️  No amount for: kashnich
+   ⚠️  No amount for: ukrop
+   ⚠️  No amount for: smetana yoki katik
+
+📝 Olma bilan qo'y go'shti sho'rva (qo'y go'shti sho'rva) (asosiy_taomlar)
+   ID: 2fa09dfa-9020-4876-9de8-a576624c9015
+   Ingredients: 13 | Instructions: 15
+   ❌ No cooking time
+   ❌ No servings count
+   ⚠️  No amount for: menda qo'zining old oyog'ining bir qismi bor edi.
+   ⚠️  No amount for: yog'li dum yog'i yoki postdumba - yog'li dum qobig'i; men uni yog'li dum yog'i bilan pishirdim
+   ⚠️  No amount for: kartoshka
+   ⚠️  No amount for: pomidorlar
+   ⚠️  No amount for: lampochkalar
+   ⚠️  No amount for: nordon olma
+   ⚠️  No amount for: dafna yaprog'i
+   ⚠️  No amount for: suv
+
+📝 Qo'zi Rogan josh (asosiy_taomlar)
+   ID: 3ca3e011-5537-41bf-970e-16a1d65051c6
+   Ingredients: 14 | Instructions: 3
+   ❌ No cooking time
+   ❌ No servings count
+   ⚠️  No amount for: piyoz
+   ⚠️  No amount for: kungaboqar yog'i
+   ⚠️  No amount for: sarimsoq
+   ⚠️  No amount for: zanjabil
+   ⚠️  No amount for: madras pastasi
+   ⚠️  No amount for: paprika
+   ⚠️  No amount for: dolchin tayoqchasi
+   ⚠️  No amount for: kardamom
+   ⚠️  No amount for: chinnigullar
+   ⚠️  No amount for: dafna yaprog'i
+   ⚠️  No amount for: pomidor pyuresi
+   ⚠️  No amount for: qo'zichoq
+   ⚠️  No amount for: yunon yogurti
+   ⚠️  No amount for: koriander
+
+📝 Qo'y palovi (palov) (asosiy_taomlar)
+   ID: 3393657b-f332-4ffd-b3aa-cd5ff0d2c6f1
+   Ingredients: 10 | Instructions: 5
+   ❌ No cooking time
+   ❌ No servings count
+   ⚠️  No amount for: qo'zichoq
+   ⚠️  No amount for: olxo'ri
+   ⚠️  No amount for: limon sharbati
+   ⚠️  No amount for: sariyog'
+   ⚠️  No amount for: piyoz
+   ⚠️  No amount for: sarimsoq
+   ⚠️  No amount for: sabzavotli bulon
+   ⚠️  No amount for: guruch
+   ⚠️  No amount for: za'faron
+   ⚠️  No amount for: petrushka
+
+📝 Tovuqli o'zbek palovi (asosiy_taomlar)
+   ID: 120ac4a7-797c-4624-84fb-6d3461739038
+   Ingredients: 9 | Instructions: 6
+   ❌ No cooking time
+   ❌ No servings count
+   ⚠️  No amount for: og'irligi 1 kg dan ortiq tovuq
+   ⚠️  No amount for: guruch yoki palov tayyorlash uchun foydalanadigan boshqa
+   ⚠️  No amount for: vaqtni tejash uchun siz oldindan kesilgan sabzi paketini sotib olishingiz mumkin.
+   ⚠️  No amount for: piyoz
+   ⚠️  No amount for: o'simlik yog'i, ehtimol biroz kamroq
+   ⚠️  No amount for: zira
+   ⚠️  No amount for: qora qalampir
+
+📝 O'zbekistonda Palov indeksi paydo bo'ldi. (asosiy_taomlar)
+   ID: 38bca5e8-6902-46dc-8090-21f0b44edcee
+   Ingredients: 9 | Instructions: 7
+   ❌ No cooking time
+   ❌ No servings count
+   ⚠️  No amount for: o'simlik yog'i
+   ⚠️  No amount for: piyoz
+   ⚠️  No amount for: mol go'shti
+   ⚠️  No amount for: sabzi
+   ⚠️  No amount for: guruch
+   ⚠️  No amount for: no'xat
+   ⚠️  No amount for: mayiz
+   ⚠️  No amount for: ziravorlar
+   ⚠️  No amount for: tuz
+
+📝 Osh (Palov) (asosiy_taomlar)
+   ID: 962dce29-1bad-41fc-b45c-e27e86d0eb1c
+   Ingredients: 0 | Instructions: 0
+   ❌ No image — needs a photo
+   ❌ No cooking time
+   ❌ No servings count
+   ⚠️  Only 0 ingredients — likely bad scrape
+   ❌ No instructions at all
+
+📝 Lag'mon (asosiy_taomlar)
+   ID: fd23a881-65c6-42b7-9951-3da27f62a3b8
+   Ingredients: 0 | Instructions: 0
+   ❌ No image — needs a photo
+   ❌ No cooking time
+   ❌ No servings count
+   ⚠️  Only 0 ingredients — likely bad scrape
+   ❌ No instructions at all
+
+📝 Koshari (asosiy_taomlar)
+   ID: 51f9f309-7c88-4ae5-8d52-14e8befe51eb
+   Ingredients: 8 | Instructions: 7
+   ❌ No cooking time
+   ❌ No servings count
+   ⚠️  No amount for: jigarrang yasmiq
+   ⚠️  No amount for: guruch
+   ⚠️  No amount for: koriander
+   ⚠️  No amount for: makaron
+   ⚠️  No amount for: no'xat
+   ⚠️  No amount for: piyoz
+   ⚠️  No amount for: tuz
+   ⚠️  No amount for: o'simlik yog'i
+
+📝 Somsa (asosiy_taomlar)
+   ID: 152258ff-9398-454f-adc0-b2a55e949dd9
+   Ingredients: 0 | Instructions: 0
+   ❌ No image — needs a photo
+   ❌ No cooking time
+   ❌ No servings count
+   ⚠️  Only 0 ingredients — likely bad scrape
+   ❌ No instructions at all
+
+📝 Shurpa (asosiy_taomlar)
+   ID: 93a39b38-cd85-4008-bf72-06210d9b601b
+   Ingredients: 0 | Instructions: 0
+   ❌ No image — needs a photo
+   ❌ No cooking time
+   ❌ No servings count
+   ⚠️  Only 0 ingredients — likely bad scrape
+   ❌ No instructions at all
+
+📝 Manti (asosiy_taomlar)
+   ID: c82ce177-046f-4b65-9ca0-cb3716371926
+   Ingredients: 0 | Instructions: 0
+   ❌ No image — needs a photo
+   ❌ No cooking time
+   ❌ No servings count
+   ⚠️  Only 0 ingredients — likely bad scrape
+   ❌ No instructions at all
+
+📝 Shirinliklar (shirinliklar)
+   ID: 9a289eaf-6c68-41f6-b0e2-608e66bafd07
+   Ingredients: 2 | Instructions: 0
+   ❌ No image — needs a photo
+   ❌ No cooking time
+   ❌ No servings count
+   ⚠️  Only 2 ingredients — likely bad scrape
+   ❌ No instructions at all
+   ⚠️  No amount for: qovoq ikrasi "do'kondagi kabi"
+   ⚠️  No amount for: chia urug'i pudingining 4 xil varianti
+
+📝 Battenberg keki (shirinliklar)
+   ID: 4cf05d9d-688f-4b7e-b6c3-f4a66ffbef80
+   Ingredients: 12 | Instructions: 6
+   ❌ No cooking time
+   ❌ No servings count
+   ⚠️  No amount for: sariyog'
+   ⚠️  No amount for: kaster shakar
+   ⚠️  No amount for: o'z-o'zidan ko'tariladigan un
+   ⚠️  No amount for: bodomlar
+   ⚠️  No amount for: pishiriq kukuni
+   ⚠️  No amount for: tuxumlar
+   ⚠️  No amount for: vanil ekstrakti
+   ⚠️  No amount for: bodom ekstrakti
+   ⚠️  No amount for: pushti rangli oziq-ovqat bo'yoqlari
+   ⚠️  No amount for: o'rik
+   ⚠️  No amount for: marzipan
+   ⚠️  No amount for: shakar kukuni
+
+📝 Dziriat (Jazoir bodomli piroglari) (shirinliklar)
+   ID: dc758c67-c0bd-4207-aace-53ae5362fcc8
+   Ingredients: 14 | Instructions: 6
+   ❌ No cooking time
+   ❌ No servings count
+   ⚠️  No amount for: shakar
+   ⚠️  No amount for: suv
+   ⚠️  No amount for: limon sharbati
+   ⚠️  No amount for: apelsin gulli suv
+   ⚠️  No amount for: barcha maqsadli un
+   ⚠️  No amount for: o'simlik yog'i
+   ⚠️  No amount for: tuxum
+   ⚠️  No amount for: tuz
+   ⚠️  No amount for: bodomlar
+   ⚠️  No amount for: pishiriq kukuni
+   ⚠️  No amount for: vanil
+   ⚠️  No amount for: limon
+   ⚠️  No amount for: makkajo'xori kraxmali
+   ⚠️  No amount for: qarag'ay yong'oqlari
+
+📝 Polsha ponchiklari (Pączki) (shirinliklar)
+   ID: 0d077d78-5ea5-474e-be90-1d0a20f79d2f
+   Ingredients: 16 | Instructions: 12
+   ❌ No cooking time
+   ❌ No servings count
+   ⚠️  No amount for: xamirturush
+   ⚠️  No amount for: kaster shakar
+   ⚠️  No amount for: un
+   ⚠️  No amount for: sut
+   ⚠️  No amount for: tuxum sarig'i
+   ⚠️  No amount for: shakar
+   ⚠️  No amount for: vanil ekstrakti
+   ⚠️  No amount for: ikki karra krem
+   ⚠️  No amount for: sariyog'
+   ⚠️  No amount for: jam
+   ⚠️  No amount for: maydalangan bodom
+   ⚠️  No amount for: yog '
+   ⚠️  No amount for: shakar kukuni
+   ⚠️  No amount for: limon
+   ⚠️  No amount for: bodom mohiyati
+   ⚠️  No amount for: bodomlar
+
+📝 Kvæfjord torti "Verdens Beste" (dunyodagi eng yaxshi tort) (shirinliklar)
+   ID: e19d7c07-cde5-4d98-a178-291ca9b6923c
+   Ingredients: 12 | Instructions: 31
+   ❌ No cooking time
+   ❌ No servings count
+   ⚠️  No amount for: tuxum sarig'i
+   ⚠️  No amount for: makkajo'xori kraxmali
+   ⚠️  No amount for: granüle qilingan shakar
+   ⚠️  No amount for: qalin krem
+   ⚠️  No amount for: sut
+   ⚠️  No amount for: vanil podasi
+   ⚠️  No amount for: sariyog'
+   ⚠️  No amount for: un
+   ⚠️  No amount for: pishiriq kukuni
+   ⚠️  No amount for: tuxum oqi
+   ⚠️  No amount for: bodomlar
+   ⚠️  No amount for: ko'pirtiruvchi krem
+
+📝 Yamayka shirin kartoshka pudingi (asosiy_taomlar)
+   ID: f0655b13-0812-4661-998b-8380ed99d0e5
+   Ingredients: 11 | Instructions: 4
+   ❌ No cooking time
+   ❌ No servings count
+   ⚠️  No amount for: shirin kartoshka
+   ⚠️  No amount for: hindiston yong'og'i suti
+   ⚠️  No amount for: jigarrang shakar
+   ⚠️  No amount for: barcha maqsadli un
+   ⚠️  No amount for: vanil ekstrakti
+   ⚠️  No amount for: allspice
+   ⚠️  No amount for: maydalangan dolchin
+   ⚠️  No amount for: maydalangan muskat yong'og'i
+   ⚠️  No amount for: maydalangan zanjabil
+   ⚠️  No amount for: tuz
+   ⚠️  No amount for: mayiz
+
+📝 Yopishqoq Toffee Puding Ultimate (shirinliklar)
+   ID: bf978e4d-e9d5-4a53-aa0d-5a34caf41ed2
+   Ingredients: 13 | Instructions: 5
+   ❌ No cooking time
+   ❌ No servings count
+   ⚠️  No amount for: medjoul sanalari
+   ⚠️  No amount for: suv
+   ⚠️  No amount for: vanil ekstrakti
+   ⚠️  No amount for: o'z-o'zidan ko'tariladigan un
+   ⚠️  No amount for: soda bikarbonati
+   ⚠️  No amount for: tuxum
+   ⚠️  No amount for: sariyog'
+   ⚠️  No amount for: demerara shakari
+   ⚠️  No amount for: qora shaxta
+   ⚠️  No amount for: sut
+   ⚠️  No amount for: muzqaymoq
+   ⚠️  No amount for: muskovado shakari
+   ⚠️  No amount for: qo'shaloq krem
+
+📝 Uzun bo'yli Skoleboller (shirinliklar)
+   ID: 41c5a2b6-3cbe-4861-a4f9-07ae93e6e7d5
+   Ingredients: 13 | Instructions: 8
+   ❌ No cooking time
+   ❌ No servings count
+   ⚠️  No amount for: sut
+   ⚠️  No amount for: tez tayyorlanadigan xamirturush
+   ⚠️  No amount for: granüle qilingan shakar
+   ⚠️  No amount for: kardamom
+   ⚠️  No amount for: vanil ekstrakti
+   ⚠️  No amount for: un
+   ⚠️  No amount for: sariyog'
+   ⚠️  No amount for: tuxum sarig'i
+   ⚠️  No amount for: makkajo'xori kraxmali
+   ⚠️  No amount for: vanil podasi
+   ⚠️  No amount for: shakar kukuni
+   ⚠️  No amount for: suv
+   ⚠️  No amount for: maydalangan kokos
+
+📝 Ziravorli yong'oqlar, rikotta va shokoladli baklava (shirinliklar)
+   ID: 9debabfb-9540-413d-9ad2-097b399aba2e
+   Ingredients: 14 | Instructions: 10
+   ❌ No cooking time
+   ❌ No servings count
+   ⚠️  No amount for: shakar
+   ⚠️  No amount for: limon sharbati
+   ⚠️  No amount for: yong'oqlar
+   ⚠️  No amount for: pekan yong'oqlari
+   ⚠️  No amount for: bodomlar
+   ⚠️  No amount for: maydalangan dolchin
+   ⚠️  No amount for: maydalangan kardom
+   ⚠️  No amount for: rikotta
+   ⚠️  No amount for: limon
+   ⚠️  No amount for: to'q sariq
+   ⚠️  No amount for: vanil loviya pastasi
+   ⚠️  No amount for: tuzsiz sariyog'
+   ⚠️  No amount for: filo xamir ovqatlari
+   ⚠️  No amount for: maydalangan pista
+
+📝 Dolchinli nonlar (shirinliklar)
+   ID: acfd5428-8bca-48c9-b763-2c89992b93b0
+   Ingredients: 11 | Instructions: 13
+   ❌ No cooking time
+   ❌ No servings count
+   ⚠️  No amount for: tuzsiz sariyog'
+   ⚠️  No amount for: sut
+   ⚠️  No amount for: tuz
+   ⚠️  No amount for: un
+   ⚠️  No amount for: kuchli oq un
+   ⚠️  No amount for: tez ta'sir qiluvchi xamirturush
+   ⚠️  No amount for: kardamom
+   ⚠️  No amount for: kaster shakar
+   ⚠️  No amount for: tuxum
+   ⚠️  No amount for: zaytun moyi
+   ⚠️  No amount for: dolchin
+
+📝 Dandi keki (shirinliklar)
+   ID: 0d4d8fc5-bc7a-4be4-8287-9e46fe297cd9
+   Ingredients: 13 | Instructions: 8
+   ❌ No cooking time
+   ❌ No servings count
+   ⚠️  No amount for: bodomlar
+   ⚠️  No amount for: sariyog'
+   ⚠️  No amount for: muscovado shakari
+   ⚠️  No amount for: to'q sariq
+   ⚠️  No amount for: o'rik murabbosi
+   ⚠️  No amount for: oddiy un
+   ⚠️  No amount for: pishiriq kukuni
+   ⚠️  No amount for: tuxumlar
+   ⚠️  No amount for: maydalangan bodom
+   ⚠️  No amount for: sut
+   ⚠️  No amount for: quritilgan mevalar
+   ⚠️  No amount for: glace cherry
+   ⚠️  No amount for: kaster shakar
+
+📝 Lamingtons (shirinliklar)
+   ID: f90f6c65-f995-4eab-bd22-d225267b8b12
+   Ingredients: 12 | Instructions: 12
+   ❌ No cooking time
+   ❌ No servings count
+   ⚠️  No amount for: tuzlangan sariyog'
+   ⚠️  No amount for: oltin shakar
+   ⚠️  No amount for: tuxum
+   ⚠️  No amount for: o'z-o'zidan ko'tariladigan un
+   ⚠️  No amount for: sut
+   ⚠️  No amount for: tuz
+   ⚠️  No amount for: ikki karra krem
+   ⚠️  No amount for: shakar kukuni
+   ⚠️  No amount for: malinali murabbo
+   ⚠️  No amount for: quritilgan kokos
+   ⚠️  No amount for: tuzsiz sariyog'
+   ⚠️  No amount for: kakao kukuni
+
+📝 Piernik (Polsha zanjabilli noni) (shirinliklar)
+   ID: 2a057b8b-e92a-4f4a-b019-d8444076c522
+   Ingredients: 13 | Instructions: 5
+   ❌ No cooking time
+   ❌ No servings count
+   ⚠️  No amount for: tuzsiz sariyog'
+   ⚠️  No amount for: shaffof asal
+   ⚠️  No amount for: jigarrang shakar
+   ⚠️  No amount for: o'z-o'zidan ko'tariladigan un
+   ⚠️  No amount for: maydalangan zanjabil
+   ⚠️  No amount for: maydalangan dolchin
+   ⚠️  No amount for: maydalangan chinnigul
+   ⚠️  No amount for: maydalangan muskat yong'og'i
+   ⚠️  No amount for: qalapmir
+   ⚠️  No amount for: tuxum
+   ⚠️  No amount for: olxo'ri murabbosi
+   ⚠️  No amount for: ikki karra krem
+   ⚠️  No amount for: qora shokolad
+
+📝 Qulupnayli ravachli pirog (shirinliklar)
+   ID: acdd36fc-e594-4938-a7b6-4c20eb5bfcda
+   Ingredients: 12 | Instructions: 11
+   ❌ No cooking time
+   ❌ No servings count
+   ⚠️  No amount for: un
+   ⚠️  No amount for: tuz
+   ⚠️  No amount for: shakar
+   ⚠️  No amount for: sariyog'
+   ⚠️  No amount for: suv
+   ⚠️  No amount for: ravand
+   ⚠️  No amount for: qulupnay
+   ⚠️  No amount for: makkajo'xori kraxmali
+   ⚠️  No amount for: dolchin
+   ⚠️  No amount for: limon sharbati
+   ⚠️  No amount for: tuzsiz sariyog'
+   ⚠️  No amount for: sut
+
+📝 Krispy Kreme Donut (shirinliklar)
+   ID: 7684c2a6-1a08-40bf-b0d7-0058b6d1f1f6
+   Ingredients: 12 | Instructions: 4
+   ❌ No cooking time
+   ❌ No servings count
+   ⚠️  No amount for: xamirturush
+   ⚠️  No amount for: suv
+   ⚠️  No amount for: shakar
+   ⚠️  No amount for: tuz
+   ⚠️  No amount for: tuxumlar
+   ⚠️  No amount for: qisqartirish
+   ⚠️  No amount for: un
+   ⚠️  No amount for: kanola yog'i
+   ⚠️  No amount for: sut
+   ⚠️  No amount for: vanil
+   ⚠️  No amount for: qaynayotgan suv
+   ⚠️  No amount for: sariyog'
+
+📝 Sho'rvalar (asosiy_taomlar)
+   ID: 7b1a9f7a-6623-48ab-9853-539990a83994
+   Ingredients: 3 | Instructions: 0
+   ❌ No image — needs a photo
+   ❌ No cooking time
+   ❌ No servings count
+   ❌ No instructions at all
+   ⚠️  No amount for: muzqaymoq
+   ⚠️  No amount for: qovoq ikrasi "do'kondagi kabi"
+   ⚠️  No amount for: chia urug'i pudingining 4 xil varianti
+
+📝 "Chalop" sovuq sho'rva (asosiy_taomlar)
+   ID: 48b163c0-8c2a-4f87-a9ba-b11413c2c042
+   Ingredients: 11 | Instructions: 1
+   ❌ No image — needs a photo
+   ⚠️  Only 1 instruction step — likely needs expansion
+   ⚠️  No amount for: "chalop" sovuq sho'rva
+   ⚠️  No amount for: turp dastasi
+   ⚠️  No amount for: 150-200 gramm qaynatilgan tovuq filesi
+   ⚠️  No amount for: bir nechta yashil piyoz novdalari
+   ⚠️  No amount for: bir nechta yashil reyhan novdalari
+
+📝 O'zbekcha mashhurda (rasmlar bilan bosqichma-bosqich retsept) (sho_rvalar)
+   ID: 5d598309-88c1-4b96-85f7-286d841d761f
+   Ingredients: 23 | Instructions: 6
+   ❌ No servings count
+   ⚠️  No amount for: suyakdagi qo'zichoq
+   ⚠️  No amount for: o'simlik yog'i
+   ⚠️  No amount for: katta piyoz
+   ⚠️  No amount for: o'rta kattalikdagi sabzi
+   ⚠️  No amount for: bolgar qalampiri
+   ⚠️  No amount for: pomidorlar
+   ⚠️  No amount for: katta kartoshka
+   ⚠️  No amount for: siz 7 osh qoshiqgacha mosh loviyasini iste'mol qilishingiz mumkin
+   ⚠️  No amount for: guruch
+   ⚠️  No amount for: zira
+   ⚠️  No amount for: kashnich
+   ⚠️  No amount for: zirk
+   ⚠️  No amount for: tuz
+   ⚠️  No amount for: qora qalampir
+   ⚠️  No amount for: ukrop
+   ⚠️  No amount for: rayhon/rayon
+   ⚠️  No amount for: yashil piyoz
+   ⚠️  No amount for: smetana yoki katik
+   ⚠️  No amount for: suv qozon hajmiga qarab kamroq yoki biroz ko'proq bo'lishi mumkin
+   ⚠️  No amount for: piyozni yuving, tozalang va halqalarga yoki choraklarga bo'ling.
+   ⚠️  No amount for: sabzilarni yuving, tozalang va 1 sm kubiklarga bo'ling.
+   ⚠️  No amount for: piyozni yog'ga soling va shaffof bo'lguncha qovuring.
+   ⚠️  No amount for: sabzini piyozga qo'shing va yana 4-5 daqiqa qovuring.
+
+📝 Mashhurda qaymoqli sho'rva (asosiy_taomlar)
+   ID: 5bf8fe03-93d2-4977-9a88-e676091e3046
+   Ingredients: 16 | Instructions: 0
+   ❌ No image — needs a photo
+   ❌ No cooking time
+   ❌ No instructions at all
+   ⚠️  No amount for: mashhurda qaymoqli sho'rva
+   ⚠️  No amount for: 3-4 chinnigullar sarimsoq
+   ⚠️  No amount for: tuz va qalampir
+   ⚠️  No amount for: kurta berish uchun
+   ⚠️  No amount for: qaymoqli sho'rva
+   ⚠️  No amount for: birinchi kurslar
+   ⚠️  No amount for: sho'rva
+
+📝 Nohut bilan o'zbekcha mohor sho'rva (asosiy_taomlar)
+   ID: 693a137e-9d35-4dc7-8ae2-5315b46ef609
+   Ingredients: 16 | Instructions: 6
+   ❌ No servings count
+   ⚠️  No amount for: qo'zichoq suyakda bo'lishi kerak
+   ⚠️  No amount for: haqiqiy sho'rva uchun oldindan eritilgan dum yog'idan foydalaning.
+   ⚠️  No amount for: piyoz
+   ⚠️  No amount for: sabzi
+   ⚠️  No amount for: qizil bulg'or qalampiridan foydalanish yaxshiroqdir.
+   ⚠️  No amount for: pomidorlar
+   ⚠️  No amount for: no'xat
+   ⚠️  No amount for: suv
+   ⚠️  No amount for: zira
+   ⚠️  No amount for: kashnich urug'lari
+   ⚠️  No amount for: kartoshka
+   ⚠️  No amount for: tuz
+   ⚠️  No amount for: ta'mga ko'ra qora qalampir no'xatlari
+
+📝 Yunoncha avgolemono sho'rvasi köfte va guruch bilan (asosiy_taomlar)
+   ID: 4c91e93e-a6e4-4dd4-824f-19dd8fc23d30
+   Ingredients: 9 | Instructions: 21
+   ❌ No cooking time
+   ❌ No servings count
+   ⚠️  No amount for: sarimsoq
+   ⚠️  No amount for: qayta ishlanmagan uzun donli guruch 90 ml, guruchni tekis osh qoshiqlarga solib ko'ring
+   ⚠️  No amount for: quritilgan oregano yoki kekik 5 ml, menda oregano bor edi
+   ⚠️  No amount for: sho'rvani tuzlang
+
+📝 Tovuq ko'krak sho'rva kartoshka va makaron bilan (asosiy_taomlar)
+   ID: 01186c36-c804-4a13-8063-2575b780de30
+   Ingredients: 12 | Instructions: 11
+   ❌ No cooking time
+   ❌ No servings count
+   ⚠️  No amount for: tovuq ko'kragi
+   ⚠️  No amount for: suv
+   ⚠️  No amount for: o'rta kattalikdagi lampochkalar
+   ⚠️  No amount for: o'rta kattalikdagi sabzi
+   ⚠️  No amount for: sariq bulg'or qalampiri
+   ⚠️  No amount for: o'rtacha kattalikdagi kartoshka, siz ko'proq olishingiz mumkin, bu hajmiga bog'liq
+   ⚠️  No amount for: yupqa ugra yoki kichik makaronni ko'proq olish mumkin
+   ⚠️  No amount for: yashil piyoz
+   ⚠️  No amount for: 1 osh qoshiq tuz
+   ⚠️  No amount for: 0,25 choy qoshiq qora murch
+
+📝 Kartoshka va makkajo'xori bilan Rim tovuq sho'rva (asosiy_taomlar)
+   ID: eedbe68d-2531-42a4-9cad-a25aa12725e6
+   Ingredients: 12 | Instructions: 6
+   ❌ No cooking time
+   ❌ No servings count
+   ⚠️  No amount for: taxminan 1,5 kg og'irlikdagi tovuq
+   ⚠️  No amount for: kichik yoki o'rta kattalikdagi sabzi
+   ⚠️  No amount for: piyoz
+   ⚠️  No amount for: kartoshka
+   ⚠️  No amount for: kashnich
+   ⚠️  No amount for: konservalangan shirin makkajo'xori
+   ⚠️  No amount for: dafna yaprog'i
+   ⚠️  No amount for: qora qalampir no'xatlari
+   ⚠️  No amount for: yangi siqilgan limon sharbati
+   ⚠️  No amount for: tuz
+   ⚠️  No amount for: ta'mga ko'ra yangi limon bo'laklari
+
+📝 Makkajo'xori sho'rva - o'zbekcha retsept (dumbul sho'rva) (asosiy_taomlar)
+   ID: 65e75fc6-6c31-411d-8c58-8d2907e54083
+   Ingredients: 11 | Instructions: 22
+   ❌ No cooking time
+   ❌ No servings count
+   ⚠️  No amount for: qo'y ko'kragi
+   ⚠️  No amount for: yog'li dum yog'i
+   ⚠️  No amount for: sutli-mumsimon pishgan makkajo'xori boshoqlari
+   ⚠️  No amount for: lampochkalar
+   ⚠️  No amount for: pomidorlar
+   ⚠️  No amount for: kartoshka
+   ⚠️  No amount for: dafna yaprog'i
+   ⚠️  No amount for: cilantro ko'katlari, yuvilgan, quritilgan va maydalangan
+   ⚠️  No amount for: qora qalampir
+   ⚠️  No amount for: suv
+
+📝 Piyova (o'zbek piyoz sho'rvasi) (asosiy_taomlar)
+   ID: 246fd356-3a49-466f-9281-03f6a5a7f3f1
+   Ingredients: 10 | Instructions: 9
+   ❌ No cooking time
+   ❌ No servings count
+   ⚠️  No amount for: piyoz
+   ⚠️  No amount for: qo'y go'shti
+   ⚠️  No amount for: yog'li dum yog'i
+   ⚠️  No amount for: pomidorlar
+   ⚠️  No amount for: dafna yaprog'i
+   ⚠️  No amount for: qizil achchiq yer qalampiri - juda achchiq bo'lmasligi uchun uni haddan oshirmang
+   ⚠️  No amount for: 1 osh qoshiq tuz
+   ⚠️  No amount for: suv
+
+📝 Zaytun moyi va limon sharbati qo'shilgan Marg'ilon turp salati (ichimliklar)
+   ID: 5879e961-7a81-46b9-9756-2653499336a6
+   Ingredients: 5 | Instructions: 1
+   ❌ No servings count
+   ⚠️  Only 1 instruction step — likely needs expansion
+   ⚠️  No amount for: marg'ilon turpi, tozalangan turpning og'irligi, taxminan 2 ta kichik turpga teng.
+   ⚠️  No amount for: tuz 3 chimdim, ya'ni 6-9 g
+   ⚠️  No amount for: zaytun moyi
+   ⚠️  No amount for: turpni yuving, po'stini tozalang va mayda qirg'ichdan o'tkazing.
+
+============================================================
+SUMMARY
+============================================================
+Total recipes: 48
+Missing instructions: 11
+Instructions are user comments (MUST REWRITE): 1
+Missing images: 15
+
+NEXT STEPS:
+1. Open mvp_50_recipes.json and review each recipe
+2. Rewrite instructions that are user comments
+3. Add missing images (take photos or find CC-licensed ones)
+4. Fill in missing cooking times and servings
+5. Review ingredient parsing — fix any wrong amount/unit splits
+6. Set is_published=true for each reviewed recipe
+7. Import into Supabase
