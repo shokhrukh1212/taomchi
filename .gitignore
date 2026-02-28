@@ -1,0 +1,32 @@
+# Flutter / Dart
+mbp/.dart_tool/
+mbp/.packages
+mbp/.pub-cache/
+mbp/.pub/
+mbp/build/
+mbp/.flutter-plugins
+mbp/.flutter-plugins-dependencies
+
+# Environment variables (contain secrets)
+.env
+!.env.template
+
+# Tools
+tools/.dart_tool/
+tools/.packages
+tools/.pub-cache/
+tools/.pub/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Temporary files
+*.swp
+*.swo
+*~
