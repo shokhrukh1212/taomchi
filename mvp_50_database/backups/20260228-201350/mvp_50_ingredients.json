@@ -1,0 +1,2011 @@
+[
+  {
+    "id": "0efab9d0-1284-46a7-b211-2737416f19f7",
+    "name_uz": "sabzavotli samsa",
+    "name_uz_cyr": "Сабзавотли самса",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "4e9af287-dc00-4be3-88aa-4ea8dae16741",
+    "name_uz": "un",
+    "name_uz_cyr": "500 грамм ун",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "728f1cd4-026f-4fed-9ffe-6bd92fdecc14",
+    "name_uz": "iliq suv",
+    "name_uz_cyr": "240 миллилитр илиқ сув",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "9c0f45c8-567b-4aaa-937a-39c420882c92",
+    "name_uz": "tuz",
+    "name_uz_cyr": "0,5 ош қошиқ туз",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "b4ee001d-a925-4666-9d0b-d68c1d3044ff",
+    "name_uz": "tuxum",
+    "name_uz_cyr": "1 та тухум",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "06ff9382-59ca-4026-8875-da5f69996318",
+    "name_uz": "margarin",
+    "name_uz_cyr": "100 грамм маргарин",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "237bd5d4-3f1e-4571-91fe-925b985a031f",
+    "name_uz": "har bir rangli qo'ng'iroq qalampiridan 1 dona",
+    "name_uz_cyr": "Ҳар бир рангли қўнгъироқ қалампиридан 1 дона",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "09e2521d-0661-4bea-96e2-cc42547a0e88",
+    "name_uz": "pomidor",
+    "name_uz_cyr": "200 грамм помидор",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "dc839140-ad45-485c-94a2-26146046e497",
+    "name_uz": "kartoshka",
+    "name_uz_cyr": "200 грамм картошка",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "afbcdbe6-0bab-4219-b99c-0e6a0bcd2892",
+    "name_uz": "piyoz",
+    "name_uz_cyr": "200 грамм пийоз",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "f2a50f77-2490-4017-b0a5-a4d3265d7cf2",
+    "name_uz": "sarimsoq",
+    "name_uz_cyr": "3 чиннигуллар саримсоқ",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "601a3839-6bdb-4f6c-a50c-27cc944da07b",
+    "name_uz": "tuz va qalampir",
+    "name_uz_cyr": "таъбга кўра туз ва қалампир",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "94357328-a5ae-4493-b171-2cf2682cceb7",
+    "name_uz": "sitrus va koriander",
+    "name_uz_cyr": "таъбга кўра: ситрус ва кориандер",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "d346276f-ac4f-4a37-8441-6cb3b8a93b80",
+    "name_uz": "o'simlik yog'i",
+    "name_uz_cyr": "3 ош қошиқ ўсимлик йоғи",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "1c607f15-0418-4ecc-9122-0ac4b763bc37",
+    "name_uz": "kunjut urug'i",
+    "name_uz_cyr": "кунжут уруғини сепиш учун",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "fb1f3628-9368-4ce4-931a-16e549390d13",
+    "name_uz": "samsa",
+    "name_uz_cyr": "самса",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "1b2ba596-85a1-4d68-bada-ccab5ada8b67",
+    "name_uz": "yog'li dum yog'i",
+    "name_uz_cyr": "йоғли дум йоғи",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "5934112d-bcc2-480e-819e-d421200e54a1",
+    "name_uz": "katta piyoz",
+    "name_uz_cyr": "катта пийоз",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "3532936e-65eb-4ef1-8607-ef8266f6ad58",
+    "name_uz": "to'la choy qoshiq",
+    "name_uz_cyr": "тўла чой қошиқ",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "5e4b21fd-0797-45d8-8d82-d6971913f069",
+    "name_uz": "go'shtga qo'shishdan oldin qora qalampir no'xatlarini maydalang yoki maydalang",
+    "name_uz_cyr": "гўштга қўшишдан олдин қора қалампир нўхатларини майдаланг йоки майдаланг",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "3dcd2106-43b9-41e0-80c5-83c0d1be2e57",
+    "name_uz": "zira urug'ini go'shtga qo'shishdan oldin uni maydalang",
+    "name_uz_cyr": "зира уруғини гўштга қўшишдан олдин уни майдаланг",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "2e3c284f-d844-4121-8792-015ac88dd40a",
+    "name_uz": "go'shtga qo'shishdan oldin korianderni maydalang yoki tayyor kukundan foydalaning",
+    "name_uz_cyr": "Гўштга қўшишдан олдин кориандерни майдаланг йоки таййор кукундан фойдаланинг",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "6d8fe3b8-6846-4c3b-8f37-4157add9871b",
+    "name_uz": "kashnich",
+    "name_uz_cyr": "кашнич (кўкатлар)",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "1f5a256e-19db-4394-a558-67b338007768",
+    "name_uz": "ukrop",
+    "name_uz_cyr": "укроп (кўкатлар)",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "7b66fa01-e1d6-4f8d-8bac-d72598195c19",
+    "name_uz": "rayhon/rayon",
+    "name_uz_cyr": "райҳон/район (кўкатлар)",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "81e0a596-fcc1-4f53-ae80-2ba242088af3",
+    "name_uz": "pulpani olib tashlangandan keyin qo'y suyaklari",
+    "name_uz_cyr": "пулпани олиб ташлангандан кейин қўй суйаклари (шўрвада ишлатилган қўй гўштининг умумий оғирлиги 1 кг)",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "cb49eeb5-1944-423a-ab8d-1d4bda7b7169",
+    "name_uz": "katta bulg'or qalampiri",
+    "name_uz_cyr": "катта булғор қалампири",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "1d7a357f-611f-44f7-8227-ef86071074c4",
+    "name_uz": "o'rta kattalikdagi sabzi",
+    "name_uz_cyr": "ўрта катталикдаги сабзи",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "2942773f-d7a0-4d3d-9e87-fbbfcd0ce6be",
+    "name_uz": "sarimsoq chinnigullari soni qo'ng'iroq qalampirlari soniga teng",
+    "name_uz_cyr": "Саримсоқ чиннигуллари сони қўнгъироқ қалампирлари сонига тенг",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "8f7d5b24-53ad-4862-a01b-02abd02dad16",
+    "name_uz": "gilos pomidorlari",
+    "name_uz_cyr": "гилос помидорлари",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "292bbdc4-c38d-478f-a441-a411807be029",
+    "name_uz": "tomat pastasi, to'ldirilgan choy qoshiq",
+    "name_uz_cyr": "томат пастаси, тўлдирилган чой қошиқ",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "eab94ed0-183e-4d87-a01a-d8a6f682640c",
+    "name_uz": "dungan qalampiri",
+    "name_uz_cyr": "Дунган қалампири",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "ddbcbf52-ccdc-400a-a8c5-8636673d69fa",
+    "name_uz": "sepish uchun kashnich",
+    "name_uz_cyr": "сепиш учун кашнич (кўкатлар)",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "47f67c5e-0657-4782-b0d1-e8b30bfe9930",
+    "name_uz": "sepish uchun arpabodiyon",
+    "name_uz_cyr": "сепиш учун арпабодийон (кўкатлар)",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "1ea9b930-1e3f-4799-8ff4-70d5ad598a30",
+    "name_uz": "qozoningiz hajmiga qarab, siz biroz ko'proq suv ishlatishingiz mumkin.",
+    "name_uz_cyr": "Қозонингиз ҳажмига қараб, сиз бироз кўпроқ сув ишлатишингиз мумкин.",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "36b15e26-36bb-4989-bfe4-b5963fa4acd5",
+    "name_uz": "tuzlangan",
+    "name_uz_cyr": "таъбга кўра тузланган",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "5f64e92d-6c82-4811-aa71-c082c2429631",
+    "name_uz": "dimlama",
+    "name_uz_cyr": "Димлама",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "faffa14e-00f5-408a-859d-464107344ca3",
+    "name_uz": "qo'y go'shti",
+    "name_uz_cyr": "1 килограмм қўй гўшти",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "73c18cda-ac67-4df5-8cad-7a2bbe49b593",
+    "name_uz": "sabzi",
+    "name_uz_cyr": "300 грамм сабзи",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "f856bb0d-898f-45ae-82ec-3d07e7347b04",
+    "name_uz": "ko'p rangli qo'ng'iroq qalampiri",
+    "name_uz_cyr": "300 грамм кўп рангли қўнгъироқ қалампири",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "005117a3-074b-4269-b2f9-6d6fa7126b85",
+    "name_uz": "kichik karam boshi",
+    "name_uz_cyr": "1 та кичик карам боши",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "2b51b083-a455-46d9-85f3-6a39c42eab8a",
+    "name_uz": "sholg'om",
+    "name_uz_cyr": "200 грамм шолғом",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "ff3757f8-cae7-42c0-9fc5-4c8cd0bfe4c9",
+    "name_uz": "boshoq pishirilgan makkajo'xori",
+    "name_uz_cyr": "1 бошоқ пиширилган маккажўхори",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "d84d3bff-bb0d-4ff8-b01b-03d014162706",
+    "name_uz": "bosh sarimsoq",
+    "name_uz_cyr": "1 бош саримсоқ",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "758b9398-fa65-4fa3-b346-bfcfb3dff991",
+    "name_uz": "5-6 ta kichik bulg'or qalampiri",
+    "name_uz_cyr": "5-6 та кичик булғор қалампири",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "6f7dfbb2-a8d2-40a4-b776-a2c3908dbfc7",
+    "name_uz": "qiyma go'sht",
+    "name_uz_cyr": "200 грамм қийма гўшт",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "84ecac72-05cd-4ba2-8ec0-ca204fce44ab",
+    "name_uz": "guruch",
+    "name_uz_cyr": "60 грамм гуруч",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "b82ad80a-0c8b-4a01-a44e-97d5a01400a6",
+    "name_uz": "200-250 millilitr suv",
+    "name_uz_cyr": "200-250 миллилитр сув",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "8e06050a-ee04-4a6d-8819-2db876502938",
+    "name_uz": "koreyscha uslubdagi baqlajon",
+    "name_uz_cyr": "Корейсча услубдаги бақлажон",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "2840febb-f6ae-449f-b337-aea26160b6d9",
+    "name_uz": "maselko margarin \"qatlamli xamir uchun\"",
+    "name_uz_cyr": "50 грамм Маселко маргарин \"қатламли хамир учун\"",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "de28443d-85ea-453b-90f9-7f9d290ddaee",
+    "name_uz": "qo'y go'shti yoki mol go'shti",
+    "name_uz_cyr": "500 грамм қўй гўшти йоки мол гўшти",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "f8e2830b-a4a6-4893-9a19-291ee30ff39d",
+    "name_uz": "soat",
+    "name_uz_cyr": "1 соат",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "f61d45de-f955-4599-a498-de19685a4740",
+    "name_uz": "go'shtli pishirilgan mahsulotlar",
+    "name_uz_cyr": "гўштли пиширилган маҳсулотлар",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "6ecf6f76-26b5-411c-9e7f-b25616570710",
+    "name_uz": "go'shtli samsa",
+    "name_uz_cyr": "гўштли самса",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "6dd98b8d-9d93-433c-af5d-fc3fd3a1616c",
+    "name_uz": "beze va yong'oqlar bilan qobiqli pechene",
+    "name_uz_cyr": "Безе ва йонгъоқлар билан қобиқли печене",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "1a305dee-defa-4b2f-8f77-28c516ae181f",
+    "name_uz": "mol go'shti eng yumshoq va eng qimmat qismidir; siz ko'proq narsani olishingiz mumkin",
+    "name_uz_cyr": "Мол гўшти енг йумшоқ ва енг қиммат қисмидир; сиз кўпроқ нарсани олишингиз мумкин",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "746edfd8-0028-44ba-878b-fd8b80b283d9",
+    "name_uz": "sariq piyoz",
+    "name_uz_cyr": "сариқ пийоз",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "35afe828-0f33-45be-90c2-4cfc2f80fe20",
+    "name_uz": "sabzi, katta bo'lsa, kamroq bo'lishi mumkin",
+    "name_uz_cyr": "3 та сабзи, катта бўлса, камроқ бўлиши мумкин",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "252fef0b-4cda-4e7a-8b74-b3b3fe56b5c8",
+    "name_uz": "bulg'or qalampiri",
+    "name_uz_cyr": "2 та булғор қалампири",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "60bac19a-ba94-4898-aab9-bcaa26f0b540",
+    "name_uz": "tomat pastasi - to'liq darajadagi qoshiqlar va biroz ko'proq",
+    "name_uz_cyr": "томат пастаси - тўлиқ даражадаги қошиқлар ва бироз кўпроқ",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "2da44cf3-b447-4a82-bb0e-2a19a5eb14c7",
+    "name_uz": "o'simlik yog'i, iloji bo'lsa ko'proq",
+    "name_uz_cyr": "ўсимлик йоғи, иложи бўлса кўпроқ",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "f118fcb5-9810-4a75-90ea-809697a339a4",
+    "name_uz": "tayyor lagman",
+    "name_uz_cyr": "таййор лагман",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "d1033604-fd9b-42fa-b230-1a9a731f2fe1",
+    "name_uz": "qora qalampir no'xatlari",
+    "name_uz_cyr": "қора қалампир нўхатлари",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "fa524fc2-650e-4c37-acdc-a5ae53bd86f7",
+    "name_uz": "zira",
+    "name_uz_cyr": "зира",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "ce869767-d11f-4742-8f42-e29b134085db",
+    "name_uz": "sepish uchun yashil piyoz",
+    "name_uz_cyr": "сепиш учун йашил пийоз",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "cefcfc7a-031d-412a-955a-c735443cf2a9",
+    "name_uz": "sepish uchun rayhon",
+    "name_uz_cyr": "сепиш учун райҳон (райҳон)",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "ef258e28-71cc-4dcb-aff3-244ad3b220b4",
+    "name_uz": "toshkentcha lagman yoki \"vajdu\" tayyor. yoqimli ishtaha!",
+    "name_uz_cyr": "Тошкентча лагман йоки \"важду\" таййор. Йоқимли иштаҳа!",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "4936d137-7d83-4e5f-aaa7-5807ed90d6bc",
+    "name_uz": "xamir: 400 gramm un, 170 millilitr iliq suv, 1 ta tuxum, 1 choy qoshiq tuz, 2 osh qoshiq o'simlik yog'i, nachinka: 400 gramm qiyma, 2 ta piyoz, , tuz, , qora achchiq qalampir, , qovurish yog'i.",
+    "name_uz_cyr": "Хамир: 400 грамм ун, 170 миллилитр илиқ сув, 1 та тухум, 1 чой қошиқ туз, 2 ош қошиқ ўсимлик йоғи, начинка: 400 грамм қийма, 2 та пийоз, таъбга кўра, туз, таъбга кўра, қора аччиқ қалампир, таъбга кўра, қовуриш йоғи.",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "e2991242-3216-4bc3-bab2-82b601fcc802",
+    "name_uz": "nachinka: 400 gramm qiyma, 2 ta piyoz, tuz, qora ziravorlar va qovurish uchun o'simlik yog'i.",
+    "name_uz_cyr": "Начинка: 400 грамм қийма, 2 та пийоз, туз, қора зираворлар ва қовуриш учун ўсимлик йоғи.",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "5744d2af-1a0e-4a16-af21-c72c93b6b105",
+    "name_uz": "tatib ko'rish uchun",
+    "name_uz_cyr": "татиб кўриш учун",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "d21e83b2-d110-498b-846f-7b79c3a890a6",
+    "name_uz": "qora allspice ta'miga ko'ra",
+    "name_uz_cyr": "қора аллспиcе таъмига кўра",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "6895811e-5384-4824-9a0e-574149a1883d",
+    "name_uz": "o'simlik yog'ini qovurish uchun",
+    "name_uz_cyr": "ўсимлик йоғини қовуриш учун",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "8fd93187-ff21-4270-8034-c9aba0861a56",
+    "name_uz": "go'sht",
+    "name_uz_cyr": "гўшт",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "ca0b187a-2d7d-42d0-9c1d-989dc5212fd7",
+    "name_uz": "xamir",
+    "name_uz_cyr": "хамир",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "11457acb-d51c-4bea-a082-9cceb4c64ac6",
+    "name_uz": "go'sht \"konvertlari\"",
+    "name_uz_cyr": "Гўшт \"конвертлари\"",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "214f189b-26fc-4f1d-8609-88d1b00e5959",
+    "name_uz": "mol go'shti yoki qo'y go'shti, suyaksiz",
+    "name_uz_cyr": "мол гўшти йоки қўй гўшти, суйаксиз",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "21344093-584e-482b-9b05-6f37b4011f6d",
+    "name_uz": "bolgar qalampiri",
+    "name_uz_cyr": "болгар қалампири",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "68dc7c9b-2abd-454e-8377-f197f9260180",
+    "name_uz": "pomidorlar",
+    "name_uz_cyr": "помидорлар",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "c98c591a-30f6-48a0-a79f-f0d4da914490",
+    "name_uz": "tomat pastasi",
+    "name_uz_cyr": "томат пастаси",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "ac103a8b-6fa4-4de6-8eee-48e2afef5875",
+    "name_uz": "kashnich urug'lari",
+    "name_uz_cyr": "кашнич уруғлари",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "1aeb7116-f8f1-4931-bffd-a9cb90881e12",
+    "name_uz": "rayhon",
+    "name_uz_cyr": "райҳон (райҳон)",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "9061a2f1-3fe5-45ee-b13c-c3df10386809",
+    "name_uz": "suv",
+    "name_uz_cyr": "сув",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "8e5cb9a0-6e8a-4449-a2ec-816c969cc919",
+    "name_uz": "non",
+    "name_uz_cyr": "Нон",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "16a524ba-b6ef-42e9-a34f-212010fa022e",
+    "name_uz": "pishirish kukuni",
+    "name_uz_cyr": "1 чой қошиқ пишириш кукуни",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "ddca7203-c51a-4f77-bb44-6dbcc98af497",
+    "name_uz": "lurpak sariyog'i",
+    "name_uz_cyr": "200 грамм Лурпак сарийоғи",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "302ee2ae-5e0c-45d1-ba1f-cf97a8c93812",
+    "name_uz": "moylash uchun: sarig'i + 1 osh qoshiq suv",
+    "name_uz_cyr": "Мойлаш учун: сариғи + 1 ош қошиқ сув",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "90d8aaa4-5c69-4d3b-ae7d-d60ecc9e15a2",
+    "name_uz": "pechda",
+    "name_uz_cyr": "печда",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "537f0d50-e7ff-4444-bc29-ad2cf7866fbd",
+    "name_uz": "video",
+    "name_uz_cyr": "видео",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "6d7d1336-30ca-4c6b-88c5-64fe6023af87",
+    "name_uz": "mazali",
+    "name_uz_cyr": "мазали",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "58242a0b-0cc9-4480-a613-815e9e45a61e",
+    "name_uz": "katlama",
+    "name_uz_cyr": "катлама",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "900d36f6-99a0-482e-b9ee-37c2fc36d141",
+    "name_uz": "qo'ziqorinli qaymoqli sho'rva",
+    "name_uz_cyr": "Қўзиқоринли қаймоқли шўрва",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "51723ba3-4424-470a-b03c-84840212c2eb",
+    "name_uz": "suyaksiz mol go'shti yoki qo'y go'shti",
+    "name_uz_cyr": "500 г суйаксиз мол гўшти йоки қўй гўшти",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "f8a8093c-6f39-4a76-a93c-0d12a9f6d6ab",
+    "name_uz": "qora qalampir no'xati",
+    "name_uz_cyr": "5 г қора қалампир нўхати",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "7b3dfe18-dee9-43f2-aee8-45ec2efa506e",
+    "name_uz": "kashnich urug'i",
+    "name_uz_cyr": "5 г кашнич уруғи",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "ad38ecd0-428f-4813-96b0-fb28c2d32a6d",
+    "name_uz": "birinchi navli un",
+    "name_uz_cyr": "400 грамм биринчи навли ун",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "7ce77b6d-b0d8-44b8-8857-c236cf604c0d",
+    "name_uz": "qattiq xamir uchun 200 gramm margarin",
+    "name_uz_cyr": "Қаттиқ хамир учун 200 грамм маргарин",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "72264255-05ee-4a68-b450-37beba841d02",
+    "name_uz": "qovurish uchun o'simlik yog'i",
+    "name_uz_cyr": "қовуриш учун ўсимлик йоғи",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "fde84017-46af-4535-b615-0cac76e2c661",
+    "name_uz": "baqlajon ikrasi",
+    "name_uz_cyr": "Бақлажон икраси",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "dd81187b-31ae-4122-badf-1bd44a88ed1a",
+    "name_uz": "o'rta kattalikdagi piyoz",
+    "name_uz_cyr": "ўрта катталикдаги пийоз",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "b894301a-e1f9-4822-800c-532cd4f841bb",
+    "name_uz": "o'rtacha kattalikdagi sabzi",
+    "name_uz_cyr": "ўртача катталикдаги сабзи",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "abe025a7-c7c5-4157-b8a3-bfd39c3ddfc6",
+    "name_uz": "o'rtacha kattalikdagi pomidorlar, uchta o'rniga 2 ta pomidor olishingiz mumkin",
+    "name_uz_cyr": "ўртача катталикдаги помидорлар, учта ўрнига 2 та помидор олишингиз мумкин",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "caaee78a-a325-4ee0-8930-f857f10af050",
+    "name_uz": "kichik kartoshka, jami taxminan 200 g olishingiz kerak",
+    "name_uz_cyr": "кичик картошка, жами тахминан 200 г олишингиз керак",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "c8f68943-b60f-4d17-8f33-020fb261d76e",
+    "name_uz": "guruchni osh qoshiqda o'lchash mumkin - sho'rva uchun sizga 4 osh qoshiq guruch kerak bo'ladi",
+    "name_uz_cyr": "Гуручни ош қошиқда ўлчаш мумкин - шўрва учун сизга 4 ош қошиқ гуруч керак бўлади",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "36dc33d9-8e3e-4ea6-83e4-7e9bd77ad5ee",
+    "name_uz": "istalaurus varag'i",
+    "name_uz_cyr": "исталаурус варағи",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "5cadce09-c973-4c8f-84ff-9ad3aa882050",
+    "name_uz": "köfte uchun tuz",
+    "name_uz_cyr": "кöфте учун туз",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "8fefe88a-d088-4b56-8180-f66b2748ded6",
+    "name_uz": "sho'rva uchun tuz, bir osh qoshiqdan biroz kamroq olish yaxshidir",
+    "name_uz_cyr": "шўрва учун туз, бир ош қошиқдан бироз камроқ олиш йахшидир",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "a2450477-ba3b-4ce4-a36b-4a17d94d6ee7",
+    "name_uz": "smetana yoki katik",
+    "name_uz_cyr": "таъбга кўра сметана йоки катик",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "5e8f3497-a225-496e-9de8-93cb02b45d5a",
+    "name_uz": "qozon",
+    "name_uz_cyr": "1 Қозон",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "80709a02-efe7-4007-9e9f-dcd365515954",
+    "name_uz": "menda qo'zining old oyog'ining bir qismi bor edi.",
+    "name_uz_cyr": "Менда қўзининг олд ойоғининг бир қисми бор еди.",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "948dea07-9a51-470a-a1d1-c3e058a3c618",
+    "name_uz": "yog'li dum yog'i yoki postdumba - yog'li dum qobig'i; men uni yog'li dum yog'i bilan pishirdim",
+    "name_uz_cyr": "йоғли дум йоғи йоки постдумба - йоғли дум қобиғи; Мен уни йоғли дум йоғи билан пиширдим",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "b35bfa5f-85b5-4028-b856-acfd6c6c6b4e",
+    "name_uz": "lampochkalar",
+    "name_uz_cyr": "лампочкалар",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "3d8468ce-d713-4211-9124-c5f7a9118e7e",
+    "name_uz": "nordon olma",
+    "name_uz_cyr": "нордон олма",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "54e152c5-d7d7-440d-9170-eb1a47858885",
+    "name_uz": "qizil qalampir",
+    "name_uz_cyr": "1 та қизил қалампир",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "3cee594b-c246-4b36-9814-d10be2e92a51",
+    "name_uz": "dafna yaprog'i",
+    "name_uz_cyr": "дафна йапроғи",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "ec91ff2d-2107-4cb8-8c8c-3cbf1b73aa2b",
+    "name_uz": "tuz, tekis",
+    "name_uz_cyr": "1 ош қошиқ туз, текис",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "9efca99b-91cd-4663-8341-3b60391fbe06",
+    "name_uz": "kungaboqar yog'i",
+    "name_uz_cyr": "Кунгабоқар йоғи",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "aaffe87d-4f96-4dcc-aea8-5fa036461c33",
+    "name_uz": "zanjabil",
+    "name_uz_cyr": "Занжабил",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "53de64b8-45df-47bd-911d-c021fcbc4fab",
+    "name_uz": "madras pastasi",
+    "name_uz_cyr": "Мадрас пастаси",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "7a2ff8a8-cbe4-45b0-9320-4b58cac97cb4",
+    "name_uz": "paprika",
+    "name_uz_cyr": "Паприка",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "9b9513b3-962d-421c-a74e-a24a0c74cdc5",
+    "name_uz": "dolchin tayoqchasi",
+    "name_uz_cyr": "долчин тайоқчаси",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "30442d52-4ff3-48e5-a106-e082accda4d8",
+    "name_uz": "kardamom",
+    "name_uz_cyr": "Кардамом",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "65046ec1-2cca-4d73-89a0-f51458c7173b",
+    "name_uz": "chinnigullar",
+    "name_uz_cyr": "Чиннигуллар",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "de9e6cfd-4b84-4d85-9e5d-3cce850eeeec",
+    "name_uz": "pomidor pyuresi",
+    "name_uz_cyr": "Помидор пйуреси",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "b80474f6-912e-46e6-9bb0-ec2e671ed759",
+    "name_uz": "qo'zichoq",
+    "name_uz_cyr": "Қўзичоқ",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "e8291831-528f-4a63-8c6d-a65646f8cd7b",
+    "name_uz": "yunon yogurti",
+    "name_uz_cyr": "Йунон йогурти",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "e02b9b1d-6889-4fdb-bcfd-879da1dce1b9",
+    "name_uz": "koriander",
+    "name_uz_cyr": "Кориандер",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "3d80aab6-5558-40d1-ab7a-d2b26abefc77",
+    "name_uz": "olxo'ri",
+    "name_uz_cyr": "Олхўри",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "5e960026-59e0-4771-b123-715f6fe0f471",
+    "name_uz": "limon sharbati",
+    "name_uz_cyr": "Лимон шарбати",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "b3284804-9343-40de-b435-4235fd58d72d",
+    "name_uz": "sariyog'",
+    "name_uz_cyr": "Сарийоғ",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "c268c574-f8cf-4405-bf06-fb09f5a552f3",
+    "name_uz": "sabzavotli bulon",
+    "name_uz_cyr": "Сабзавотли булон",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "c7541ee0-3cf1-49a1-b46d-e732ed04307f",
+    "name_uz": "za'faron",
+    "name_uz_cyr": "Заъфарон",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "5dbf04b3-f9a2-4b3f-ab10-8250e7140fe8",
+    "name_uz": "petrushka",
+    "name_uz_cyr": "Петрушка",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "16f73327-57db-49ae-b00b-d42e55bad7d8",
+    "name_uz": "og'irligi 1 kg dan ortiq tovuq",
+    "name_uz_cyr": "оғирлиги 1 кг дан ортиқ товуқ",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "050c286a-c477-4af7-bd58-578ab41d47c9",
+    "name_uz": "guruch yoki palov tayyorlash uchun foydalanadigan boshqa",
+    "name_uz_cyr": "гуруч йоки палов таййорлаш учун фойдаланадиган бошқа",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "33ddfacc-46d0-483d-ab48-d3f5827d3e65",
+    "name_uz": "vaqtni tejash uchun siz oldindan kesilgan sabzi paketini sotib olishingiz mumkin.",
+    "name_uz_cyr": "Вақтни тежаш учун сиз олдиндан кесилган сабзи пакетини сотиб олишингиз мумкин.",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "99414658-9ef0-49d6-a0ed-37d86c6d3512",
+    "name_uz": "o'simlik yog'i, ehtimol biroz kamroq",
+    "name_uz_cyr": "ўсимлик йоғи, еҳтимол бироз камроқ",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "01071692-cb32-4b4b-9b94-f1a32031a30b",
+    "name_uz": "qora qalampir",
+    "name_uz_cyr": "қора қалампир",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "1e48f7cc-5651-4fa1-a113-353f81922dac",
+    "name_uz": "marinadlash uchun tovuqni sepish uchun ko'proq tuz",
+    "name_uz_cyr": "маринадлаш учун товуқни сепиш учун кўпроқ туз",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "2645cd89-431f-425c-973f-82b9d99e197d",
+    "name_uz": "kadungan qalampiri",
+    "name_uz_cyr": "3 та кадунган қалампири",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "f426da6b-f2e5-4ae0-b58a-ffd9663aee15",
+    "name_uz": "mol go'shti",
+    "name_uz_cyr": "мол гўшти (700 г)",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "aca1e797-ecca-4103-92e1-3cf4dcb377cc",
+    "name_uz": "no'xat",
+    "name_uz_cyr": "нўхат (100 г)",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "76a7111e-dadb-453b-8d9e-bf1df757e195",
+    "name_uz": "mayiz",
+    "name_uz_cyr": "майиз (50 г)",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "f9dd05bb-011f-43f1-93ca-6f5ac9215ca2",
+    "name_uz": "ziravorlar",
+    "name_uz_cyr": "зираворлар (10 г)",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "d3e9acc4-89de-41bd-b896-a737a5a6fe62",
+    "name_uz": "jigarrang yasmiq",
+    "name_uz_cyr": "Жигарранг йасмиқ",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "2d58abc9-416e-4b18-85a8-f205770be3e1",
+    "name_uz": "makaron",
+    "name_uz_cyr": "Макарон",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "71f10080-a093-47f2-a7b0-af8999551dda",
+    "name_uz": "qovoq ikrasi \"do'kondagi kabi\"",
+    "name_uz_cyr": "Қовоқ икраси \"дўкондаги каби\"",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "9fafe7be-7487-47c7-abe6-354020a27f1b",
+    "name_uz": "chia urug'i pudingining 4 xil varianti",
+    "name_uz_cyr": "Чиа уруғи пудингининг 4 хил варианти",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "0e8164de-acd8-447d-bd59-fd1c14107ff3",
+    "name_uz": "kaster shakar",
+    "name_uz_cyr": "Кастер шакар",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "7278864a-a421-4711-81d7-af3d8697971d",
+    "name_uz": "o'z-o'zidan ko'tariladigan un",
+    "name_uz_cyr": "Ўз-ўзидан кўтариладиган ун",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "7c66e275-3cff-4bbc-b3d7-9b41ea257962",
+    "name_uz": "bodomlar",
+    "name_uz_cyr": "Бодомлар",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "1d7738c1-57bb-4838-bb2a-f70602055e3b",
+    "name_uz": "pishiriq kukuni",
+    "name_uz_cyr": "Пишириқ кукуни",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "03114712-6cc9-48d8-8688-81c60fcc76de",
+    "name_uz": "tuxumlar",
+    "name_uz_cyr": "Тухумлар",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "e051dfc1-883e-4e97-b1b0-bdef0dfa06a3",
+    "name_uz": "vanil ekstrakti",
+    "name_uz_cyr": "Ванил екстракти",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "d99097b1-789b-43d4-a042-8748b519d9e6",
+    "name_uz": "bodom ekstrakti",
+    "name_uz_cyr": "Бодом екстракти",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "e1c126e2-90e5-433a-b1f4-1c7fe7698129",
+    "name_uz": "pushti rangli oziq-ovqat bo'yoqlari",
+    "name_uz_cyr": "Пушти рангли озиқ-овқат бўйоқлари",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "d7248e06-ae2f-42c6-a9b6-160f467f86ae",
+    "name_uz": "o'rik",
+    "name_uz_cyr": "Ўрик",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "54abc467-11aa-4af0-be37-c9404ca8ba4f",
+    "name_uz": "marzipan",
+    "name_uz_cyr": "Марзипан",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "b85fdfd4-767a-42cf-9b5e-9e0be95cf7ff",
+    "name_uz": "shakar kukuni",
+    "name_uz_cyr": "Шакар кукуни",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "c2dd7a25-253f-43ae-8dd3-5ca3758bb345",
+    "name_uz": "shakar",
+    "name_uz_cyr": "Шакар",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "b1d1d0ce-10c0-4718-b645-42ec80651ee8",
+    "name_uz": "apelsin gulli suv",
+    "name_uz_cyr": "Апелсин гулли сув",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "59927e58-35d0-4867-ae35-6f7108da421f",
+    "name_uz": "barcha maqsadli un",
+    "name_uz_cyr": "Барча мақсадли ун",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "549a361c-f4aa-460e-8863-af5f8fa70aec",
+    "name_uz": "vanil",
+    "name_uz_cyr": "Ванил",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "dabdf766-eae1-45e8-a1a2-a43e48618075",
+    "name_uz": "limon",
+    "name_uz_cyr": "Лимон",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "03784100-08ab-4e6c-a80f-9bf6e3eab297",
+    "name_uz": "makkajo'xori kraxmali",
+    "name_uz_cyr": "Маккажўхори крахмали",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "35e5cb61-6ab2-46f5-a318-2d2a1204011a",
+    "name_uz": "qarag'ay yong'oqlari",
+    "name_uz_cyr": "Қарағай йонгъоқлари",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "3dd2838a-890b-4ad1-9a33-0283fbb9ebc6",
+    "name_uz": "xamirturush",
+    "name_uz_cyr": "Хамиртуруш",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "00d3e14b-dc05-48e1-b33d-d63b9245a599",
+    "name_uz": "sut",
+    "name_uz_cyr": "Сут",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "47ca605a-d622-4900-9539-f2f3da21a8f6",
+    "name_uz": "tuxum sarig'i",
+    "name_uz_cyr": "Тухум сариғи",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "40f2e1ba-15d0-4450-81a3-56ad389c3738",
+    "name_uz": "ikki karra krem",
+    "name_uz_cyr": "Икки карра крем",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "27588c2d-0a0c-48b4-a867-347c5f88c679",
+    "name_uz": "jam",
+    "name_uz_cyr": "Жам",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "bd15cd0b-8045-48bc-a9c1-eea277a62319",
+    "name_uz": "maydalangan bodom",
+    "name_uz_cyr": "Майдаланган бодом",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "1dcc745b-7d82-44d7-b915-1f7f7f66e858",
+    "name_uz": "yog '",
+    "name_uz_cyr": "Йог ъ",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "49e9f24b-8a2c-4471-9c0d-c44688e40787",
+    "name_uz": "bodom mohiyati",
+    "name_uz_cyr": "Бодом моҳийати",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "2a2837ed-4224-4a7a-be6e-e0b76b8abe4b",
+    "name_uz": "granüle qilingan shakar",
+    "name_uz_cyr": "Гранüле қилинган шакар",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "f601d529-40a6-48e6-b23b-90cb3afa1d33",
+    "name_uz": "qalin krem",
+    "name_uz_cyr": "Қалин крем",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "55f62433-4c81-42e0-b686-74adf8c416df",
+    "name_uz": "vanil podasi",
+    "name_uz_cyr": "ванил подаси",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "8644a987-9119-439a-906e-bd7cab8a3a14",
+    "name_uz": "tuxum oqi",
+    "name_uz_cyr": "Тухум оқи",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "ff1dd7bc-c48e-4069-b8a2-97dd7368fc55",
+    "name_uz": "ko'pirtiruvchi krem",
+    "name_uz_cyr": "Кўпиртирувчи крем",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "d7e99a28-7c96-4cf0-b7ee-7415fc06f300",
+    "name_uz": "shirin kartoshka",
+    "name_uz_cyr": "Ширин картошка",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "3085c405-28eb-4f21-824f-03dff7f9f5fa",
+    "name_uz": "hindiston yong'og'i suti",
+    "name_uz_cyr": "Ҳиндистон йонгъоғи сути",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "4d576a40-96af-4644-b60c-d978a2ced2b8",
+    "name_uz": "jigarrang shakar",
+    "name_uz_cyr": "Жигарранг шакар",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "0c5a24b0-6bf6-4950-bd98-b7471f867f27",
+    "name_uz": "allspice",
+    "name_uz_cyr": "Аллспиcе",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "c300c23d-8d50-426e-ade9-48cbe98a2fda",
+    "name_uz": "maydalangan dolchin",
+    "name_uz_cyr": "Майдаланган долчин",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "c7ea1c33-c3de-4125-9b6b-2631d46aad4b",
+    "name_uz": "maydalangan muskat yong'og'i",
+    "name_uz_cyr": "Майдаланган мускат йонгъоғи",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "9974fa61-6f53-4158-8f04-1555a1344650",
+    "name_uz": "maydalangan zanjabil",
+    "name_uz_cyr": "Майдаланган занжабил",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "0591ca5c-727b-403a-aeaf-bed383ffae1e",
+    "name_uz": "medjoul sanalari",
+    "name_uz_cyr": "Меджоул саналари",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "0873ec55-b482-4f1c-9f20-aada4b4f8efc",
+    "name_uz": "soda bikarbonati",
+    "name_uz_cyr": "сода бикарбонати",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "f0fe4f05-b158-4473-aec2-0fbce0c53934",
+    "name_uz": "demerara shakari",
+    "name_uz_cyr": "демерара шакари",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "df80d155-78f2-463a-8c15-c8619d9c5522",
+    "name_uz": "qora shaxta",
+    "name_uz_cyr": "қора шахта",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "1e58e3e0-e3d7-4442-9b93-e2ebf54a35ad",
+    "name_uz": "muzqaymoq",
+    "name_uz_cyr": "музқаймоқ",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "cf91bcd6-847f-40c9-b50b-3ca732b85e31",
+    "name_uz": "muskovado shakari",
+    "name_uz_cyr": "мусковадо шакари",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "d3e476c8-f2c4-41ce-80a8-0eb8535bfca2",
+    "name_uz": "qo'shaloq krem",
+    "name_uz_cyr": "қўшалоқ крем",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "60777af5-0754-423e-960c-63088a59ad71",
+    "name_uz": "tez tayyorlanadigan xamirturush",
+    "name_uz_cyr": "Тез таййорланадиган хамиртуруш",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "45538dea-9bbb-4dbc-a775-f736b6ca26d0",
+    "name_uz": "maydalangan kokos",
+    "name_uz_cyr": "Майдаланган кокос",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "834e4455-d212-4964-bb83-26689e0c6568",
+    "name_uz": "yong'oqlar",
+    "name_uz_cyr": "Йонгъоқлар",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "6132630b-4f1f-4535-bb94-f7cb126f70cf",
+    "name_uz": "pekan yong'oqlari",
+    "name_uz_cyr": "Пекан йонгъоқлари",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "5711bea4-40b3-4765-92d6-9601c6190d2a",
+    "name_uz": "maydalangan kardom",
+    "name_uz_cyr": "Майдаланган кардом",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "aaa1d8ae-7452-4102-b65a-ed4de129c5a0",
+    "name_uz": "rikotta",
+    "name_uz_cyr": "Рикотта",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "c3c2c90e-ab58-4bde-bea3-33e1eb1b4af3",
+    "name_uz": "to'q sariq",
+    "name_uz_cyr": "Тўқ сариқ",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "eda98e1d-e789-4d72-bf65-4f718b240e5b",
+    "name_uz": "vanil loviya pastasi",
+    "name_uz_cyr": "Ванил ловийа пастаси",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "f4314bc1-7c28-4473-8adc-083c04933aea",
+    "name_uz": "tuzsiz sariyog'",
+    "name_uz_cyr": "Тузсиз сарийоғ",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "d33d8c16-e63b-4470-b54d-3dd4b02f3cb7",
+    "name_uz": "filo xamir ovqatlari",
+    "name_uz_cyr": "Фило хамир овқатлари",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "ca34196c-77db-4f8d-842f-7b21211a0de3",
+    "name_uz": "maydalangan pista",
+    "name_uz_cyr": "Майдаланган писта",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "8f2bdeec-089c-4fb8-9ecb-cbc053e537e2",
+    "name_uz": "kuchli oq un",
+    "name_uz_cyr": "Кучли оқ ун",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "84af4d5e-3c7e-4273-9d4b-6e2ec4b74bcf",
+    "name_uz": "tez ta'sir qiluvchi xamirturush",
+    "name_uz_cyr": "Тез таъсир қилувчи хамиртуруш",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "4e350450-43ad-4507-9666-48fa88721197",
+    "name_uz": "zaytun moyi",
+    "name_uz_cyr": "Зайтун мойи",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "ea73e4d8-33fb-42c0-b6b3-a43dd2ceb5a4",
+    "name_uz": "dolchin",
+    "name_uz_cyr": "Долчин",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "162b4c8b-77bc-441c-b93a-6261341b8685",
+    "name_uz": "muscovado shakari",
+    "name_uz_cyr": "Мусcовадо шакари",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "8d6be9c3-d97a-4c21-a7f0-d15d380acb18",
+    "name_uz": "o'rik murabbosi",
+    "name_uz_cyr": "Ўрик мураббоси",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "023bc474-208e-44c4-9787-7372140497e2",
+    "name_uz": "oddiy un",
+    "name_uz_cyr": "Оддий ун",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "dcb4afa2-3806-4b0f-9d69-7dd48128fd23",
+    "name_uz": "quritilgan mevalar",
+    "name_uz_cyr": "Қуритилган мевалар",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "7c84c3ea-45f0-4f8b-8819-aedba6ce0cfd",
+    "name_uz": "glace cherry",
+    "name_uz_cyr": "Глаcе Черрй",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "588c9e5b-ffa4-4dbd-bc3d-5dafe92bbb02",
+    "name_uz": "tuzlangan sariyog'",
+    "name_uz_cyr": "Тузланган сарийоғ",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "1a9d46f3-28a8-4899-87f8-527282561dbd",
+    "name_uz": "oltin shakar",
+    "name_uz_cyr": "Олтин шакар",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "d5fdca38-33bf-470c-b373-a38fcbd4c765",
+    "name_uz": "malinali murabbo",
+    "name_uz_cyr": "Малинали мураббо",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "800ed4f5-fdd1-498b-9a02-c2ed97d966d0",
+    "name_uz": "quritilgan kokos",
+    "name_uz_cyr": "Қуритилган кокос",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "b9a012f9-2ab8-4998-9748-7b980df01e7a",
+    "name_uz": "kakao kukuni",
+    "name_uz_cyr": "Какао кукуни",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "b5cfa4ff-245d-4f10-8777-e3ff4d8dc824",
+    "name_uz": "shaffof asal",
+    "name_uz_cyr": "Шаффоф асал",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "81719337-6db8-4c6f-961e-308cfc86bb05",
+    "name_uz": "maydalangan chinnigul",
+    "name_uz_cyr": "Майдаланган чиннигул",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "288213e4-6b9a-4beb-a7c7-4dae0aa65212",
+    "name_uz": "qalapmir",
+    "name_uz_cyr": "Қалапмир",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "6de78bd9-b59a-4aa9-a9ae-8f36313d54bc",
+    "name_uz": "olxo'ri murabbosi",
+    "name_uz_cyr": "Олхўри мураббоси",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "484ba111-ff1d-4cc6-b537-09fb667dde8e",
+    "name_uz": "qora shokolad",
+    "name_uz_cyr": "Қора шоколад",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "f8a0520f-012e-4214-908b-fc4e9283a0c4",
+    "name_uz": "ravand",
+    "name_uz_cyr": "Раванд",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "ff2e543f-8f02-41be-9b80-4e0bc77ccd49",
+    "name_uz": "qulupnay",
+    "name_uz_cyr": "Қулупнай",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "021a6767-5ebd-472b-8998-ec028b1cd233",
+    "name_uz": "qisqartirish",
+    "name_uz_cyr": "Қисқартириш",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "fb28a107-b5d9-49bc-ac3a-b3a5ba5d4b0e",
+    "name_uz": "kanola yog'i",
+    "name_uz_cyr": "Канола йоғи",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "3f8ca17e-fe05-43a8-b08b-72a998d9e681",
+    "name_uz": "qaynayotgan suv",
+    "name_uz_cyr": "Қайнайотган сув",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "f2689e2f-8888-4a44-831f-926cf4d775b2",
+    "name_uz": "\"chalop\" sovuq sho'rva",
+    "name_uz_cyr": "\"Чалоп\" совуқ шўрва",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "2e277c80-1542-47cb-a575-6165c28e0f05",
+    "name_uz": "suzma",
+    "name_uz_cyr": "300 грамм сузма",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "5fb6ae88-f681-436b-a2f2-e6f700f3c3f5",
+    "name_uz": "sovuq suv",
+    "name_uz_cyr": "250 миллилитр совуқ сув",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "2ec4e126-5c2f-4fe9-a39c-94dc5ae1cb7b",
+    "name_uz": "bodring",
+    "name_uz_cyr": "150 грамм бодринг",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "c4b4368d-ec43-456a-ac41-95dacafb301f",
+    "name_uz": "turp dastasi",
+    "name_uz_cyr": "турп дастаси",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "3dbcdf6d-ef37-438b-9de3-9a9bb7d1231a",
+    "name_uz": "nordon yashil olma",
+    "name_uz_cyr": "100 грамм нордон йашил олма (ихтийорий)",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "eb0b62ca-d03d-40d5-8476-6d868f9dc5c1",
+    "name_uz": "150-200 gramm qaynatilgan tovuq filesi",
+    "name_uz_cyr": "150-200 грамм қайнатилган товуқ филеси",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "c09730dd-d545-4ee7-b5c1-57f64ec8a991",
+    "name_uz": "bir nechta yashil piyoz novdalari",
+    "name_uz_cyr": "бир нечта йашил пийоз новдалари",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "a2b99075-2749-45ab-adce-92ace531bdcd",
+    "name_uz": "bir nechta yashil reyhan novdalari",
+    "name_uz_cyr": "бир нечта йашил рейҳан новдалари",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "d68f8591-0373-4a11-a3d6-c04bfe382404",
+    "name_uz": "suyakdagi qo'zichoq",
+    "name_uz_cyr": "суйакдаги қўзичоқ (йоки суйакдаги қўзичоқ)",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "da65dbf4-3287-46e3-bf1b-60b407aea63d",
+    "name_uz": "katta kartoshka",
+    "name_uz_cyr": "катта картошка",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "77bea534-d415-4fc6-b4d7-949ac991a793",
+    "name_uz": "siz 7 osh qoshiqgacha mosh loviyasini iste'mol qilishingiz mumkin",
+    "name_uz_cyr": "Сиз 7 ош қошиқгача мош ловийасини истеъмол қилишингиз мумкин",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "ef1e8d18-f6a9-4479-88d7-b7298aa6db2e",
+    "name_uz": "zirk",
+    "name_uz_cyr": "зирк",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "e3226aae-9c40-489b-ad25-c7a7ebe43f94",
+    "name_uz": "yashil piyoz",
+    "name_uz_cyr": "йашил пийоз",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "e50709d3-204b-43dc-b584-d968b3833198",
+    "name_uz": "suv qozon hajmiga qarab kamroq yoki biroz ko'proq bo'lishi mumkin",
+    "name_uz_cyr": "сув қозон ҳажмига қараб камроқ йоки бироз кўпроқ бўлиши мумкин",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "aee68957-09d6-44d8-a23c-d047ee57cec7",
+    "name_uz": "piyozni yuving, tozalang va halqalarga yoki choraklarga bo'ling.",
+    "name_uz_cyr": "Пийозни йувинг, тозаланг ва ҳалқаларга йоки чоракларга бўлинг.",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "50928d87-27cb-4be7-98bb-42ef70e92e83",
+    "name_uz": "sabzilarni yuving, tozalang va 1 sm kubiklarga bo'ling.",
+    "name_uz_cyr": "Сабзиларни йувинг, тозаланг ва 1 см кубикларга бўлинг.",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "3cdac85f-37c4-4a12-bc66-b4620a137034",
+    "name_uz": "piyozni yog'ga soling va shaffof bo'lguncha qovuring.",
+    "name_uz_cyr": "Пийозни йоғга солинг ва шаффоф бўлгунча қовуринг.",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "964ac748-bc02-4a81-b38e-88dbc03ec75c",
+    "name_uz": "sabzini piyozga qo'shing va yana 4-5 daqiqa qovuring.",
+    "name_uz_cyr": "Сабзини пийозга қўшинг ва йана 4-5 дақиқа қовуринг.",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "5f1de46f-59ae-449d-86f1-7c08881cd00c",
+    "name_uz": "mashhurda qaymoqli sho'rva",
+    "name_uz_cyr": "Машҳурда қаймоқли шўрва",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "d4a77300-1669-481b-8bcf-ddc1958c9451",
+    "name_uz": "3-4 chinnigullar sarimsoq",
+    "name_uz_cyr": "3-4 чиннигуллар саримсоқ",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "03cbac3e-0e34-4f55-a689-2c8f1a7264be",
+    "name_uz": "pyure",
+    "name_uz_cyr": "300 грамм пйуре",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "3d856ff0-efcc-4e76-b46d-659ec179f0ec",
+    "name_uz": "kurta berish uchun",
+    "name_uz_cyr": "курта бериш учун",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "8dd43de2-9694-4804-8c95-b667f5a3c22a",
+    "name_uz": "qaymoqli sho'rva",
+    "name_uz_cyr": "қаймоқли шўрва",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "98032006-763f-4a51-a49b-0119a8f430dd",
+    "name_uz": "birinchi kurslar",
+    "name_uz_cyr": "биринчи курслар",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "c6e70b06-f0c7-4944-b7c5-15d27d9c5044",
+    "name_uz": "sho'rva",
+    "name_uz_cyr": "шўрва",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "a39a4561-f5be-41c5-ab7e-b91e677cf7c7",
+    "name_uz": "qo'zichoq suyakda bo'lishi kerak",
+    "name_uz_cyr": "қўзичоқ суйакда бўлиши керак (орқа ойоқ йоки кўкрак)",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "2105e01e-25e4-428f-bf3d-dd02fa309c10",
+    "name_uz": "haqiqiy sho'rva uchun oldindan eritilgan dum yog'idan foydalaning.",
+    "name_uz_cyr": "Ҳақиқий шўрва учун олдиндан еритилган дум йоғидан фойдаланинг.",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "4f9ebdf2-d5aa-402b-ac2d-6aafa4f18b74",
+    "name_uz": "qizil bulg'or qalampiridan foydalanish yaxshiroqdir.",
+    "name_uz_cyr": "Қизил булғор қалампиридан фойдаланиш йахшироқдир.",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "b2e3d491-b1a1-4083-a5c7-3a6fad2ddaaf",
+    "name_uz": "ta'mga ko'ra qora qalampir no'xatlari",
+    "name_uz_cyr": "таъмга кўра қора қалампир нўхатлари",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "1016e1ef-42da-4faf-beb7-2f41c59b6b86",
+    "name_uz": "kastryulka",
+    "name_uz_cyr": "1 та кастрйулка",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "7b4379e5-e400-4a72-bc9b-17f8140ff90e",
+    "name_uz": "ko'pirtirish",
+    "name_uz_cyr": "1 та кўпиртириш",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "53191d34-3c16-4bf6-90ba-9ff2f86c0173",
+    "name_uz": "aralashtirish idishi",
+    "name_uz_cyr": "1 та аралаштириш идиши",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "6dba7829-0d59-4072-b306-001fe60e496d",
+    "name_uz": "kesish taxtasi",
+    "name_uz_cyr": "1 та кесиш тахтаси",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "843db9d3-2d56-4566-91ff-01af29393e45",
+    "name_uz": "qayta ishlanmagan uzun donli guruch 90 ml, guruchni tekis osh qoshiqlarga solib ko'ring",
+    "name_uz_cyr": "Қайта ишланмаган узун донли гуруч 90 мл, гуручни текис ош қошиқларга солиб кўринг",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "4ce9cc99-e836-4ca5-97a7-9699589f1985",
+    "name_uz": "piyoz nachinka uchun, 1 ta sho'rva uchun",
+    "name_uz_cyr": "1 та пийоз начинка учун, 1 та шўрва учун",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "fa184725-f61a-4dd5-a59a-7da47fb58bea",
+    "name_uz": "quritilgan oregano yoki kekik 5 ml, menda oregano bor edi",
+    "name_uz_cyr": "қуритилган орегано йоки кекик 5 мл, менда орегано бор еди",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "ccac4027-89be-4408-af71-9d2a6616c6e4",
+    "name_uz": "sho'rvani tuzlang",
+    "name_uz_cyr": "шўрвани таъбга кўра тузланг",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "56c71afe-8599-4f03-b4d8-1e89c1ba94bd",
+    "name_uz": "tovuq ko'kragi",
+    "name_uz_cyr": "товуқ кўкраги",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "727acad0-ca07-4e2c-9d35-ebd79e5ae7ad",
+    "name_uz": "o'rta kattalikdagi lampochkalar",
+    "name_uz_cyr": "ўрта катталикдаги лампочкалар",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "2e5a4b58-c40d-4367-bdeb-929994e3f028",
+    "name_uz": "sariq bulg'or qalampiri",
+    "name_uz_cyr": "сариқ булғор қалампири",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "fb816b31-5bc5-4d8a-b92a-febd9d890c16",
+    "name_uz": "o'rtacha kattalikdagi kartoshka, siz ko'proq olishingiz mumkin, bu hajmiga bog'liq",
+    "name_uz_cyr": "ўртача катталикдаги картошка, сиз кўпроқ олишингиз мумкин, бу ҳажмига боғлиқ",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "1a04cdcb-f72c-4a2a-bdc5-491f101bc09f",
+    "name_uz": "yupqa ugra yoki kichik makaronni ko'proq olish mumkin",
+    "name_uz_cyr": "йупқа угра йоки кичик макаронни кўпроқ олиш мумкин",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "635deb2b-942c-40ff-a090-fe8444e82f7e",
+    "name_uz": "maydalangan kashnich",
+    "name_uz_cyr": "2 чой қошиқ майдаланган кашнич",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "a38d6d70-e50e-4a04-9551-652df521a851",
+    "name_uz": "1 osh qoshiq tuz",
+    "name_uz_cyr": "1 ош қошиқ таъбга кўра туз",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "7ddf2289-a8b4-484d-8fdc-d831810e5c38",
+    "name_uz": "0,25 choy qoshiq qora murch",
+    "name_uz_cyr": "Таъбга кўра 0,25 чой қошиқ қора мурч",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "903a627e-c971-480e-9a5b-6eb5990a8a5c",
+    "name_uz": "taxminan 1,5 kg og'irlikdagi tovuq",
+    "name_uz_cyr": "тахминан 1,5 кг оғирликдаги товуқ",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "bf627b80-65c2-46de-b426-6972860b3dbe",
+    "name_uz": "kichik yoki o'rta kattalikdagi sabzi",
+    "name_uz_cyr": "кичик йоки ўрта катталикдаги сабзи",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "e2fa6ead-8f3a-464d-ae30-1831519c4cc5",
+    "name_uz": "katta poyali selderey poyasi",
+    "name_uz_cyr": "3 та катта пойали селдерей пойаси",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "1b82c988-afc4-4af9-b237-2599b93bf37a",
+    "name_uz": "konservalangan shirin makkajo'xori",
+    "name_uz_cyr": "консерваланган ширин маккажўхори",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "9d694acc-69c0-4b3b-9d4a-3552e75b15b8",
+    "name_uz": "yangi siqilgan limon sharbati",
+    "name_uz_cyr": "йанги сиқилган лимон шарбати",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "b20a4549-d0b8-4be8-a928-951b22f81c5e",
+    "name_uz": "ta'mga ko'ra yangi limon bo'laklari",
+    "name_uz_cyr": "таъмга кўра йанги лимон бўлаклари",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "2ea97901-614f-48ab-b049-7324f733271d",
+    "name_uz": "qo'y ko'kragi",
+    "name_uz_cyr": "қўй кўкраги",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "3f48d208-178f-4f93-9cf5-3df71afd13e8",
+    "name_uz": "sutli-mumsimon pishgan makkajo'xori boshoqlari",
+    "name_uz_cyr": "сутли-мумсимон пишган маккажўхори бошоқлари",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "ac02eeed-5c7b-4091-b014-87f72eecf217",
+    "name_uz": "cilantro ko'katlari, yuvilgan, quritilgan va maydalangan",
+    "name_uz_cyr": "cилантро кўкатлари, йувилган, қуритилган ва майдаланган",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "0348e184-7467-4e57-87f1-47cd001d0c84",
+    "name_uz": "qizil achchiq yer qalampiri - juda achchiq bo'lmasligi uchun uni haddan oshirmang",
+    "name_uz_cyr": "қизил аччиқ йер қалампири - жуда аччиқ бўлмаслиги учун уни ҳаддан оширманг",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "e01fcafa-de45-4ef3-9b68-e77d5b1b1025",
+    "name_uz": "marg'ilon turpi, tozalangan turpning og'irligi, taxminan 2 ta kichik turpga teng.",
+    "name_uz_cyr": "Марғилон турпи, тозаланган турпнинг оғирлиги, тахминан 2 та кичик турпга тенг.",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "4caa3be8-c397-4195-beb2-a3609779ce29",
+    "name_uz": "tuz 3 chimdim, ya'ni 6-9 g",
+    "name_uz_cyr": "туз 3 чимдим, йаъни 6-9 г",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "1683596a-43f2-4608-a19a-0a9607f72f02",
+    "name_uz": "shakar, ya'ni 6-9 g",
+    "name_uz_cyr": "3 чимдим шакар, йаъни 6-9 г",
+    "name_ru": null,
+    "group_name": null
+  },
+  {
+    "id": "5a193c3e-ff52-40c4-85dc-3d562247adb8",
+    "name_uz": "turpni yuving, po'stini tozalang va mayda qirg'ichdan o'tkazing.",
+    "name_uz_cyr": "Турпни йувинг, пўстини тозаланг ва майда қирғичдан ўтказинг.",
+    "name_ru": null,
+    "group_name": null
+  }
+]

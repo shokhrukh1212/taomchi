@@ -1,0 +1,15 @@
+MVP New Database Conversion Report
+=================================
+
+Recipes: 105
+Ingredients: 245
+Recipe ingredient rows: 938
+Instructions: 810
+
+Review flags: 0
+Leftover pending tokens: 1
+Skipped rows: 0
+
+Notes
+-----
+[leftover] videoretsept-onigiri: amount=40; unit=g

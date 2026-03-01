@@ -42,6 +42,30 @@ This folder contains **50 selected recipes** that have been cleaned by a Python 
 
 ---
 
+## Terminal review editor
+
+To clean the split files without opening JSON manually, run:
+
+```bash
+cd mvp_50_database
+python3 review_mvp_50_recipes.py
+```
+
+What it does:
+- Opens one recipe at a time
+- Shows recipe fields, ingredients, and instructions together
+- `Enter` keeps the current value
+- `-` clears a field or deletes an ingredient/instruction
+- Saves after every recipe and resumes from where you stopped
+
+Useful options:
+- `python3 review_mvp_50_recipes.py --check` — quick summary only
+- `python3 review_mvp_50_recipes.py --limit 5` — review only 5 recipes this run
+- `python3 review_mvp_50_recipes.py --start-at 12` — start from recipe 12
+- `python3 review_mvp_50_recipes.py --restart` — ignore saved progress and start from the beginning
+
+---
+
 ## How these files connect
 
 ```

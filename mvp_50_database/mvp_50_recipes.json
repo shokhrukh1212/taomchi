@@ -1,8 +1,8 @@
 [
   {
-    "id": "157e6fbd-63fe-4033-addb-226696b1bda4",
-    "title_uz": "Sabzavotli samsa",
-    "title_uz_cyr": "Сабзавотли самса",
+    "id": "47a14111-becc-4503-a69f-d87674e05b8a",
+    "title_uz": "Sabzavotli somsa",
+    "title_uz_cyr": null,
     "title_ru": "Овощная самса",
     "slug": "sabzavotli-samsa",
     "category_slug": "asosiy_taomlar",
@@ -22,9 +22,9 @@
     "source_url": null
   },
   {
-    "id": "6097885b-77b9-453d-a92c-d74004534bd8",
-    "title_uz": "Dolma sho'rpa yoki to'ldirilgan bulg'or qalampiri qo'shilgan o'zbek sho'rvasi",
-    "title_uz_cyr": "Долма шўрпа йоки тўлдирилган булғор қалампири қўшилган ўзбек шўрваси",
+    "id": "1b3f8e9e-2240-4d28-9884-0744433a165e",
+    "title_uz": "Dolma sho'rva yoki to'ldirilgan bulg'or qalampiri qo'shilgan o'zbek sho'rvasi",
+    "title_uz_cyr": null,
     "title_ru": "Долма шурпа, или узбекский суп с фаршированным болгарским перцем",
     "slug": "dolma-shorpa-yoki-toldirilgan-bulgor-qalampiri-qoshilgan-ozbek-shorvasi",
     "category_slug": "asosiy_taomlar",
@@ -44,7 +44,7 @@
     "source_url": null
   },
   {
-    "id": "62334592-21df-4e90-8512-eec5137ac37f",
+    "id": "d105e680-9f4a-4455-af78-7781526375e2",
     "title_uz": "Dimlama",
     "title_uz_cyr": "Димлама",
     "title_ru": "Димлама",
@@ -66,9 +66,9 @@
     "source_url": null
   },
   {
-    "id": "4194ca90-5a05-4fcb-9222-d9ca01bbe6fa",
-    "title_uz": "Video retsepti: samsa \"Parmuda\"",
-    "title_uz_cyr": "Видео ретсепти: самса \"Пармуда\"",
+    "id": "c7f2b3ad-71fa-4687-86f1-af1c24d653d4",
+    "title_uz": "Parmuda",
+    "title_uz_cyr": null,
     "title_ru": "Видеорецепт: самса «Пармуда»",
     "slug": "video-retsepti-samsa-parmuda",
     "category_slug": "asosiy_taomlar",
@@ -88,9 +88,9 @@
     "source_url": null
   },
   {
-    "id": "c4b68d75-6519-413a-a16d-bc9e3a651bfe",
-    "title_uz": "O'zbek tilida lagman yoki vazhu",
-    "title_uz_cyr": "Ўзбек тилида лагман йоки вазҳу",
+    "id": "7c319e65-df59-468e-afe5-1cc3f934bb5c",
+    "title_uz": "O'zbek tilida lag'mon yoki vazhu",
+    "title_uz_cyr": null,
     "title_ru": "Лагман по-узбекски, или важду",
     "slug": "ozbek-tilida-lagman-yoki-vazhu",
     "category_slug": "asosiy_taomlar",
@@ -110,9 +110,9 @@
     "source_url": null
   },
   {
-    "id": "966a178b-9a40-404e-a9a5-4e6a054815b2",
-    "title_uz": "Bosqichma-bosqich retsept: qovurilgan chuchvara",
-    "title_uz_cyr": "Босқичма-босқич ретсепт: қовурилган чучвара",
+    "id": "ae867bb0-86df-4f22-aae5-45182feea854",
+    "title_uz": "Qovurilgan chuchvara",
+    "title_uz_cyr": null,
     "title_ru": "Пошаговый рецепт: жареная чучвара",
     "slug": "bosqichma-bosqich-retsept-qovurilgan-chuchvara",
     "category_slug": "asosiy_taomlar",
@@ -132,7 +132,7 @@
     "source_url": null
   },
   {
-    "id": "eab9eec3-c5b5-4cb7-b1ad-3546dfa9cd59",
+    "id": "cd186752-0008-4af9-8479-69f2f8617ea8",
     "title_uz": "Mastava in Uzbek",
     "title_uz_cyr": "Мастава ин Узбек",
     "title_ru": "Мастава по-узбекски",
@@ -154,7 +154,7 @@
     "source_url": null
   },
   {
-    "id": "bc17da53-0124-4cf0-bdbb-d4b70a47ccfb",
+    "id": "eada16df-a24f-4871-ac0c-1522f6cd135c",
     "title_uz": "Bosqichma-bosqich fotosurat retsepti: pechda katlama",
     "title_uz_cyr": "Босқичма-босқич фотосурат ретсепти: печда катлама",
     "title_ru": "Пошаговый фоторецепт: катлама в духовке",
@@ -176,7 +176,7 @@
     "source_url": null
   },
   {
-    "id": "eccac2cd-b5d9-434a-87ac-49ebdc6feb15",
+    "id": "8d7d1849-b0ea-4243-843d-531b1469a30b",
     "title_uz": "O'zbek mastavasini qanday pishirish kerak",
     "title_uz_cyr": "Ўзбек маставасини қандай пишириш керак",
     "title_ru": "How to cook Uzbek mastava",
@@ -198,7 +198,7 @@
     "source_url": null
   },
   {
-    "id": "7ed16d87-322a-4911-9ab6-d3235633c764",
+    "id": "538ef594-9e51-41a2-8086-5b8cd64220d0",
     "title_uz": "Katlama",
     "title_uz_cyr": "Катлама",
     "title_ru": "Катлама",
@@ -220,7 +220,7 @@
     "source_url": null
   },
   {
-    "id": "6eb90df9-c9fd-48f9-a4ed-b4a954053096",
+    "id": "ed66242f-109f-4048-9559-a02604ffdc5f",
     "title_uz": "Yengil mastava köfte bilan",
     "title_uz_cyr": "Йенгил мастава кöфте билан",
     "title_ru": "Легкая мастава с фрикадельками",
@@ -242,7 +242,7 @@
     "source_url": null
   },
   {
-    "id": "2fa09dfa-9020-4876-9de8-a576624c9015",
+    "id": "7a477b08-72ef-4a10-bf85-057558f455cd",
     "title_uz": "Olma bilan qo'y go'shti sho'rva (qo'y go'shti sho'rva)",
     "title_uz_cyr": "Олма билан қўй гўшти шўрва (қўй гўшти шўрва)",
     "title_ru": "Шурпа из баранины (суп из баранины) с яблоками",
@@ -264,7 +264,7 @@
     "source_url": null
   },
   {
-    "id": "3ca3e011-5537-41bf-970e-16a1d65051c6",
+    "id": "bb825f7d-dfeb-4a22-aee5-7230d32520d1",
     "title_uz": "Qo'zi Rogan josh",
     "title_uz_cyr": "Қўзи Роган жош",
     "title_ru": "Lamb Rogan josh",
@@ -286,7 +286,7 @@
     "source_url": null
   },
   {
-    "id": "3393657b-f332-4ffd-b3aa-cd5ff0d2c6f1",
+    "id": "7317b3ee-9ebf-4556-8207-1eeb7f390b8e",
     "title_uz": "Qo'y palovi (palov)",
     "title_uz_cyr": "Қўй палови (палов)",
     "title_ru": "Lamb Pilaf (Plov)",
@@ -308,7 +308,7 @@
     "source_url": null
   },
   {
-    "id": "120ac4a7-797c-4624-84fb-6d3461739038",
+    "id": "21165977-e6b8-4168-91ed-97286f58f2b8",
     "title_uz": "Tovuqli o'zbek palovi",
     "title_uz_cyr": "Товуқли ўзбек палови",
     "title_ru": "Узбекский плов с курицей",
@@ -330,7 +330,7 @@
     "source_url": null
   },
   {
-    "id": "38bca5e8-6902-46dc-8090-21f0b44edcee",
+    "id": "517f58db-1067-463b-ae13-6d6ed1c09a0d",
     "title_uz": "O'zbekistonda Palov indeksi paydo bo'ldi.",
     "title_uz_cyr": "Ўзбекистонда Палов индекси пайдо бўлди.",
     "title_ru": "«Индекс Плова» появился в Узбекистане",
@@ -352,7 +352,7 @@
     "source_url": null
   },
   {
-    "id": "962dce29-1bad-41fc-b45c-e27e86d0eb1c",
+    "id": "9318e844-4ba3-4c56-9a17-7a8435facd1d",
     "title_uz": "Osh (Palov)",
     "title_uz_cyr": "Ош (Палов)",
     "title_ru": "Osh (Palov / Плов)",
@@ -374,7 +374,7 @@
     "source_url": null
   },
   {
-    "id": "fd23a881-65c6-42b7-9951-3da27f62a3b8",
+    "id": "a68f3819-4fbf-4e56-aa35-13c1fb27c7df",
     "title_uz": "Lag'mon",
     "title_uz_cyr": "Лағмон",
     "title_ru": "Lag'mon",
@@ -396,7 +396,7 @@
     "source_url": null
   },
   {
-    "id": "51f9f309-7c88-4ae5-8d52-14e8befe51eb",
+    "id": "aa0f13f4-a315-4060-8483-59297de31e86",
     "title_uz": "Koshari",
     "title_uz_cyr": "Кошари",
     "title_ru": "Koshari",
@@ -418,7 +418,7 @@
     "source_url": null
   },
   {
-    "id": "152258ff-9398-454f-adc0-b2a55e949dd9",
+    "id": "b9b0dd9d-ec41-4d52-bd5e-0d728ae0d2b4",
     "title_uz": "Somsa",
     "title_uz_cyr": "Сомса",
     "title_ru": "Somsa",
@@ -440,7 +440,7 @@
     "source_url": null
   },
   {
-    "id": "93a39b38-cd85-4008-bf72-06210d9b601b",
+    "id": "aef724d8-0712-4d5c-8ee4-32040c48027f",
     "title_uz": "Shurpa",
     "title_uz_cyr": "Шурпа",
     "title_ru": "Shurpa",
@@ -462,7 +462,7 @@
     "source_url": null
   },
   {
-    "id": "c82ce177-046f-4b65-9ca0-cb3716371926",
+    "id": "d098b1b8-aa77-4dd9-998a-a4584ac877f2",
     "title_uz": "Manti",
     "title_uz_cyr": "Манти",
     "title_ru": "Manti",
@@ -484,7 +484,7 @@
     "source_url": null
   },
   {
-    "id": "9a289eaf-6c68-41f6-b0e2-608e66bafd07",
+    "id": "863bc071-2719-4c30-ae0c-5be6157cea96",
     "title_uz": "Shirinliklar",
     "title_uz_cyr": "Ширинликлар",
     "title_ru": "Десерты",
@@ -506,7 +506,7 @@
     "source_url": null
   },
   {
-    "id": "4cf05d9d-688f-4b7e-b6c3-f4a66ffbef80",
+    "id": "f493b196-8af5-463c-a90a-fc32bf1e4c64",
     "title_uz": "Battenberg keki",
     "title_uz_cyr": "Баттенберг кеки",
     "title_ru": "Battenberg Cake",
@@ -528,7 +528,7 @@
     "source_url": null
   },
   {
-    "id": "dc758c67-c0bd-4207-aace-53ae5362fcc8",
+    "id": "64f83bd6-9ea7-49a4-927f-bfc5a0aa9b90",
     "title_uz": "Dziriat (Jazoir bodomli piroglari)",
     "title_uz_cyr": "Дзириат (Жазоир бодомли пироглари)",
     "title_ru": "Dziriat (Algerian Almond Tarts)",
@@ -550,7 +550,7 @@
     "source_url": null
   },
   {
-    "id": "0d077d78-5ea5-474e-be90-1d0a20f79d2f",
+    "id": "8f1b6dfd-259c-40e2-9a3c-6f729f457c7d",
     "title_uz": "Polsha ponchiklari (Pączki)",
     "title_uz_cyr": "Полша пончиклари (Пącзки)",
     "title_ru": "Polish doughnuts (Pączki)",
@@ -572,7 +572,7 @@
     "source_url": null
   },
   {
-    "id": "e19d7c07-cde5-4d98-a178-291ca9b6923c",
+    "id": "3cd6bee2-9e85-49f4-bc7f-327a3e83a827",
     "title_uz": "Kvæfjord torti \"Verdens Beste\" (dunyodagi eng yaxshi tort)",
     "title_uz_cyr": "Квæфжорд торти \"Верденс Бесте\" (дунйодаги енг йахши торт)",
     "title_ru": "Kvæfjord Cake “Verdens Beste” (World’s Best Cake)",
@@ -594,7 +594,7 @@
     "source_url": null
   },
   {
-    "id": "f0655b13-0812-4661-998b-8380ed99d0e5",
+    "id": "c3c79217-4180-46d2-84df-60698f48ee87",
     "title_uz": "Yamayka shirin kartoshka pudingi",
     "title_uz_cyr": "Йамайка ширин картошка пудинги",
     "title_ru": "Jamaican Sweet Potato Pudding",
@@ -616,7 +616,7 @@
     "source_url": null
   },
   {
-    "id": "bf978e4d-e9d5-4a53-aa0d-5a34caf41ed2",
+    "id": "0208370d-361a-44b2-8c97-f10a9bfad0bc",
     "title_uz": "Yopishqoq Toffee Puding Ultimate",
     "title_uz_cyr": "Йопишқоқ Тоффее Пудинг Ултимате",
     "title_ru": "Sticky Toffee Pudding Ultimate",
@@ -638,7 +638,7 @@
     "source_url": null
   },
   {
-    "id": "41c5a2b6-3cbe-4861-a4f9-07ae93e6e7d5",
+    "id": "34561f21-3b99-4563-9c24-d9bfea7c0f2e",
     "title_uz": "Uzun bo'yli Skoleboller",
     "title_uz_cyr": "Узун бўйли Сколеболлер",
     "title_ru": "Tall Skoleboller",
@@ -660,7 +660,7 @@
     "source_url": null
   },
   {
-    "id": "9debabfb-9540-413d-9ad2-097b399aba2e",
+    "id": "db95adf3-6cd0-4a37-8943-fa4f8c7cb1a4",
     "title_uz": "Ziravorli yong'oqlar, rikotta va shokoladli baklava",
     "title_uz_cyr": "Зираворли йонгъоқлар, рикотта ва шоколадли баклава",
     "title_ru": "Baklava with spiced nuts, ricotta & chocolate",
@@ -682,7 +682,7 @@
     "source_url": null
   },
   {
-    "id": "acfd5428-8bca-48c9-b763-2c89992b93b0",
+    "id": "6211f1e0-b583-4699-901e-bdef7d7c0caf",
     "title_uz": "Dolchinli nonlar",
     "title_uz_cyr": "Долчинли нонлар",
     "title_ru": "Cinnamon buns",
@@ -704,7 +704,7 @@
     "source_url": null
   },
   {
-    "id": "0d4d8fc5-bc7a-4be4-8287-9e46fe297cd9",
+    "id": "44230440-01e6-4a5d-bd71-b786f5409a45",
     "title_uz": "Dandi keki",
     "title_uz_cyr": "Данди кеки",
     "title_ru": "Dundee cake",
@@ -726,7 +726,7 @@
     "source_url": null
   },
   {
-    "id": "f90f6c65-f995-4eab-bd22-d225267b8b12",
+    "id": "74c7414e-dd5d-40d6-ba9a-85b73f77b797",
     "title_uz": "Lamingtons",
     "title_uz_cyr": "Ламингтонс",
     "title_ru": "Lamingtons",
@@ -748,7 +748,7 @@
     "source_url": null
   },
   {
-    "id": "2a057b8b-e92a-4f4a-b019-d8444076c522",
+    "id": "36b2fa61-2697-464b-aad2-1b23ae58bcd2",
     "title_uz": "Piernik (Polsha zanjabilli noni)",
     "title_uz_cyr": "Пиерник (Полша занжабилли нони)",
     "title_ru": "Piernik (Polish gingerbread)",
@@ -770,7 +770,7 @@
     "source_url": null
   },
   {
-    "id": "acdd36fc-e594-4938-a7b6-4c20eb5bfcda",
+    "id": "4650dacb-93f6-4c10-bceb-7ba11fd39d90",
     "title_uz": "Qulupnayli ravachli pirog",
     "title_uz_cyr": "Қулупнайли равачли пирог",
     "title_ru": "Strawberry Rhubarb Pie",
@@ -792,7 +792,7 @@
     "source_url": null
   },
   {
-    "id": "7684c2a6-1a08-40bf-b0d7-0058b6d1f1f6",
+    "id": "e264226d-3571-4ceb-b1ae-74bca1d7d3c1",
     "title_uz": "Krispy Kreme Donut",
     "title_uz_cyr": "Криспй Креме Донут",
     "title_ru": "Krispy Kreme Donut",
@@ -814,7 +814,7 @@
     "source_url": null
   },
   {
-    "id": "7b1a9f7a-6623-48ab-9853-539990a83994",
+    "id": "6742b78c-1489-46de-a1b1-f7f433576bdd",
     "title_uz": "Sho'rvalar",
     "title_uz_cyr": "Шўрвалар",
     "title_ru": "Супы",
@@ -836,7 +836,7 @@
     "source_url": null
   },
   {
-    "id": "48b163c0-8c2a-4f87-a9ba-b11413c2c042",
+    "id": "5202fb5c-ec59-4059-96e7-75c66171cdcf",
     "title_uz": "\"Chalop\" sovuq sho'rva",
     "title_uz_cyr": "\"Чалоп\" совуқ шўрва",
     "title_ru": "Холодный суп «Чалоп»",
@@ -858,7 +858,7 @@
     "source_url": null
   },
   {
-    "id": "5d598309-88c1-4b96-85f7-286d841d761f",
+    "id": "c5398c6a-31b8-4811-b2d3-13abf2bb1007",
     "title_uz": "O'zbekcha mashhurda (rasmlar bilan bosqichma-bosqich retsept)",
     "title_uz_cyr": "Ўзбекча машҳурда (расмлар билан босқичма-босқич ретсепт)",
     "title_ru": "Узбекская машхурда (пошаговый рецепт машевого супа с фото)",
@@ -880,7 +880,7 @@
     "source_url": null
   },
   {
-    "id": "5bf8fe03-93d2-4977-9a88-e676091e3046",
+    "id": "41ec3f3b-9cd8-4fbf-b754-21e0b1d4599e",
     "title_uz": "Mashhurda qaymoqli sho'rva",
     "title_uz_cyr": "Машҳурда қаймоқли шўрва",
     "title_ru": "Машхурда крем-суп",
@@ -902,7 +902,7 @@
     "source_url": null
   },
   {
-    "id": "693a137e-9d35-4dc7-8ae2-5315b46ef609",
+    "id": "9e5b9d5e-983d-4595-8a99-1698fa8666e6",
     "title_uz": "Nohut bilan o'zbekcha mohor sho'rva",
     "title_uz_cyr": "Ноҳут билан ўзбекча моҳор шўрва",
     "title_ru": "Суп мохора по-узбекски с горохом нут",
@@ -924,7 +924,7 @@
     "source_url": null
   },
   {
-    "id": "4c91e93e-a6e4-4dd4-824f-19dd8fc23d30",
+    "id": "badb10c5-433c-47cd-aa1d-ce9c70dd5026",
     "title_uz": "Yunoncha avgolemono sho'rvasi köfte va guruch bilan",
     "title_uz_cyr": "Йунонча авголемоно шўрваси кöфте ва гуруч билан",
     "title_ru": "Греческий суп авголемоно c фрикадельками из мяса и риса",
@@ -946,7 +946,7 @@
     "source_url": null
   },
   {
-    "id": "01186c36-c804-4a13-8063-2575b780de30",
+    "id": "b0b0a2c2-1962-4d81-896f-0badcf106754",
     "title_uz": "Tovuq ko'krak sho'rva kartoshka va makaron bilan",
     "title_uz_cyr": "Товуқ кўкрак шўрва картошка ва макарон билан",
     "title_ru": "Суп из куриной грудки с картофелем и лапшой",
@@ -968,7 +968,7 @@
     "source_url": null
   },
   {
-    "id": "eedbe68d-2531-42a4-9cad-a25aa12725e6",
+    "id": "01d14a7c-b520-4d82-a816-410068eeb432",
     "title_uz": "Kartoshka va makkajo'xori bilan Rim tovuq sho'rva",
     "title_uz_cyr": "Картошка ва маккажўхори билан Рим товуқ шўрва",
     "title_ru": "Римский суп из курицы с картофелем и кукурузой",
@@ -990,7 +990,7 @@
     "source_url": null
   },
   {
-    "id": "65e75fc6-6c31-411d-8c58-8d2907e54083",
+    "id": "eecbbb19-ce9c-4716-a1a5-b25c75e32c55",
     "title_uz": "Makkajo'xori sho'rva - o'zbekcha retsept (dumbul sho'rva)",
     "title_uz_cyr": "Маккажўхори шўрва - ўзбекча ретсепт (думбул шўрва)",
     "title_ru": "Суп с кукурузой в початках — узбекский рецепт (dumbul shoʻrva)",
@@ -1012,7 +1012,7 @@
     "source_url": null
   },
   {
-    "id": "246fd356-3a49-466f-9281-03f6a5a7f3f1",
+    "id": "f4bc6c6f-b0d6-4fa1-bfe8-14a5739af7fb",
     "title_uz": "Piyova (o'zbek piyoz sho'rvasi)",
     "title_uz_cyr": "Пийова (ўзбек пийоз шўрваси)",
     "title_ru": "Пиёва (узбекский луковый суп)",
@@ -1034,7 +1034,7 @@
     "source_url": null
   },
   {
-    "id": "5879e961-7a81-46b9-9756-2653499336a6",
+    "id": "6cc1472b-89e9-485a-a84d-2206e3c82b85",
     "title_uz": "Zaytun moyi va limon sharbati qo'shilgan Marg'ilon turp salati",
     "title_uz_cyr": "Зайтун мойи ва лимон шарбати қўшилган Марғилон турп салати",
     "title_ru": "Салат из маргеланской редьки с оливковым маслом и лимонным соком",

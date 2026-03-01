@@ -9,6 +9,7 @@
 **Database:** 50 seed recipes, 5 tables (categories, recipes, ingredients, recipe_ingredients, recipe_instructions)
 
 ### Screens (8 total)
+
 1. Splash Screen — Fullscreen logo with fade/scale animation
 2. Onboarding — 3 horizontal swipeable screens (first launch only)
 3. Home — Browse recipes by category (horizontal carousels)
@@ -19,11 +20,13 @@
 8. Favorites — Locally saved recipes
 
 ### Navigation
+
 - Bottom nav: 4 tabs (Home, Search, Nima pishirsam?, Favorites)
 - "Nima pishirsam?" tab visually emphasized (accent color/pill)
 - Recipe Detail is a pushed screen (back returns to origin)
 
 ### Key Constraints
+
 - No accounts, login, cloud sync, AI, meal planner, shopping list
 - Halal-filtered content (subtle badge)
 - Kitchen-friendly: large text, generous spacing, large touch targets (44pt/48dp)
@@ -33,27 +36,30 @@
 
 ## Document References
 
-| Document | Purpose | Key Sections |
-|----------|---------|-------------|
-| `mvp-planning-document-final.md` | Full MVP spec: user flows, screens, features, exclusions | Entire document |
-| `mvp-features.md` | Feature list with scope boundaries | 7 MVP features defined |
-| `designs_new.md` | UI/UX design spec: global system, per-screen specs, motion, accessibility | 1️⃣ Global (1-18), 2️⃣ Splash (20-26), 3️⃣ Onboarding (28-36), 4️⃣ Home (38-48), 5️⃣ Search (50-64), 6️⃣ Ingredient Selection (66-83), 7️⃣ Ingredient Results (85-94), 8️⃣ Recipe Detail (96-108), 9️⃣ Favorites (110-117), 🎬 Motion (127-139), 💎 Cultural UX (141-147) |
-| `designs_old.md` | Previous design research report (superseded by designs_new.md) | Reference only |
-| `supabase_migration_v2.sql` | Complete database schema with RLS, indexes, triggers | All tables + indexes |
-| `mvp_50_database/` | 50 seed recipes in JSON format (recipes, ingredients, instructions) | JSON files for import |
-| `mvp_50_database/README.md` | Data status notes, known quality issues | Import guidance |
+| Document                         | Purpose                                                                   | Key Sections                                                                                                                                                                                                                                                     |
+| -------------------------------- | ------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `mvp-planning-document-final.md` | Full MVP spec: user flows, screens, features, exclusions                  | Entire document                                                                                                                                                                                                                                                  |
+| `mvp-features.md`                | Feature list with scope boundaries                                        | 7 MVP features defined                                                                                                                                                                                                                                           |
+| `designs_new.md`                 | UI/UX design spec: global system, per-screen specs, motion, accessibility | 1️⃣ Global (1-18), 2️⃣ Splash (20-26), 3️⃣ Onboarding (28-36), 4️⃣ Home (38-48), 5️⃣ Search (50-64), 6️⃣ Ingredient Selection (66-83), 7️⃣ Ingredient Results (85-94), 8️⃣ Recipe Detail (96-108), 9️⃣ Favorites (110-117), 🎬 Motion (127-139), 💎 Cultural UX (141-147) |
+| `designs_old.md`                 | Previous design research report (superseded by designs_new.md)            | Reference only                                                                                                                                                                                                                                                   |
+| `supabase_migration_v2.sql`      | Complete database schema with RLS, indexes, triggers                      | All tables + indexes                                                                                                                                                                                                                                             |
+| `mvp_50_database/`               | 50 seed recipes in JSON format (recipes, ingredients, instructions)       | JSON files for import                                                                                                                                                                                                                                            |
+| `mvp_50_database/README.md`      | Data status notes, known quality issues                                   | Import guidance                                                                                                                                                                                                                                                  |
 
 ---
 
 ## Phase 1: Project Setup & Supabase Backend
 
 ### What to implement
+
 1. **Create Flutter project** with proper structure
+
    - Use `flutter create` with org name
    - Set up folder structure: `lib/core/`, `lib/features/`, `lib/shared/`
    - Feature-first architecture: each feature gets its own folder with `data/`, `domain/`, `presentation/` layers
 
 2. **Set up Supabase project**
+
    - Create Supabase project via dashboard
    - Run the migration from `supabase_migration_v2.sql`
    - This creates: `categories`, `recipes`, `ingredients`, `recipe_ingredients`, `recipe_instructions`
@@ -61,12 +67,14 @@
    - Verify all 8 categories are seeded (asosiy_taomlar, sho_rvalar, salatlar, pishiriqlar, shirinliklar, ichimliklar, nonushta, boshqa)
 
 3. **Import seed data**
+
    - Import the 50 recipes from `mvp_50_database/` JSON files into Supabase
    - Order: categories (already in migration) -> ingredients -> recipes -> recipe_ingredients -> recipe_instructions
    - Note: `category_slug` in recipes JSON must be mapped to `category_id` via the `categories` table
    - Note: recipes are `is_published: false` by default — need to set to `true` after review
 
 4. **Add Flutter dependencies**
+
    - `supabase_flutter` — Supabase client
    - `flutter_riverpod` (or `riverpod`) — State management
    - `go_router` — Navigation/routing
@@ -80,11 +88,13 @@
    - No auth setup needed (public read-only access)
 
 ### Documentation references
+
 - Schema: `supabase_migration_v2.sql` (all tables, RLS policies, indexes)
 - Seed data: `mvp_50_database/README.md` + JSON files
 - Flutter Supabase docs: https://supabase.com/docs/reference/dart
 
 ### Verification checklist
+
 - [ ] Flutter project compiles and runs on iOS/Android simulator
 - [ ] Supabase tables created with correct schema (verify via Supabase dashboard)
 - [ ] 50 recipes imported and queryable
@@ -92,6 +102,7 @@
 - [ ] RLS allows public read access (no auth token needed for reads)
 
 ### Anti-pattern guards
+
 - Do NOT set up Supabase Auth — MVP has no user accounts
 - Do NOT use `supabase_flutter` realtime features — not needed for MVP
 - Do NOT create custom API endpoints — use direct table queries via Supabase client
@@ -103,6 +114,7 @@
 ### What to implement
 
 #### A. Data Models (Dart classes)
+
 Create model classes matching the database schema:
 
 1. **`Category`** — id, slug, nameUz, sortOrder
@@ -114,6 +126,7 @@ Create model classes matching the database schema:
 Each model needs: `fromJson()` factory, `toJson()` method. Use strong typing (no `dynamic` or `Object?` abuse).
 
 #### B. Repository Layer
+
 Create repositories for Supabase queries:
 
 1. **`CategoryRepository`** — `getAll()` (sorted by sort_order)
@@ -131,6 +144,7 @@ Create repositories for Supabase queries:
 Reference: `designs_new.md` lines 1-18 (1️⃣ Global UI System)
 
 1. **Color palette** (concrete hex values from design spec):
+
    - `background`: Cream/off-white `#FDF5E6`
    - `primary`: Terracotta/orange `#E07A5F` (CTA buttons, emphasized tab)
    - `secondary`: Saffron yellow `#F2CC8F`
@@ -143,6 +157,7 @@ Reference: `designs_new.md` lines 1-18 (1️⃣ Global UI System)
    - WCAG AA contrast: >= 4.5:1 normal text, >= 3:1 large text
 
 2. **Typography scale** (SF Pro Text iOS / Roboto Android):
+
    - H1 page title: ~34pt, bold
    - H2 section header: ~24pt, bold/medium
    - H3 subsection: ~20pt, semibold
@@ -153,6 +168,7 @@ Reference: `designs_new.md` lines 1-18 (1️⃣ Global UI System)
    - Line height: 1.4-1.6x font size
 
 3. **Spacing** (8-point grid):
+
    - Screen edge padding: 16dp
    - Small gaps: 8dp
    - Section gaps: 24dp
@@ -166,17 +182,20 @@ Reference: `designs_new.md` lines 1-18 (1️⃣ Global UI System)
 6. **Component theme**: Filled or lightly elevated cards, 44pt/48dp touch targets, press feedback 0.96x scale ~100ms
 
 #### D. State Management Setup
+
 - Set up Riverpod providers structure
 - Create base providers for repositories
 - Create state notifiers for each feature area
 
 ### Documentation references
+
 - Global UI System (colors, typography, spacing, components): `designs_new.md` lines 1-18
 - Motion & Animation Principles: `designs_new.md` lines 127-139
 - Cultural & One-handed UX Notes: `designs_new.md` lines 141-147
 - Database schema for models: `supabase_migration_v2.sql`
 
 ### Verification checklist
+
 - [ ] All 5 model classes created with correct types (no `dynamic`)
 - [ ] Repository queries return correct data from Supabase
 - [ ] Theme applied — warm colors visible, typography scale consistent
@@ -184,6 +203,7 @@ Reference: `designs_new.md` lines 1-18 (1️⃣ Global UI System)
 - [ ] Riverpod providers compile and resolve correctly
 
 ### Anti-pattern guards
+
 - Do NOT use `dynamic` or `any` types in models — use explicit Dart types
 - Do NOT hardcode colors/sizes — use theme tokens
 - Do NOT create separate themes for light/dark mode yet — MVP is single theme
@@ -200,6 +220,7 @@ Reference: `designs_new.md` lines 1-18 (1️⃣ Global UI System)
 Reference: `designs_new.md` lines 20-26 (2️⃣ Splash Screen)
 
 **Layout:**
+
 - Fullscreen with app logo centered
 - Background: cream/off-white `#FDF5E6`
 - Logo: subtle fade-in + scale animation (~1.5s duration)
@@ -207,6 +228,7 @@ Reference: `designs_new.md` lines 20-26 (2️⃣ Splash Screen)
 - Optional: loading progress indicator with shimmer effect
 
 **Behavior:**
+
 - Shows on every app launch
 - Duration: ~1.5s animation, then auto-transition
 - First launch -> transition to Onboarding
@@ -218,6 +240,7 @@ Reference: `designs_new.md` lines 20-26 (2️⃣ Splash Screen)
 Reference: `designs_new.md` lines 28-36 (3️⃣ Onboarding)
 
 **Layout:**
+
 - Maximum 3 horizontal swipeable screens (PageView)
 - Each screen: ~40-50% height image/illustration at top, warm Uzbek-themed
 - Below image: title text + brief description
@@ -226,21 +249,25 @@ Reference: `designs_new.md` lines 28-36 (3️⃣ Onboarding)
 - Final screen: "Boshlash" (Start) button instead of skip
 
 **Content suggestions for 3 screens:**
+
 1. Welcome / app purpose (browse recipes)
 2. "Nima pishirsam?" feature introduction (cook from what you have)
 3. Favorites / get started
 
 **Microinteractions** (from designs_new.md):
+
 - Swipe transitions: 300ms ease-out horizontal slide
 - Page content fade-in: 250ms on each page load
 - Pagination dots: animate active state
 
 ### Documentation references
+
 - Splash Screen: `designs_new.md` lines 20-26
 - Onboarding: `designs_new.md` lines 28-36
 - Motion principles: `designs_new.md` lines 127-139
 
 ### Verification checklist
+
 - [ ] Splash screen shows logo with fade/scale animation
 - [ ] Splash transitions to Onboarding on first launch
 - [ ] Splash transitions to Home on subsequent launches
@@ -252,6 +279,7 @@ Reference: `designs_new.md` lines 28-36 (3️⃣ Onboarding)
 - [ ] All text in Uzbek Latin
 
 ### Anti-pattern guards
+
 - Do NOT show onboarding on every launch — only first time
 - Do NOT make onboarding mandatory (skip must always work)
 - Do NOT add more than 3 screens — keep it brief
@@ -264,6 +292,7 @@ Reference: `designs_new.md` lines 28-36 (3️⃣ Onboarding)
 ### What to implement
 
 #### A. Navigation Shell
+
 - Bottom navigation bar with 4 tabs: Bosh sahifa (Home), Qidiruv (Search), Nima pishirsam?, Sevimlilar (Favorites)
 - Use `go_router` with `StatefulShellRoute` for persistent tab state
 - "Nima pishirsam?" tab: centered and visually emphasized with accent color or larger icon
@@ -278,12 +307,14 @@ Reference: `designs_new.md` lines 15 (bottom navigation specs)
 Reference: `designs_new.md` lines 38-48 (4️⃣ Home Screen)
 
 **Layout:**
+
 - Fixed (pinned) top app bar with app name/logo
 - Vertical scroll of category sections
 - Each category: section header (~20pt semibold, 16dp padding) + horizontal carousel of recipe cards
 - 7 visible categories (from database `categories` table, sorted by `sort_order`)
 
 **Recipe Card Component (REUSABLE — used across Home/Search/Favorites):**
+
 - Card dimensions: ~160x200dp, 3:2 aspect ratio
 - 8dp corner radius + light drop shadow (2-4dp elevation)
 - Recipe image (or placeholder if `image_url` is null)
@@ -294,18 +325,21 @@ Reference: `designs_new.md` lines 38-48 (4️⃣ Home Screen)
 - Press feedback: 0.96x scale, ease-out ~100ms
 
 **States to handle:**
+
 - Loading: Skeleton shimmer placeholders (800-1000ms left-to-right glow)
 - Empty category: Hide entire section (don't show empty carousel)
 - Error: Retry prompt
 - Pull-to-refresh: skeleton loader + shimmer (not spinner)
 
 **Microinteractions** (from designs_new.md):
+
 - Card press: scale 0.96x, ~100ms
 - Category title: fade-in from left 150ms
 - Cards: fade/slide from right 200ms
 - Card tap leads to Recipe Detail (push navigation, horizontal slide ~300ms)
 
 ### Documentation references
+
 - Home screen: `designs_new.md` lines 38-48
 - Bottom navigation: `designs_new.md` line 15
 - Card style: `designs_new.md` line 9
@@ -313,6 +347,7 @@ Reference: `designs_new.md` lines 38-48 (4️⃣ Home Screen)
 - Categories from DB: `supabase_migration_v2.sql` (categories table + seed data)
 
 ### Verification checklist
+
 - [ ] Bottom nav shows 4 tabs, "Nima pishirsam?" is visually distinct (centered, accent)
 - [ ] Tab state persists when switching tabs (doesn't rebuild)
 - [ ] Home screen loads categories from Supabase
@@ -326,6 +361,7 @@ Reference: `designs_new.md` lines 38-48 (4️⃣ Home Screen)
 - [ ] All text in Uzbek Latin
 
 ### Anti-pattern guards
+
 - Do NOT use a floating action button for "Nima pishirsam?" — it's a tab destination, not an action
 - Do NOT load all recipes at once — load per category with reasonable limits
 - Do NOT add search icon in the app bar — Search has its own tab
@@ -341,6 +377,7 @@ Reference: `designs_new.md` lines 38-48 (4️⃣ Home Screen)
 Reference: `designs_new.md` lines 96-108 (8️⃣ Recipe Detail)
 
 **Layout (top to bottom):**
+
 1. **Hero image** — full-width, ~40% screen height, 16:9 aspect ratio
    - Parallax scroll effect (image scrolls at different rate than content)
    - Back arrow: top-left, white, overlaid on image
@@ -371,11 +408,13 @@ Reference: `designs_new.md` lines 96-108 (8️⃣ Recipe Detail)
    - Optional: particle/ripple effect (Duolingo-style)
 
 **Special state — Ingredient match highlighting:**
+
 - When navigated from Ingredient Results screen, pass matched ingredient IDs
 - Highlight matched ingredients with soft green background (`#42A67F` tint)
 - Non-matched ingredients displayed normally
 
 **Microinteractions** (from designs_new.md 🎬 Motion section):
+
 - Page transition: horizontal slide ~300ms ease-out
 - Heart toggle: scale/bounce 200ms + fill + light haptic
 - Ingredient check: fade+scale 100-150ms
@@ -383,12 +422,14 @@ Reference: `designs_new.md` lines 96-108 (8️⃣ Recipe Detail)
 - Back swipe: iOS-style swipe-from-left-edge
 
 ### Documentation references
+
 - Recipe Detail: `designs_new.md` lines 96-108
 - Motion & Animation: `designs_new.md` lines 127-139
 - Schema: `supabase_migration_v2.sql` (recipes + recipe_ingredients + recipe_instructions joins)
 - Ingredient grouping: `group_key` field in recipe_ingredients table
 
 ### Verification checklist
+
 - [ ] Detail screen shows all recipe data correctly
 - [ ] Hero image with parallax scroll effect works
 - [ ] Ingredients grouped by group_key when present
@@ -402,6 +443,7 @@ Reference: `designs_new.md` lines 96-108 (8️⃣ Recipe Detail)
 - [ ] Ingredient highlighting works when coming from Ingredient Results
 
 ### Anti-pattern guards
+
 - Do NOT add dynamic serving scaling — explicitly excluded from MVP
 - Do NOT add social sharing buttons — excluded from MVP
 - Do NOT add comments or ratings — excluded from MVP
@@ -416,6 +458,7 @@ Reference: `designs_new.md` lines 96-108 (8️⃣ Recipe Detail)
 Reference: `designs_new.md` lines 50-64 (5️⃣ Search Screen)
 
 **Layout:**
+
 1. **Search field** — top of screen, 16dp padding left/right
    - Back arrow (if navigated) or "x" clear icon left, search icon right
    - Placeholder text: "Retsept nomini yozing..."
@@ -427,11 +470,13 @@ Reference: `designs_new.md` lines 50-64 (5️⃣ Search Screen)
    - Uses trigram similarity search on `title_uz` via Supabase
 
 **States:**
+
 - **Empty input**: Friendly illustration + tip text (e.g., "Retsept nomini yozing va biz topamiz!")
 - **Typing/results**: Live-updating vertical list of matching recipe cards
 - **No results**: "Hech narsa topilmadi" centered ~16-18pt with icon + suggestion to try ingredient search
 
 **Search implementation:**
+
 - Query Supabase using the `idx_recipes_title_uz_trgm` trigram index
 - Use `similarity()` or `ILIKE` with the pg_trgm extension for typo-tolerant search
 - Filter by `is_published = true`
@@ -439,16 +484,19 @@ Reference: `designs_new.md` lines 50-64 (5️⃣ Search Screen)
 - Debounce input to avoid excessive queries
 
 **Microinteractions:**
+
 - Search results appear with subtle fade-in
 - Clear button appears/disappears with short animation
 
 ### Documentation references
+
 - Search screen: `designs_new.md` lines 50-64
 - Trigram index: `supabase_migration_v2.sql` (idx_recipes_title_uz_trgm)
 - Recipe card component: reuse from Phase 4
 - Motion principles: `designs_new.md` lines 127-139
 
 ### Verification checklist
+
 - [ ] Search field has correct placeholder in Uzbek
 - [ ] Live results appear as user types
 - [ ] Typo-tolerant: minor typos still return results (trigram)
@@ -459,6 +507,7 @@ Reference: `designs_new.md` lines 50-64 (5️⃣ Search Screen)
 - [ ] Results only include published recipes
 
 ### Anti-pattern guards
+
 - Do NOT add advanced filters (time, difficulty, cuisine) — deferred to Phase 2+
 - Do NOT use full-text search as the only method — trigram is needed for typo tolerance
 - Do NOT fetch all recipes client-side and filter — use server-side Supabase queries
@@ -476,6 +525,7 @@ This is the core differentiating feature. Two screens: Selection + Results.
 Reference: `designs_new.md` lines 66-83 (6️⃣ Ingredient Selection)
 
 **Layout:**
+
 1. **Title**: "Nima pishirsam?" ~24pt bold, centered
 2. **Typeahead input field** — rounded rectangle, 48dp height, 24dp radius, gray background
    - Placeholder: "+ Masalliq qo'shish"
@@ -500,6 +550,7 @@ Reference: `designs_new.md` lines 66-83 (6️⃣ Ingredient Selection)
 Reference: `designs_new.md` lines 85-94 (7️⃣ Ingredient Results)
 
 **Layout:**
+
 1. **Selected ingredients summary** (optional) — horizontal chip row at top (read-only) with "Tahrirlash" (Edit) button to go back
 2. **Results list** — vertical list of recipe cards (variant), 16dp between cards, 16dp card padding
    - Each card shows:
@@ -511,20 +562,24 @@ Reference: `designs_new.md` lines 85-94 (7️⃣ Ingredient Results)
 **No results state:** "Mos retsept topilmadi. Boshqa masalliqlar qo'shib ko'ring." centered ~18pt
 
 **Match algorithm:**
+
 ```
 Match % = (number of selected ingredients found in recipe) / (total ingredients in recipe) * 100
 ```
+
 - Query: For each recipe, count how many of the user's selected ingredient IDs appear in `recipe_ingredients`
 - This can be done via a Supabase RPC function or client-side calculation
 - Only show recipes with at least 1 match
 - Optional grouping: "Best matches" (>=80%) vs "Possible with purchases" (<80%)
 
 **Navigation from results:**
+
 - Tapping a recipe card navigates to Recipe Detail
 - Pass matched ingredient IDs to Recipe Detail for highlighting (Phase 5 feature)
 - Highlight matching ingredients in green (`#42A67F`)
 
 ### Documentation references
+
 - Ingredient Selection: `designs_new.md` lines 66-83
 - Ingredient Results: `designs_new.md` lines 85-94
 - Ingredient autocomplete index: `supabase_migration_v2.sql` (idx_ingredients_name_uz_trgm)
@@ -533,6 +588,7 @@ Match % = (number of selected ingredients found in recipe) / (total ingredients 
 - Motion principles: `designs_new.md` lines 127-139
 
 ### Verification checklist
+
 - [ ] Typeahead shows ingredient suggestions as user types
 - [ ] Suggestions are typo-tolerant (trigram search)
 - [ ] Selected ingredients appear as chips
@@ -545,6 +601,7 @@ Match % = (number of selected ingredients found in recipe) / (total ingredients 
 - [ ] "Edit" button returns to selection screen with previous selections preserved
 
 ### Anti-pattern guards
+
 - Do NOT implement ingredient scanning or voice input — excluded from MVP
 - Do NOT add ingredient categories/grouping in selection UI — keep it simple typeahead
 - Do NOT calculate matches client-side if recipe count grows — use database query
@@ -559,6 +616,7 @@ Match % = (number of selected ingredients found in recipe) / (total ingredients 
 Reference: `designs_new.md` lines 110-117 (9️⃣ Favorites Screen)
 
 #### A. Local Storage for Favorites
+
 - Store favorite recipe IDs in local storage (SharedPreferences or Hive)
 - No cloud sync, no user account — purely local
 - Operations: add, remove, check if favorited, get all favorite IDs
@@ -566,35 +624,42 @@ Reference: `designs_new.md` lines 110-117 (9️⃣ Favorites Screen)
 #### B. Favorites Screen
 
 **Layout:**
+
 1. **Vertical list** of recipe cards (reuse standard recipe card from Phase 3)
    - Shows all favorited recipes
    - Fetches recipe details from Supabase using stored IDs
 
 **Layout:**
+
 - Top bar: "Sevimlilar" (20pt bold) + back arrow if needed
 - Sorting: most recently added first
 
 **States:**
+
 - **Has favorites**: Scrollable list of recipe cards
 - **Empty state**: "Hali sevimlilar yo'q" (18pt) + subtitle "Yuragingizni bosib retsept qo'shish" + illustration + CTA "Bosh sahifaga o'tish" button
 
 **Interactions:**
+
 - Tap card -> Recipe Detail (push navigation)
 - Remove from favorites: swipe-to-dismiss or long-press, with snackbar "Undo" option
   - Snackbar: 180-240ms enter/exit (from timing scale)
   - Undo timeout: ~4 seconds
 
 #### C. Favorite Toggle Integration
+
 - Heart button on Recipe Detail (Phase 5) writes to local storage
 - Heart button state reflects current favorite status
 - Heart animation: scale/bounce 200ms + fill + light haptic
 
 ### Documentation references
+
 - Favorites screen: `designs_new.md` lines 110-117
 - Motion & Animation: `designs_new.md` lines 127-139
 - Heart toggle: same motion section
 
 ### Verification checklist
+
 - [ ] Favorites persist across app restarts (local storage)
 - [ ] Empty favorites screen shows correct Uzbek message + CTA
 - [ ] Favorited recipes appear with correct data
@@ -603,6 +668,7 @@ Reference: `designs_new.md` lines 110-117 (9️⃣ Favorites Screen)
 - [ ] Heart toggle updates Favorites list immediately
 
 ### Anti-pattern guards
+
 - Do NOT use Supabase for favorites storage — it's local only (no accounts)
 - Do NOT add folders/collections for favorites — MVP is a single flat list
 - Do NOT add sorting/filtering in favorites — just show the list
@@ -618,12 +684,14 @@ Reference: `designs_new.md` lines 110-117 (9️⃣ Favorites Screen)
 Reference: `designs_new.md` lines 127-139 (🎬 Motion & Animation Principles)
 
 **Timing hierarchy:**
+
 - Micro-interactions: <= 150ms (card press, chip add/remove, icon toggle)
 - Screen changes: ~300ms ease-out (horizontal slide for detail, vertical/fade for modals)
 - Exit transitions: slightly faster than entry (reduce perceived latency)
 - Platform default: ~300ms for most transitions
 
 **Specific animations:**
+
 1. **Card press**: 0.95x scale, 100-150ms ease-out
 2. **Button press**: 0.96x scale or ripple, ~100ms
 3. **Page transitions**: horizontal slide for detail, ~300ms ease-out
@@ -668,12 +736,14 @@ Reference: `designs_new.md` lines 141-147 (💎 Cultural & One-handed UX Notes)
 - Cultural trust: subtle Halal badge, minimal functional style
 
 #### E. Performance
+
 - Image caching via `cached_network_image`
 - Debounced search input (300ms)
 - Pagination for long recipe lists (if needed beyond 50)
 - Lazy loading for horizontal carousels
 
 ### Verification checklist
+
 - [ ] All animations follow timing hierarchy (<=150ms micro, ~300ms transitions)
 - [ ] Skeleton shimmer loading visible (800-1000ms glow cycle)
 - [ ] Pull-to-refresh uses skeleton, not spinner
@@ -688,6 +758,7 @@ Reference: `designs_new.md` lines 141-147 (💎 Cultural & One-handed UX Notes)
 - [ ] Primary actions accessible by thumb (bottom of screen)
 
 ### Anti-pattern guards
+
 - Do NOT add complex hero animations that cause jank
 - Do NOT over-animate — keep to the timing hierarchy in designs_new.md
 - Do NOT skip reduced-motion support
@@ -701,6 +772,7 @@ Reference: `designs_new.md` lines 141-147 (💎 Cultural & One-handed UX Notes)
 ### What to implement
 
 1. **End-to-end user flow testing**
+
    - First launch -> Splash -> Onboarding (3 screens) -> Home
    - Second launch -> Splash -> Home (skip onboarding)
    - Browse -> Tap recipe -> View detail -> Save to favorites -> Check favorites
@@ -710,6 +782,7 @@ Reference: `designs_new.md` lines 141-147 (💎 Cultural & One-handed UX Notes)
    - Back navigation: swipe-from-left edge on iOS
 
 2. **Data verification**
+
    - All 50 recipes render correctly
    - All ingredients display with correct amounts/units
    - All instructions numbered and readable
@@ -717,6 +790,7 @@ Reference: `designs_new.md` lines 141-147 (💎 Cultural & One-handed UX Notes)
    - No missing required fields in UI
 
 3. **Device testing**
+
    - Test on iOS simulator (iPhone SE for small screen, iPhone 15 for standard)
    - Test on Android emulator (small + large device)
    - Verify text scaling at 1.0x, 1.5x, 2.0x
@@ -724,6 +798,7 @@ Reference: `designs_new.md` lines 141-147 (💎 Cultural & One-handed UX Notes)
    - Test one-handed reachability (primary actions in thumb zone)
 
 4. **Performance benchmarks**
+
    - App cold start < 3 seconds (including splash animation)
    - Screen transitions smooth (60fps)
    - Search results appear within 500ms of typing
@@ -736,6 +811,7 @@ Reference: `designs_new.md` lines 141-147 (💎 Cultural & One-handed UX Notes)
    - Review all Uzbek text for correctness
 
 ### Verification checklist
+
 - [ ] All 7 user flows work end-to-end without crashes
 - [ ] Splash + Onboarding first-launch flow works
 - [ ] Onboarding is skipped on subsequent launches
@@ -750,20 +826,21 @@ Reference: `designs_new.md` lines 141-147 (💎 Cultural & One-handed UX Notes)
 
 ## Phase Summary
 
-| Phase | Focus | Key Deliverable |
-|-------|-------|----------------|
-| 1 | Project Setup & Supabase Backend | Flutter project + database with 50 recipes |
-| 2 | Data Layer & Design System | Models, repositories, theme (hex colors), state management |
-| 3 | Splash Screen & Onboarding | First-launch experience (3 swipeable screens) |
-| 4 | Navigation Shell & Home Screen | Bottom nav + category carousels + recipe cards |
-| 5 | Recipe Detail Screen | Full recipe view with parallax, ingredient check, favorites |
-| 6 | Search Screen | Live trigram search with results |
-| 7 | Ingredient Selection & Results | Core "Nima pishirsam?" feature |
-| 8 | Favorites Screen & Local Storage | Persistent local favorites |
-| 9 | Polish, Animations & Edge Cases | Motion system, skeleton shimmer, haptics, accessibility |
-| 10 | Final Testing & Release Prep | E2E testing (incl. splash/onboarding), device testing |
+| Phase | Focus                            | Key Deliverable                                             |
+| ----- | -------------------------------- | ----------------------------------------------------------- |
+| 1     | Project Setup & Supabase Backend | Flutter project + database with 50 recipes                  |
+| 2     | Data Layer & Design System       | Models, repositories, theme (hex colors), state management  |
+| 3     | Splash Screen & Onboarding       | First-launch experience (3 swipeable screens)               |
+| 4     | Navigation Shell & Home Screen   | Bottom nav + category carousels + recipe cards              |
+| 5     | Recipe Detail Screen             | Full recipe view with parallax, ingredient check, favorites |
+| 6     | Search Screen                    | Live trigram search with results                            |
+| 7     | Ingredient Selection & Results   | Core "Nima pishirsam?" feature                              |
+| 8     | Favorites Screen & Local Storage | Persistent local favorites                                  |
+| 9     | Polish, Animations & Edge Cases  | Motion system, skeleton shimmer, haptics, accessibility     |
+| 10    | Final Testing & Release Prep     | E2E testing (incl. splash/onboarding), device testing       |
 
 ### Implementation Order Rationale
+
 - Phase 1-2 are foundation (no UI without data + theme)
 - Phase 3 is splash/onboarding (first thing user sees, sets up local storage pattern)
 - Phase 4 establishes navigation shell (all other screens plug into it)
@@ -777,6 +854,7 @@ Reference: `designs_new.md` lines 141-147 (💎 Cultural & One-handed UX Notes)
 ## Database Schema Quick Reference
 
 ### Tables
+
 - **categories** (8 rows): id, slug, name_uz, sort_order
 - **recipes**: id, title_uz, slug, category_id(FK), halal_status, image_url, prep/cook/total_time_min, servings, difficulty, is_published
 - **ingredients**: id, name_uz, group_name
@@ -784,13 +862,16 @@ Reference: `designs_new.md` lines 141-147 (💎 Cultural & One-handed UX Notes)
 - **recipe_instructions**: id, recipe_id(FK), step_number, text_uz, image_url, timer_seconds
 
 ### Key Indexes
+
 - `idx_recipes_title_uz_trgm` — trigram on title_uz (typo-tolerant search)
 - `idx_ingredients_name_uz_trgm` — trigram on name_uz (autocomplete)
 - `idx_recipes_category` — category_id WHERE is_published
 - `idx_ri_ingredient` — ingredient_id (for match queries)
 
 ### Difficulty Values
+
 - `oson` (Easy), `o_rta` (Medium), `qiyin` (Hard)
 
 ### Unit Values
-- g, kg, ml, l, pcs, tbsp, tsp, cup, pinch
+
+- gr, kg, ml, l, dona, "osh qoshiq", "choy qoshiq", "stakan/piyola", "chimdin"
