@@ -8,7 +8,7 @@ MVP 50 RECIPES — CLEANUP REPORT
 ============================================================
 
 📝 Sabzavotli samsa (asosiy_taomlar)
-   ID: 157e6fbd-63fe-4033-addb-226696b1bda4
+   ID: 47a14111-becc-4503-a69f-d87674e05b8a
    Ingredients: 17 | Instructions: 1
    ❌ No image — needs a photo
    ❌ Instructions are a USER COMMENT, not real steps — MUST REWRITE
@@ -19,7 +19,7 @@ MVP 50 RECIPES — CLEANUP REPORT
    ⚠️  No amount for: samsa
 
 📝 Dolma sho'rpa yoki to'ldirilgan bulg'or qalampiri qo'shilgan o'zbek sho'rvasi (asosiy_taomlar)
-   ID: 6097885b-77b9-453d-a92c-d74004534bd8
+   ID: 1b3f8e9e-2240-4d28-9884-0744433a165e
    Ingredients: 20 | Instructions: 9
    ❌ No cooking time
    ❌ No servings count
@@ -43,7 +43,7 @@ MVP 50 RECIPES — CLEANUP REPORT
    ⚠️  No amount for: tuzlangan
 
 📝 Dimlama (asosiy_taomlar)
-   ID: 62334592-21df-4e90-8512-eec5137ac37f
+   ID: d105e680-9f4a-4455-af78-7781526375e2
    Ingredients: 19 | Instructions: 1
    ❌ No image — needs a photo
    ⚠️  Only 1 instruction step — likely needs expansion
@@ -54,7 +54,7 @@ MVP 50 RECIPES — CLEANUP REPORT
    ⚠️  No amount for: koreyscha uslubdagi baqlajon
 
 📝 Video retsepti: samsa "Parmuda" (asosiy_taomlar)
-   ID: 4194ca90-5a05-4fcb-9222-d9ca01bbe6fa
+   ID: c7f2b3ad-71fa-4687-86f1-af1c24d653d4
    Ingredients: 17 | Instructions: 1
    ❌ No image — needs a photo
    ❌ No cooking time
@@ -67,7 +67,7 @@ MVP 50 RECIPES — CLEANUP REPORT
    ⚠️  No amount for: beze va yong'oqlar bilan qobiqli pechene
 
 📝 O'zbek tilida lagman yoki vazhu (asosiy_taomlar)
-   ID: c4b68d75-6519-413a-a16d-bc9e3a651bfe
+   ID: 7c319e65-df59-468e-afe5-1cc3f934bb5c
    Ingredients: 19 | Instructions: 9
    ❌ No cooking time
    ❌ No servings count
@@ -84,7 +84,7 @@ MVP 50 RECIPES — CLEANUP REPORT
    ⚠️  No amount for: toshkentcha lagman yoki "vajdu" tayyor. yoqimli ishtaha!
 
 📝 Bosqichma-bosqich retsept: qovurilgan chuchvara (asosiy_taomlar)
-   ID: 966a178b-9a40-404e-a9a5-4e6a054815b2
+   ID: ae867bb0-86df-4f22-aae5-45182feea854
    Ingredients: 15 | Instructions: 0
    ❌ No image — needs a photo
    ❌ No cooking time
@@ -99,7 +99,7 @@ MVP 50 RECIPES — CLEANUP REPORT
    ⚠️  No amount for: go'sht "konvertlari"
 
 📝 Mastava in Uzbek (asosiy_taomlar)
-   ID: eab9eec3-c5b5-4cb7-b1ad-3546dfa9cd59
+   ID: cd186752-0008-4af9-8479-69f2f8617ea8
    Ingredients: 16 | Instructions: 2
    ❌ No servings count
    ⚠️  No amount for: mol go'shti yoki qo'y go'shti, suyaksiz
@@ -120,7 +120,7 @@ MVP 50 RECIPES — CLEANUP REPORT
    ⚠️  No amount for: suv
 
 📝 Bosqichma-bosqich fotosurat retsepti: pechda katlama (asosiy_taomlar)
-   ID: bc17da53-0124-4cf0-bdbb-d4b70a47ccfb
+   ID: eada16df-a24f-4871-ac0c-1522f6cd135c
    Ingredients: 13 | Instructions: 0
    ❌ No image — needs a photo
    ❌ No cooking time
@@ -134,13 +134,13 @@ MVP 50 RECIPES — CLEANUP REPORT
    ⚠️  No amount for: qo'ziqorinli qaymoqli sho'rva
 
 📝 O'zbek mastavasini qanday pishirish kerak (asosiy_taomlar)
-   ID: eccac2cd-b5d9-434a-87ac-49ebdc6feb15
+   ID: 8d7d1849-b0ea-4243-843d-531b1469a30b
    Ingredients: 16 | Instructions: 13
    ❌ No cooking time
    ❌ No servings count
 
 📝 Katlama (asosiy_taomlar)
-   ID: 7ed16d87-322a-4911-9ab6-d3235633c764
+   ID: 538ef594-9e51-41a2-8086-5b8cd64220d0
    Ingredients: 9 | Instructions: 0
    ❌ No image — needs a photo
    ❌ No cooking time
@@ -151,7 +151,7 @@ MVP 50 RECIPES — CLEANUP REPORT
    ⚠️  No amount for: baqlajon ikrasi
 
 📝 Yengil mastava köfte bilan (asosiy_taomlar)
-   ID: 6eb90df9-c9fd-48f9-a4ed-b4a954053096
+   ID: ed66242f-109f-4048-9559-a02604ffdc5f
    Ingredients: 13 | Instructions: 7
    ❌ No servings count
    ⚠️  No amount for: o'rta kattalikdagi piyoz
@@ -169,7 +169,7 @@ MVP 50 RECIPES — CLEANUP REPORT
    ⚠️  No amount for: smetana yoki katik
 
 📝 Olma bilan qo'y go'shti sho'rva (qo'y go'shti sho'rva) (asosiy_taomlar)
-   ID: 2fa09dfa-9020-4876-9de8-a576624c9015
+   ID: 7a477b08-72ef-4a10-bf85-057558f455cd
    Ingredients: 13 | Instructions: 15
    ❌ No cooking time
    ❌ No servings count
@@ -183,7 +183,7 @@ MVP 50 RECIPES — CLEANUP REPORT
    ⚠️  No amount for: suv
 
 📝 Qo'zi Rogan josh (asosiy_taomlar)
-   ID: 3ca3e011-5537-41bf-970e-16a1d65051c6
+   ID: bb825f7d-dfeb-4a22-aee5-7230d32520d1
    Ingredients: 14 | Instructions: 3
    ❌ No cooking time
    ❌ No servings count
@@ -203,7 +203,7 @@ MVP 50 RECIPES — CLEANUP REPORT
    ⚠️  No amount for: koriander
 
 📝 Qo'y palovi (palov) (asosiy_taomlar)
-   ID: 3393657b-f332-4ffd-b3aa-cd5ff0d2c6f1
+   ID: 7317b3ee-9ebf-4556-8207-1eeb7f390b8e
    Ingredients: 10 | Instructions: 5
    ❌ No cooking time
    ❌ No servings count
@@ -219,7 +219,7 @@ MVP 50 RECIPES — CLEANUP REPORT
    ⚠️  No amount for: petrushka
 
 📝 Tovuqli o'zbek palovi (asosiy_taomlar)
-   ID: 120ac4a7-797c-4624-84fb-6d3461739038
+   ID: 21165977-e6b8-4168-91ed-97286f58f2b8
    Ingredients: 9 | Instructions: 6
    ❌ No cooking time
    ❌ No servings count
@@ -232,7 +232,7 @@ MVP 50 RECIPES — CLEANUP REPORT
    ⚠️  No amount for: qora qalampir
 
 📝 O'zbekistonda Palov indeksi paydo bo'ldi. (asosiy_taomlar)
-   ID: 38bca5e8-6902-46dc-8090-21f0b44edcee
+   ID: 517f58db-1067-463b-ae13-6d6ed1c09a0d
    Ingredients: 9 | Instructions: 7
    ❌ No cooking time
    ❌ No servings count
@@ -247,7 +247,7 @@ MVP 50 RECIPES — CLEANUP REPORT
    ⚠️  No amount for: tuz
 
 📝 Osh (Palov) (asosiy_taomlar)
-   ID: 962dce29-1bad-41fc-b45c-e27e86d0eb1c
+   ID: 9318e844-4ba3-4c56-9a17-7a8435facd1d
    Ingredients: 0 | Instructions: 0
    ❌ No image — needs a photo
    ❌ No cooking time
@@ -256,7 +256,7 @@ MVP 50 RECIPES — CLEANUP REPORT
    ❌ No instructions at all
 
 📝 Lag'mon (asosiy_taomlar)
-   ID: fd23a881-65c6-42b7-9951-3da27f62a3b8
+   ID: a68f3819-4fbf-4e56-aa35-13c1fb27c7df
    Ingredients: 0 | Instructions: 0
    ❌ No image — needs a photo
    ❌ No cooking time
@@ -265,7 +265,7 @@ MVP 50 RECIPES — CLEANUP REPORT
    ❌ No instructions at all
 
 📝 Koshari (asosiy_taomlar)
-   ID: 51f9f309-7c88-4ae5-8d52-14e8befe51eb
+   ID: aa0f13f4-a315-4060-8483-59297de31e86
    Ingredients: 8 | Instructions: 7
    ❌ No cooking time
    ❌ No servings count
@@ -279,7 +279,7 @@ MVP 50 RECIPES — CLEANUP REPORT
    ⚠️  No amount for: o'simlik yog'i
 
 📝 Somsa (asosiy_taomlar)
-   ID: 152258ff-9398-454f-adc0-b2a55e949dd9
+   ID: b9b0dd9d-ec41-4d52-bd5e-0d728ae0d2b4
    Ingredients: 0 | Instructions: 0
    ❌ No image — needs a photo
    ❌ No cooking time
@@ -288,7 +288,7 @@ MVP 50 RECIPES — CLEANUP REPORT
    ❌ No instructions at all
 
 📝 Shurpa (asosiy_taomlar)
-   ID: 93a39b38-cd85-4008-bf72-06210d9b601b
+   ID: aef724d8-0712-4d5c-8ee4-32040c48027f
    Ingredients: 0 | Instructions: 0
    ❌ No image — needs a photo
    ❌ No cooking time
@@ -297,7 +297,7 @@ MVP 50 RECIPES — CLEANUP REPORT
    ❌ No instructions at all
 
 📝 Manti (asosiy_taomlar)
-   ID: c82ce177-046f-4b65-9ca0-cb3716371926
+   ID: d098b1b8-aa77-4dd9-998a-a4584ac877f2
    Ingredients: 0 | Instructions: 0
    ❌ No image — needs a photo
    ❌ No cooking time
@@ -306,7 +306,7 @@ MVP 50 RECIPES — CLEANUP REPORT
    ❌ No instructions at all
 
 📝 Shirinliklar (shirinliklar)
-   ID: 9a289eaf-6c68-41f6-b0e2-608e66bafd07
+   ID: 863bc071-2719-4c30-ae0c-5be6157cea96
    Ingredients: 2 | Instructions: 0
    ❌ No image — needs a photo
    ❌ No cooking time
@@ -317,7 +317,7 @@ MVP 50 RECIPES — CLEANUP REPORT
    ⚠️  No amount for: chia urug'i pudingining 4 xil varianti
 
 📝 Battenberg keki (shirinliklar)
-   ID: 4cf05d9d-688f-4b7e-b6c3-f4a66ffbef80
+   ID: f493b196-8af5-463c-a90a-fc32bf1e4c64
    Ingredients: 12 | Instructions: 6
    ❌ No cooking time
    ❌ No servings count
@@ -335,7 +335,7 @@ MVP 50 RECIPES — CLEANUP REPORT
    ⚠️  No amount for: shakar kukuni
 
 📝 Dziriat (Jazoir bodomli piroglari) (shirinliklar)
-   ID: dc758c67-c0bd-4207-aace-53ae5362fcc8
+   ID: 64f83bd6-9ea7-49a4-927f-bfc5a0aa9b90
    Ingredients: 14 | Instructions: 6
    ❌ No cooking time
    ❌ No servings count
@@ -355,7 +355,7 @@ MVP 50 RECIPES — CLEANUP REPORT
    ⚠️  No amount for: qarag'ay yong'oqlari
 
 📝 Polsha ponchiklari (Pączki) (shirinliklar)
-   ID: 0d077d78-5ea5-474e-be90-1d0a20f79d2f
+   ID: 8f1b6dfd-259c-40e2-9a3c-6f729f457c7d
    Ingredients: 16 | Instructions: 12
    ❌ No cooking time
    ❌ No servings count
@@ -377,7 +377,7 @@ MVP 50 RECIPES — CLEANUP REPORT
    ⚠️  No amount for: bodomlar
 
 📝 Kvæfjord torti "Verdens Beste" (dunyodagi eng yaxshi tort) (shirinliklar)
-   ID: e19d7c07-cde5-4d98-a178-291ca9b6923c
+   ID: 3cd6bee2-9e85-49f4-bc7f-327a3e83a827
    Ingredients: 12 | Instructions: 31
    ❌ No cooking time
    ❌ No servings count
@@ -395,7 +395,7 @@ MVP 50 RECIPES — CLEANUP REPORT
    ⚠️  No amount for: ko'pirtiruvchi krem
 
 📝 Yamayka shirin kartoshka pudingi (asosiy_taomlar)
-   ID: f0655b13-0812-4661-998b-8380ed99d0e5
+   ID: c3c79217-4180-46d2-84df-60698f48ee87
    Ingredients: 11 | Instructions: 4
    ❌ No cooking time
    ❌ No servings count
@@ -412,7 +412,7 @@ MVP 50 RECIPES — CLEANUP REPORT
    ⚠️  No amount for: mayiz
 
 📝 Yopishqoq Toffee Puding Ultimate (shirinliklar)
-   ID: bf978e4d-e9d5-4a53-aa0d-5a34caf41ed2
+   ID: 0208370d-361a-44b2-8c97-f10a9bfad0bc
    Ingredients: 13 | Instructions: 5
    ❌ No cooking time
    ❌ No servings count
@@ -431,7 +431,7 @@ MVP 50 RECIPES — CLEANUP REPORT
    ⚠️  No amount for: qo'shaloq krem
 
 📝 Uzun bo'yli Skoleboller (shirinliklar)
-   ID: 41c5a2b6-3cbe-4861-a4f9-07ae93e6e7d5
+   ID: 34561f21-3b99-4563-9c24-d9bfea7c0f2e
    Ingredients: 13 | Instructions: 8
    ❌ No cooking time
    ❌ No servings count
@@ -450,7 +450,7 @@ MVP 50 RECIPES — CLEANUP REPORT
    ⚠️  No amount for: maydalangan kokos
 
 📝 Ziravorli yong'oqlar, rikotta va shokoladli baklava (shirinliklar)
-   ID: 9debabfb-9540-413d-9ad2-097b399aba2e
+   ID: db95adf3-6cd0-4a37-8943-fa4f8c7cb1a4
    Ingredients: 14 | Instructions: 10
    ❌ No cooking time
    ❌ No servings count
@@ -470,7 +470,7 @@ MVP 50 RECIPES — CLEANUP REPORT
    ⚠️  No amount for: maydalangan pista
 
 📝 Dolchinli nonlar (shirinliklar)
-   ID: acfd5428-8bca-48c9-b763-2c89992b93b0
+   ID: 6211f1e0-b583-4699-901e-bdef7d7c0caf
    Ingredients: 11 | Instructions: 13
    ❌ No cooking time
    ❌ No servings count
@@ -487,7 +487,7 @@ MVP 50 RECIPES — CLEANUP REPORT
    ⚠️  No amount for: dolchin
 
 📝 Dandi keki (shirinliklar)
-   ID: 0d4d8fc5-bc7a-4be4-8287-9e46fe297cd9
+   ID: 44230440-01e6-4a5d-bd71-b786f5409a45
    Ingredients: 13 | Instructions: 8
    ❌ No cooking time
    ❌ No servings count
@@ -506,7 +506,7 @@ MVP 50 RECIPES — CLEANUP REPORT
    ⚠️  No amount for: kaster shakar
 
 📝 Lamingtons (shirinliklar)
-   ID: f90f6c65-f995-4eab-bd22-d225267b8b12
+   ID: 74c7414e-dd5d-40d6-ba9a-85b73f77b797
    Ingredients: 12 | Instructions: 12
    ❌ No cooking time
    ❌ No servings count
@@ -524,7 +524,7 @@ MVP 50 RECIPES — CLEANUP REPORT
    ⚠️  No amount for: kakao kukuni
 
 📝 Piernik (Polsha zanjabilli noni) (shirinliklar)
-   ID: 2a057b8b-e92a-4f4a-b019-d8444076c522
+   ID: 36b2fa61-2697-464b-aad2-1b23ae58bcd2
    Ingredients: 13 | Instructions: 5
    ❌ No cooking time
    ❌ No servings count
@@ -543,7 +543,7 @@ MVP 50 RECIPES — CLEANUP REPORT
    ⚠️  No amount for: qora shokolad
 
 📝 Qulupnayli ravachli pirog (shirinliklar)
-   ID: acdd36fc-e594-4938-a7b6-4c20eb5bfcda
+   ID: 4650dacb-93f6-4c10-bceb-7ba11fd39d90
    Ingredients: 12 | Instructions: 11
    ❌ No cooking time
    ❌ No servings count
@@ -561,7 +561,7 @@ MVP 50 RECIPES — CLEANUP REPORT
    ⚠️  No amount for: sut
 
 📝 Krispy Kreme Donut (shirinliklar)
-   ID: 7684c2a6-1a08-40bf-b0d7-0058b6d1f1f6
+   ID: e264226d-3571-4ceb-b1ae-74bca1d7d3c1
    Ingredients: 12 | Instructions: 4
    ❌ No cooking time
    ❌ No servings count
@@ -579,7 +579,7 @@ MVP 50 RECIPES — CLEANUP REPORT
    ⚠️  No amount for: sariyog'
 
 📝 Sho'rvalar (asosiy_taomlar)
-   ID: 7b1a9f7a-6623-48ab-9853-539990a83994
+   ID: 6742b78c-1489-46de-a1b1-f7f433576bdd
    Ingredients: 3 | Instructions: 0
    ❌ No image — needs a photo
    ❌ No cooking time
@@ -590,7 +590,7 @@ MVP 50 RECIPES — CLEANUP REPORT
    ⚠️  No amount for: chia urug'i pudingining 4 xil varianti
 
 📝 "Chalop" sovuq sho'rva (asosiy_taomlar)
-   ID: 48b163c0-8c2a-4f87-a9ba-b11413c2c042
+   ID: 5202fb5c-ec59-4059-96e7-75c66171cdcf
    Ingredients: 11 | Instructions: 1
    ❌ No image — needs a photo
    ⚠️  Only 1 instruction step — likely needs expansion
@@ -601,7 +601,7 @@ MVP 50 RECIPES — CLEANUP REPORT
    ⚠️  No amount for: bir nechta yashil reyhan novdalari
 
 📝 O'zbekcha mashhurda (rasmlar bilan bosqichma-bosqich retsept) (sho_rvalar)
-   ID: 5d598309-88c1-4b96-85f7-286d841d761f
+   ID: c5398c6a-31b8-4811-b2d3-13abf2bb1007
    Ingredients: 23 | Instructions: 6
    ❌ No servings count
    ⚠️  No amount for: suyakdagi qo'zichoq
@@ -629,7 +629,7 @@ MVP 50 RECIPES — CLEANUP REPORT
    ⚠️  No amount for: sabzini piyozga qo'shing va yana 4-5 daqiqa qovuring.
 
 📝 Mashhurda qaymoqli sho'rva (asosiy_taomlar)
-   ID: 5bf8fe03-93d2-4977-9a88-e676091e3046
+   ID: 41ec3f3b-9cd8-4fbf-b754-21e0b1d4599e
    Ingredients: 16 | Instructions: 0
    ❌ No image — needs a photo
    ❌ No cooking time
@@ -643,7 +643,7 @@ MVP 50 RECIPES — CLEANUP REPORT
    ⚠️  No amount for: sho'rva
 
 📝 Nohut bilan o'zbekcha mohor sho'rva (asosiy_taomlar)
-   ID: 693a137e-9d35-4dc7-8ae2-5315b46ef609
+   ID: 9e5b9d5e-983d-4595-8a99-1698fa8666e6
    Ingredients: 16 | Instructions: 6
    ❌ No servings count
    ⚠️  No amount for: qo'zichoq suyakda bo'lishi kerak
@@ -661,7 +661,7 @@ MVP 50 RECIPES — CLEANUP REPORT
    ⚠️  No amount for: ta'mga ko'ra qora qalampir no'xatlari
 
 📝 Yunoncha avgolemono sho'rvasi köfte va guruch bilan (asosiy_taomlar)
-   ID: 4c91e93e-a6e4-4dd4-824f-19dd8fc23d30
+   ID: badb10c5-433c-47cd-aa1d-ce9c70dd5026
    Ingredients: 9 | Instructions: 21
    ❌ No cooking time
    ❌ No servings count
@@ -671,7 +671,7 @@ MVP 50 RECIPES — CLEANUP REPORT
    ⚠️  No amount for: sho'rvani tuzlang
 
 📝 Tovuq ko'krak sho'rva kartoshka va makaron bilan (asosiy_taomlar)
-   ID: 01186c36-c804-4a13-8063-2575b780de30
+   ID: b0b0a2c2-1962-4d81-896f-0badcf106754
    Ingredients: 12 | Instructions: 11
    ❌ No cooking time
    ❌ No servings count
@@ -687,7 +687,7 @@ MVP 50 RECIPES — CLEANUP REPORT
    ⚠️  No amount for: 0,25 choy qoshiq qora murch
 
 📝 Kartoshka va makkajo'xori bilan Rim tovuq sho'rva (asosiy_taomlar)
-   ID: eedbe68d-2531-42a4-9cad-a25aa12725e6
+   ID: 01d14a7c-b520-4d82-a816-410068eeb432
    Ingredients: 12 | Instructions: 6
    ❌ No cooking time
    ❌ No servings count
@@ -704,7 +704,7 @@ MVP 50 RECIPES — CLEANUP REPORT
    ⚠️  No amount for: ta'mga ko'ra yangi limon bo'laklari
 
 📝 Makkajo'xori sho'rva - o'zbekcha retsept (dumbul sho'rva) (asosiy_taomlar)
-   ID: 65e75fc6-6c31-411d-8c58-8d2907e54083
+   ID: eecbbb19-ce9c-4716-a1a5-b25c75e32c55
    Ingredients: 11 | Instructions: 22
    ❌ No cooking time
    ❌ No servings count
@@ -720,7 +720,7 @@ MVP 50 RECIPES — CLEANUP REPORT
    ⚠️  No amount for: suv
 
 📝 Piyova (o'zbek piyoz sho'rvasi) (asosiy_taomlar)
-   ID: 246fd356-3a49-466f-9281-03f6a5a7f3f1
+   ID: f4bc6c6f-b0d6-4fa1-bfe8-14a5739af7fb
    Ingredients: 10 | Instructions: 9
    ❌ No cooking time
    ❌ No servings count
@@ -734,7 +734,7 @@ MVP 50 RECIPES — CLEANUP REPORT
    ⚠️  No amount for: suv
 
 📝 Zaytun moyi va limon sharbati qo'shilgan Marg'ilon turp salati (ichimliklar)
-   ID: 5879e961-7a81-46b9-9756-2653499336a6
+   ID: 6cc1472b-89e9-485a-a84d-2206e3c82b85
    Ingredients: 5 | Instructions: 1
    ❌ No servings count
    ⚠️  Only 1 instruction step — likely needs expansion

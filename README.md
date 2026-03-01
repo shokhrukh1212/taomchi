@@ -61,3 +61,21 @@ The app now has its visual identity — warm cream background, terracotta orange
 - Riverpod wired: `ProviderScope` wraps app, repository providers (sync), data providers (`FutureProvider` + `.family` for categories, recipes by category, recipe detail)
 - Test screen converted to `ConsumerWidget` using `AsyncValue.when()` — displays categories from Supabase via Riverpod with proper loading/error/data states
 - `flutter analyze lib/` passes with 0 issues
+
+---
+
+### Phase 3 — Splash Screen & Onboarding
+
+**For non-developers:**
+The app now has its first real opening experience. When someone opens the app for the first time, they see a short animated MBP splash screen and then a 3-screen onboarding flow in Uzbek that explains the app's main features. After that first visit, the app remembers it and skips onboarding on the next launches, going straight to the home screen.
+
+**For developers:**
+- GoRouter configured through `MaterialApp.router` with routes for `/`, `/onboarding`, and `/home`
+- Splash screen built as a `StatefulWidget` using `AnimationController`, `FadeTransition`, and `ScaleTransition`
+- Splash flow reads `has_seen_onboarding` from `SharedPreferences` and uses `context.go()` so users cannot navigate back to splash
+- Onboarding implemented as a 3-page `PageView` with `PageController`, Uzbek copy, skip action, next action, and final `Boshlash` CTA
+- Onboarding completion writes `has_seen_onboarding = true` to `SharedPreferences` before routing to home
+- Temporary home route keeps the Supabase category connection visible until the full navigation shell is built in Phase 4
+- Widget tests now cover first launch, repeat launch, skip onboarding, and final onboarding completion
+- `flutter analyze` passes with 0 issues
+- `flutter test` passes with 4 tests

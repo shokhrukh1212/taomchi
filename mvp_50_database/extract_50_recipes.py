@@ -150,6 +150,8 @@ UNIT_MAP = {
     # bunch
     "dasta": "pcs", "bo'lak": "pcs", "пучок": "pcs", "зубчика": "pcs",
     "зубчик": "pcs", "dasta": "pcs", "novda": "pcs",
+    # cloves
+    "chinnigul": "pcs", "chinnigullar": "pcs",
 }
 
 # ============================================
