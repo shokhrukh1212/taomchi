@@ -12,16 +12,16 @@ class Category {
   });
 
   factory Category.fromJson(Map<String, dynamic> json) => Category(
-        id: json['id'] as String,
-        slug: json['slug'] as String,
-        nameUz: json['name_uz'] as String,
-        sortOrder: json['sort_order'] as int? ?? 0,
-      );
+    id: json['id'] as String,
+    slug: json['slug'] as String,
+    nameUz: json['name_uz'] as String,
+    sortOrder: json['sort_order'] as int? ?? 0,
+  );
 
   Map<String, dynamic> toJson() => {
-        'id': id,
-        'slug': slug,
-        'name_uz': nameUz,
-        'sort_order': sortOrder,
-      };
+    'id': id,
+    'slug': slug,
+    'name_uz': nameUz,
+    'sort_order': sortOrder,
+  };
 }

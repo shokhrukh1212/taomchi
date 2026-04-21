@@ -58,6 +58,26 @@ abstract final class AppTheme {
         titleTextStyle: AppTypography.h3,
         iconTheme: IconThemeData(color: AppColors.onSurface),
       ),
+      navigationBarTheme: NavigationBarThemeData(
+        height: AppDimensions.bottomNavHeight,
+        backgroundColor: AppColors.surface,
+        surfaceTintColor: Colors.transparent,
+        indicatorColor: AppColors.primary.withValues(alpha: 0.15),
+        labelBehavior: NavigationDestinationLabelBehavior.onlyShowSelected,
+        labelTextStyle: WidgetStateProperty.resolveWith((states) {
+          final isSelected = states.contains(WidgetState.selected);
+          return AppTypography.tabLabel.copyWith(
+            color: isSelected ? AppColors.primary : AppColors.onSurfaceVariant,
+          );
+        }),
+        iconTheme: WidgetStateProperty.resolveWith((states) {
+          final isSelected = states.contains(WidgetState.selected);
+          return IconThemeData(
+            size: AppDimensions.iconMd,
+            color: isSelected ? AppColors.primary : AppColors.onSurfaceVariant,
+          );
+        }),
+      ),
       bottomNavigationBarTheme: const BottomNavigationBarThemeData(
         backgroundColor: AppColors.surface,
         selectedItemColor: AppColors.primary,

@@ -67,19 +67,19 @@ class Recipe {
   }
 
   Map<String, dynamic> toJson() => {
-        'id': id,
-        'title_uz': titleUz,
-        'slug': slug,
-        'category_id': categoryId,
-        'cuisine': cuisine,
-        'halal_status': halalStatus,
-        'image_url': imageUrl,
-        'prep_time_min': prepTimeMin,
-        'cook_time_min': cookTimeMin,
-        'total_time_min': totalTimeMin,
-        'servings': servings,
-        'difficulty': difficulty,
-        'description_uz': descriptionUz,
-        'is_published': isPublished,
-      };
+    'id': id,
+    'title_uz': titleUz,
+    'slug': slug,
+    'category_id': categoryId,
+    'cuisine': cuisine,
+    'halal_status': halalStatus,
+    'image_url': imageUrl,
+    'prep_time_min': prepTimeMin,
+    'cook_time_min': cookTimeMin,
+    'total_time_min': totalTimeMin,
+    'servings': servings,
+    'difficulty': difficulty,
+    'description_uz': descriptionUz,
+    'is_published': isPublished,
+  };
 }

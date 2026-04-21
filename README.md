@@ -79,3 +79,21 @@ The app now has its first real opening experience. When someone opens the app fo
 - Widget tests now cover first launch, repeat launch, skip onboarding, and final onboarding completion
 - `flutter analyze` passes with 0 issues
 - `flutter test` passes with 4 tests
+
+---
+
+### Phase 4 — Navigation Shell & Home Screen
+
+**For non-developers:**
+The app now has its main navigation shell. A 4-tab bar at the bottom lets people move between Home, Search, "Nima pishirsam?", and Favorites, while keeping each tab's state intact. The Home tab now shows recipe categories as horizontal carousels with cards for each recipe, including image, title, cooking time, and difficulty.
+
+**For developers:**
+- GoRouter now uses `StatefulShellRoute.indexedStack` with 4 persistent branches and independent navigator keys
+- Material 3 `NavigationBar` replaces the temporary single-screen home flow, with the ingredient tab visually emphasized
+- New reusable shared widgets: `RecipeCard`, `SkeletonCard`, `CategoryCarousel`, plus `lib/shared/widgets/widgets.dart` barrel export
+- Home screen implemented as a `ConsumerWidget` driven by `categoriesProvider` and `recipesByCategoryProvider`
+- Loading states use shimmer skeletons, empty categories are hidden, and category sections render as horizontal carousels
+- Pull-to-refresh invalidates category and recipe providers to trigger a full shell-safe reload
+- Recipe cards push to a temporary recipe detail placeholder route via the root navigator, keeping detail off the tab bar
+- Placeholder screens added for Search, Ingredient, and Favorites until Phases 6-8 are implemented
+- `shimmer` added as a dependency for Phase 4 loading states

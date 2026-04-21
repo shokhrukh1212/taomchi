@@ -1,7 +1,7 @@
-# Phase 3: Splash Screen & Onboarding — Implementation Plan
+# Phase 4: Navigation Shell & Home Screen — Implementation Plan
 
 ## Overview
-Build the first-launch experience: an animated splash screen that routes to either onboarding (first launch) or home (subsequent launches), plus a 3-page horizontal swipeable onboarding flow. Also sets up GoRouter navigation for the entire app.
+Build the bottom navigation shell with 4 persistent tabs (Home, Search, Nima pishirsam?, Favorites) using GoRouter's StatefulShellRoute, and implement the Home screen with category carousels and reusable recipe cards.
 
 ---
 
@@ -9,343 +9,645 @@ Build the first-launch experience: an animated splash screen that routes to eith
 
 ### Allowed APIs (verified from subagent research)
 
-**Flutter Animation** (`package:flutter/material.dart`):
-- `AnimationController({duration, vsync})` — drives animation, requires `SingleTickerProviderStateMixin`
-- `CurvedAnimation({parent, curve})` — applies easing curve to controller
-- `Tween<double>(begin, end).animate(curvedAnimation)` — creates value range
-- `FadeTransition({opacity: Animation<double>, child})` — opacity animation widget
-- `ScaleTransition({scale: Animation<double>, child})` — scale animation widget
-- `AnimationStatus.completed` — status to listen for in `addStatusListener`
-- `controller.forward()` — starts animation, `controller.dispose()` — MUST call before `super.dispose()`
+**GoRouter StatefulShellRoute** (`go_router: ^14.8.1` — already in pubspec.yaml):
+- `StatefulShellRoute.indexedStack({required branches, builder})` — shell route with persistent tab state
+- `StatefulShellBranch({required routes, navigatorKey, initialLocation})` — defines each tab
+- `StatefulNavigationShell.goBranch(index, {initialLocation})` — switch tabs programmatically
+- `context.push('/path')` — push detail screens within tab's Navigator
+- `context.go('/path')` — replace navigation stack (for splash→shell transition)
 
-**PageView** (`package:flutter/widgets.dart`):
-- `PageView({controller, onPageChanged, children})` — use `children` for fixed 3 pages (not `.builder`)
-- `PageController({initialPage})` — tracks current page, must `.dispose()`
-- `onPageChanged: (int page) => void` — fires when centered page changes
-- `pageController.nextPage({duration, curve})` — programmatic swipe
+**Flutter Navigation** (`package:flutter/material.dart`):
+- `NavigationBar({destinations, selectedIndex, onDestinationSelected})` — Material 3 bottom nav
+- `NavigationDestination({icon, selectedIcon, label})` — individual tab destination
+- `GlobalKey<NavigatorState>()` — unique key per branch Navigator
 
-**SharedPreferences** (`shared_preferences: ^2.3.4` — already in pubspec.yaml):
-- `SharedPreferences.getInstance()` — async, returns cached instance
-- `prefs.getBool('key')` — returns `bool?` (null if not set)
-- `prefs.setBool('key', true)` — async write
-- Legacy API is fine for MVP (no imminent deprecation)
+**Riverpod Providers** (already in codebase):
+- `categoriesProvider` — `FutureProvider<List<Category>>` returns all categories sorted
+- `recipesByCategoryProvider` — `FutureProvider.family<List<Recipe>, String>` returns recipes per category
+- `categoryRepositoryProvider` — singleton `Provider<CategoryRepository>`
+- `recipeRepositoryProvider` — singleton `Provider<RecipeRepository>`
 
-**GoRouter** (`go_router: ^14.8.1` — already in pubspec.yaml):
-- `GoRouter({initialLocation, routes})` — router configuration
-- `GoRoute({path, builder})` — single route definition
-- `StatefulShellRoute.indexedStack({builder, branches})` — for bottom nav (Phase 4, but routing skeleton set up now)
-- `context.go('/path')` — replaces stack (for splash→onboarding/home, user can't go back)
-- `context.push('/path')` — pushes on stack (for recipe detail, back button works)
-- `state.pathParameters['id']` — extract path params
-- `state.extra` — pass arbitrary data (e.g., matched ingredient IDs)
+**Image Caching** (`cached_network_image: ^3.4.1` — already in pubspec.yaml):
+- `CachedNetworkImage({imageUrl, placeholder, errorWidget, fit, width, height})`
+- Use `BoxFit.cover` for card images
+
+**Theme Tokens** (all verified from codebase):
+- `AppColors.primary` (#E07A5F), `.background` (#FDF5E6), `.onSurface` (#333333)
+- `AppTypography.h2` (24pt bold), `.bodySemibold` (16pt w600), `.caption` (13pt)
+- `AppSpacing.screenEdge` (16dp), `.sectionGap` (24dp), `.cardGap` (8dp)
+- `AppDimensions.recipeCardWidth` (160dp), `.recipeCardHeight` (200dp), `.bottomNavHeight` (56dp), `.radiusCard` (8dp)
+- `AppAnimations.microPress` (100ms), `.scalePress` (0.96), `.pageTransition` (300ms), `.shimmerCycle` (900ms)
 
 ### Anti-Patterns to Prevent
-- Do NOT use `TickerProviderStateMixin` — use `SingleTickerProviderStateMixin` (only 1 controller per screen)
-- Do NOT call `super.dispose()` before `_controller.dispose()` — will trigger assertion error
-- Do NOT use `context.push()` from splash — use `context.go()` to replace stack (no back to splash)
-- Do NOT use `Navigator.pushReplacement` — use GoRouter's `context.go()` instead
-- Do NOT use `redirect` in GoRouter for splash flow — animated splash needs to render first, redirect fires before build
-- Do NOT read `_pageController.page` directly — it returns `null` before first build; track page index via `onPageChanged` instead
-- Do NOT nest GoRouter config inside widgets — define it as a top-level `final` or in a dedicated file
-- Do NOT hardcode colors/sizes — use `AppColors`, `AppTypography`, `AppSpacing`, `AppAnimations`, `AppDimensions` from `core/theme/theme.dart`
-- Do NOT use `MaterialApp` — switch to `MaterialApp.router` when integrating GoRouter
+
+- Do NOT use `BottomNavigationBar` (deprecated) — use `NavigationBar` (Material 3)
+- Do NOT use `ShellRoute` — use `StatefulShellRoute.indexedStack` for persistent tab state
+- Do NOT hardcode colors/sizes — use `AppColors`, `AppTypography`, `AppSpacing`, `AppDimensions`
+- Do NOT load all recipes at once — use `recipesByCategoryProvider(categoryId)` per carousel
+- Do NOT use a floating action button for "Nima pishirsam?" — it's a tab destination
+- Do NOT use spinners for loading — use skeleton shimmer placeholders
+- Do NOT use scrollable tabs in bottom nav (Material Design anti-pattern)
+- Do NOT add `setState()` for tab switching — use `navigationShell.goBranch(index)`
 
 ---
 
-## Sub-phase 3A: GoRouter Setup & App Shell
+## Sub-phase 4A: Add Shimmer Package & Create Shared Widgets Directory
 
 ### What to implement
 
-Create the GoRouter configuration file and convert `MaterialApp` to `MaterialApp.router`. This sets up the routing skeleton for the entire app — splash, onboarding, and placeholder home. Phase 4 will add the `StatefulShellRoute` for bottom navigation.
+Add shimmer package for skeleton loading animations (not currently in pubspec.yaml).
+
+### Files to modify
+
+#### 1. `mbp/pubspec.yaml`
+
+Add under dependencies:
+```yaml
+dependencies:
+  # ... existing deps
+  shimmer: ^3.0.0
+```
+
+Then run `flutter pub get`.
 
 ### Files to create
 
-#### 1. `lib/core/config/router.dart`
+#### 2. `lib/shared/widgets/widgets.dart` (barrel export)
 
 ```dart
-import 'package:flutter/material.dart';
-import 'package:go_router/go_router.dart';
+export 'recipe_card.dart';
+export 'skeleton_card.dart';
+export 'category_carousel.dart';
+```
 
-// Import screens (will be created in 3B and 3C)
-import '../../features/splash/presentation/splash_screen.dart';
-import '../../features/onboarding/presentation/onboarding_screen.dart';
+### Verification
+- [ ] `flutter pub get` completes successfully
+- [ ] `shimmer` package appears in pubspec.lock
+- [ ] `lib/shared/widgets/widgets.dart` exists
 
+---
+
+## Sub-phase 4B: Recipe Card Component
+
+### What to implement
+
+Create a reusable recipe card widget used across Home, Search, Favorites, and Ingredient Results screens.
+
+Reference: `designs_new.md` line 9 (card style), `CLAUDE.md` lines 316-325
+
+### Files to create
+
+#### 1. `lib/shared/widgets/recipe_card.dart`
+
+**Widget type**: `StatefulWidget` (needs animation state for press feedback)
+
+**Props**:
+- `Recipe recipe` — the recipe data to display
+- `VoidCallback? onTap` — callback when card is tapped
+- `double? width` — override default width (160dp)
+- `double? height` — override default height (200dp)
+
+**Layout structure**:
+```
+Card (8dp radius, 2dp elevation)
+  Column
+    ClipRRect (top corners 8dp)
+      CachedNetworkImage (3:2 aspect, BoxFit.cover)
+        - placeholder: Shimmer container
+        - errorWidget: Container with recipe initial or icon
+    Padding (12dp internal)
+      Column
+        Text (title, bodySemibold, max 2 lines, ellipsis)
+        SizedBox (4dp)
+        Row
+          Icon (clock) + Text (cook time, caption)
+          Spacer
+          DifficultyBadge (pill, 8dp radius)
+```
+
+**Press feedback animation**:
+- `GestureDetector` wrapping `AnimatedScale`
+- Scale to 0.96x on tap down, 1.0x on tap up/cancel
+- Duration: `AppAnimations.microPress` (100ms)
+- Curve: `AppAnimations.curveIntro` (easeOut)
+
+**Difficulty badge mapping**:
+- `oson` → "Oson" (green tint)
+- `o_rta` → "O'rta" (yellow tint)
+- `qiyin` → "Qiyin" (orange tint)
+
+### Design values used
+| Token | Value | Source |
+|-------|-------|--------|
+| `AppDimensions.recipeCardWidth` | 160dp | `app_dimensions.dart` |
+| `AppDimensions.recipeCardHeight` | 200dp | `app_dimensions.dart` |
+| `AppDimensions.radiusCard` | 8dp | `app_dimensions.dart` |
+| `AppDimensions.elevationCard` | 2dp | `app_dimensions.dart` |
+| `AppSpacing.cardPadding` | 12dp | `app_spacing.dart` |
+| `AppTypography.bodySemibold` | 16pt w600 | `app_typography.dart` |
+| `AppTypography.caption` | 13pt | `app_typography.dart` |
+| `AppAnimations.microPress` | 100ms | `app_animations.dart` |
+| `AppAnimations.scalePress` | 0.96 | `app_animations.dart` |
+
+### Verification
+- [ ] RecipeCard renders with image, title, cook time, difficulty badge
+- [ ] Press feedback scales card to 0.96x
+- [ ] Placeholder shows when `imageUrl` is null
+- [ ] Title truncates with ellipsis after 2 lines
+- [ ] Card dimensions are 160x200dp
+
+---
+
+## Sub-phase 4C: Skeleton Card Component
+
+### What to implement
+
+Create a skeleton loading placeholder that matches recipe card dimensions for shimmer loading states.
+
+### Files to create
+
+#### 1. `lib/shared/widgets/skeleton_card.dart`
+
+**Widget type**: `StatelessWidget`
+
+**Layout structure** (matches RecipeCard):
+```
+Container (160x200dp, 8dp radius, surface color)
+  Shimmer.fromColors
+    Column
+      Container (image placeholder, 3:2 aspect, gray)
+      Padding (12dp)
+        Column
+          Container (title line 1, 80% width, 16dp height, gray)
+          SizedBox (4dp)
+          Container (title line 2, 60% width, 16dp height, gray)
+          SizedBox (8dp)
+          Row
+            Container (cook time, 50dp width, 12dp height)
+            Spacer
+            Container (badge, 40dp width, 20dp height, pill radius)
+```
+
+**Shimmer configuration**:
+- `baseColor`: `AppColors.disabled.withOpacity(0.3)`
+- `highlightColor`: `AppColors.background`
+- `period`: `AppAnimations.shimmerCycle` (900ms)
+
+### Verification
+- [ ] SkeletonCard matches RecipeCard dimensions (160x200dp)
+- [ ] Shimmer animation cycles left-to-right in 900ms
+- [ ] Multiple SkeletonCards animate in sync (LinkedIn-style)
+
+---
+
+## Sub-phase 4D: Category Carousel Component
+
+### What to implement
+
+Create a horizontal scrolling carousel widget for a single category section.
+
+### Files to create
+
+#### 1. `lib/shared/widgets/category_carousel.dart`
+
+**Widget type**: `ConsumerWidget` (needs Riverpod for recipe data)
+
+**Props**:
+- `Category category` — the category to display
+- `void Function(Recipe recipe)? onRecipeTap` — callback when a recipe card is tapped
+
+**Layout structure**:
+```
+Column
+  Padding (screenEdge horizontal, sectionGap/2 vertical)
+    Text (category.nameUz, AppTypography.h2)
+  SizedBox
+    height: recipeCardHeight (200dp)
+    child: recipesByCategoryProvider(category.id).when(
+      loading: () => ListView.builder(horizontal, 3 skeleton cards)
+      error: (e, _) => Center(Text("Yuklash xatosi"))
+      data: (recipes) => recipes.isEmpty
+        ? SizedBox.shrink() // Hide empty categories
+        : ListView.builder(horizontal, recipe cards)
+    )
+```
+
+**ListView.builder configuration**:
+- `scrollDirection: Axis.horizontal`
+- `padding: EdgeInsets.symmetric(horizontal: AppSpacing.screenEdge)`
+- `itemCount: recipes.length` (or 3 for skeleton)
+- Card separator: `SizedBox(width: AppSpacing.cardGap)` (8dp)
+
+### Design values used
+| Token | Value | Usage |
+|-------|-------|-------|
+| `AppTypography.h2` | 24pt bold | Category title |
+| `AppSpacing.screenEdge` | 16dp | Left/right padding |
+| `AppSpacing.cardGap` | 8dp | Between cards |
+| `AppDimensions.recipeCardHeight` | 200dp | Carousel height |
+
+### Verification
+- [ ] Category title displays in h2 style
+- [ ] Horizontal scroll works smoothly
+- [ ] Loading state shows 3 skeleton cards
+- [ ] Error state shows "Yuklash xatosi" message
+- [ ] Empty categories return `SizedBox.shrink()` (hidden)
+- [ ] Cards have 8dp gap between them
+
+---
+
+## Sub-phase 4E: Navigation Shell with Bottom Nav
+
+### What to implement
+
+Create the navigation shell with Material 3 NavigationBar containing 4 tabs. This replaces the temporary `/home` route.
+
+Reference: `designs_new.md` line 15, `CLAUDE.md` lines 294-301
+
+### Files to create
+
+#### 1. `lib/features/navigation/presentation/navigation_shell.dart`
+
+**Widget type**: `StatelessWidget`
+
+**Props**:
+- `StatefulNavigationShell navigationShell` — from GoRouter builder
+
+**Layout structure**:
+```
+Scaffold
+  body: navigationShell (renders current branch)
+  bottomNavigationBar: NavigationBar
+    height: bottomNavHeight (56dp)
+    backgroundColor: AppColors.surface
+    indicatorColor: AppColors.primary.withOpacity(0.15)
+    selectedIndex: navigationShell.currentIndex
+    onDestinationSelected: (index) => _onTabSelected(index)
+    destinations: [
+      NavigationDestination(icon: home_outlined, selectedIcon: home, label: "Bosh sahifa")
+      NavigationDestination(icon: search_outlined, selectedIcon: search, label: "Qidiruv")
+      NavigationDestination(icon: kitchen_outlined, selectedIcon: kitchen, label: "Nima pishirsam?")
+      NavigationDestination(icon: favorite_outline, selectedIcon: favorite, label: "Sevimlilar")
+    ]
+```
+
+**Tab selection logic**:
+```dart
+void _onTabSelected(int index) {
+  navigationShell.goBranch(
+    index,
+    initialLocation: index == navigationShell.currentIndex, // Pop to root if same tab
+  );
+}
+```
+
+**"Nima pishirsam?" emphasis** (tab index 2):
+- Custom icon container with accent background
+- Or use `Icon` with `color: AppColors.primary` when not selected
+- Implementation detail: Wrap icon in `Container` with pill background
+
+### Design values used
+| Token | Value | Usage |
+|-------|-------|-------|
+| `AppDimensions.bottomNavHeight` | 56dp | Nav bar height |
+| `AppDimensions.iconMd` | 24dp | Tab icons |
+| `AppColors.primary` | #E07A5F | Selected state |
+| `AppColors.onSurfaceVariant` | #666666 | Unselected state |
+| `AppTypography.tabLabel` | 11pt w500 | Tab labels |
+
+### Verification
+- [ ] Bottom nav shows 4 tabs with correct icons
+- [ ] Selected tab has filled icon + label + indicator
+- [ ] Unselected tabs show outline icon only (no label with 4+ tabs)
+- [ ] Tapping tab switches content
+- [ ] Tapping active tab pops to root of that branch
+- [ ] "Nima pishirsam?" tab is visually distinct (centered, accent color)
+
+---
+
+## Sub-phase 4F: Update Router Configuration
+
+### What to implement
+
+Replace the temporary `/home` route with `StatefulShellRoute.indexedStack` containing 4 branches. Keep splash and onboarding routes outside the shell.
+
+### Files to modify
+
+#### 1. `lib/core/config/router.dart`
+
+**Navigator keys** (add at file top):
+```dart
+final _rootNavigatorKey = GlobalKey<NavigatorState>();
+final _homeNavigatorKey = GlobalKey<NavigatorState>();
+final _searchNavigatorKey = GlobalKey<NavigatorState>();
+final _ingredientNavigatorKey = GlobalKey<NavigatorState>();
+final _favoritesNavigatorKey = GlobalKey<NavigatorState>();
+```
+
+**Route structure**:
+```dart
 final appRouter = GoRouter(
   initialLocation: '/',
+  navigatorKey: _rootNavigatorKey,
   routes: [
-    GoRoute(
-      path: '/',
-      builder: (context, state) => const SplashScreen(),
-    ),
-    GoRoute(
-      path: '/onboarding',
-      builder: (context, state) => const OnboardingScreen(),
-    ),
-    GoRoute(
-      path: '/home',
-      builder: (context, state) => const _TempHomeScreen(), // Temp — replaced in Phase 4
+    // Pre-shell routes (splash, onboarding)
+    GoRoute(path: '/', builder: (_, __) => const SplashScreen()),
+    GoRoute(path: '/onboarding', builder: (_, __) => const OnboardingScreen()),
+
+    // Main shell with bottom navigation
+    StatefulShellRoute.indexedStack(
+      builder: (context, state, navigationShell) {
+        return NavigationShell(navigationShell: navigationShell);
+      },
+      branches: [
+        // Tab 0: Home
+        StatefulShellBranch(
+          navigatorKey: _homeNavigatorKey,
+          routes: [
+            GoRoute(
+              path: '/home',
+              builder: (_, __) => const HomeScreen(),
+              routes: [
+                GoRoute(
+                  path: 'recipe/:recipeId',
+                  builder: (_, state) => RecipeDetailScreen(
+                    recipeId: state.pathParameters['recipeId']!,
+                  ),
+                ),
+              ],
+            ),
+          ],
+        ),
+        // Tab 1: Search (placeholder for Phase 6)
+        StatefulShellBranch(
+          navigatorKey: _searchNavigatorKey,
+          routes: [
+            GoRoute(
+              path: '/search',
+              builder: (_, __) => const _PlaceholderScreen(title: 'Qidiruv'),
+            ),
+          ],
+        ),
+        // Tab 2: Ingredient Selection (placeholder for Phase 7)
+        StatefulShellBranch(
+          navigatorKey: _ingredientNavigatorKey,
+          routes: [
+            GoRoute(
+              path: '/ingredient',
+              builder: (_, __) => const _PlaceholderScreen(title: 'Nima pishirsam?'),
+            ),
+          ],
+        ),
+        // Tab 3: Favorites (placeholder for Phase 8)
+        StatefulShellBranch(
+          navigatorKey: _favoritesNavigatorKey,
+          routes: [
+            GoRoute(
+              path: '/favorites',
+              builder: (_, __) => const _PlaceholderScreen(title: 'Sevimlilar'),
+            ),
+          ],
+        ),
+      ],
     ),
   ],
 );
 ```
 
-- Splash at `/` (initial location)
-- `/onboarding` and `/home` as top-level routes
-- `_TempHomeScreen` is a simple placeholder showing "Home — Phase 4" with the categories list from the existing connection test screen
-- Phase 4 replaces `/home` route with `StatefulShellRoute.indexedStack` for bottom navigation
-
-#### 2. Update `lib/main.dart`
-
-- Replace `MaterialApp` with `MaterialApp.router`
-- Add `routerConfig: appRouter`
-- Remove `home:` parameter (GoRouter handles initial screen)
-- Remove `_ConnectionTestScreen` class (replaced by temp home in router file)
-
+**Placeholder screen** (temporary for tabs 1-3):
 ```dart
-class MbpApp extends StatelessWidget {
-  const MbpApp({super.key});
+class _PlaceholderScreen extends StatelessWidget {
+  const _PlaceholderScreen({required this.title});
+  final String title;
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp.router(
-      title: 'MBP',
-      debugShowCheckedModeBanner: false,
-      theme: AppTheme.light,
-      routerConfig: appRouter,
+    return Scaffold(
+      appBar: AppBar(title: Text(title)),
+      body: Center(
+        child: Text('$title — Phase X', style: AppTypography.h2),
+      ),
     );
   }
 }
 ```
 
+**Remove**: Delete `_TempHomeScreen` class (no longer needed).
+
 ### Verification
-- [ ] App compiles and launches — shows splash screen at `/`
-- [ ] `MaterialApp.router` configured with `routerConfig: appRouter`
-- [ ] No `home:` parameter in MaterialApp
+- [ ] Splash → Onboarding (first launch) → Home tab works
+- [ ] Splash → Home tab (subsequent launch) works
+- [ ] Bottom nav appears on home screen
+- [ ] All 4 tabs are tappable and switch content
+- [ ] Tab state persists when switching (scroll position preserved)
+- [ ] Back button does NOT exit app from Home (first tab)
 - [ ] `flutter analyze lib/` passes with 0 issues
 
 ---
 
-## Sub-phase 3B: Splash Screen
+## Sub-phase 4G: Home Screen Implementation
 
 ### What to implement
 
-Reference: `designs_new.md` lines 20-26 (Splash Screen spec)
+Create the main Home screen with vertical scroll of category carousels.
 
-An animated splash screen that shows on every app launch. Logo fades in and scales from 0.8→1.0 over 1.5s, then auto-navigates to onboarding (first launch) or home (subsequent launches).
-
-### Files to create
-
-#### 1. `lib/features/splash/presentation/splash_screen.dart`
-
-**Widget type**: `StatefulWidget` with `SingleTickerProviderStateMixin` (needs `AnimationController`)
-
-**Animation setup** (in `initState`):
-- `AnimationController(duration: AppAnimations.splashDuration, vsync: this)` — 1500ms
-- `CurvedAnimation(parent: controller, curve: AppAnimations.curveIntro)` — `Curves.easeOut`
-- `_fadeAnimation = Tween<double>(begin: 0.0, end: 1.0).animate(curved)`
-- `_scaleAnimation = Tween<double>(begin: AppAnimations.scaleSplashStart, end: 1.0).animate(curved)` — 0.8→1.0
-- `controller.forward()` — starts immediately
-- `controller.addStatusListener` — when `AnimationStatus.completed`, call `_navigateAway()`
-
-**Navigation logic** (`_navigateAway()`):
-```dart
-final prefs = await SharedPreferences.getInstance();
-final hasSeenOnboarding = prefs.getBool('has_seen_onboarding') ?? false;
-if (!mounted) return;
-if (hasSeenOnboarding) {
-  context.go('/home');
-} else {
-  context.go('/onboarding');
-}
-```
-- Uses `context.go()` (replaces stack, no back button to splash)
-- Checks `mounted` after async gap
-
-**Layout**:
-- `Scaffold(backgroundColor: AppColors.background)` — cream `#FDF5E6`
-- `Center` → `FadeTransition` → `ScaleTransition` → logo content
-- Logo: `Text('MBP', style: AppTypography.h1.copyWith(fontSize: 48, color: AppColors.primary))` — terracotta on cream
-
-**Dispose**:
-- `_controller.dispose()` BEFORE `super.dispose()`
-
-### Design values used
-| Token | Value | Source |
-|-------|-------|--------|
-| `AppAnimations.splashDuration` | 1500ms | `app_animations.dart` |
-| `AppAnimations.curveIntro` | `Curves.easeOut` | `app_animations.dart` |
-| `AppAnimations.scaleSplashStart` | 0.8 | `app_animations.dart` |
-| `AppColors.background` | `#FDF5E6` | `app_colors.dart` |
-| `AppColors.primary` | `#E07A5F` | `app_colors.dart` |
-
-### Verification
-- [ ] Splash screen shows "MBP" text fading in + scaling from 0.8→1.0 over 1.5s
-- [ ] After animation completes, navigates to `/onboarding` (first launch — no SharedPreferences flag)
-- [ ] Background is cream `#FDF5E6`, text is terracotta `#E07A5F`
-- [ ] Back button does NOT return to splash (stack replaced via `context.go`)
-- [ ] No jank or dropped frames during animation
-- [ ] `_controller.dispose()` called in `dispose()` before `super.dispose()`
-
----
-
-## Sub-phase 3C: Onboarding Screen
-
-### What to implement
-
-Reference: `designs_new.md` lines 28-36 (Onboarding spec)
-
-A 3-page horizontal swipeable onboarding shown only on first launch. Each page has a placeholder illustration area (~40-50% height), title, and description. Dot indicators at bottom. Skip button on pages 1-2, "Boshlash" (Start) button on page 3.
+Reference: `designs_new.md` lines 38-48, `CLAUDE.md` lines 305-339
 
 ### Files to create
 
-#### 1. `lib/features/onboarding/presentation/onboarding_screen.dart`
+#### 1. `lib/features/home/presentation/home_screen.dart`
 
-**Widget type**: `StatefulWidget` (needs `PageController` + local state for current page)
-
-**State**:
-- `PageController _pageController`
-- `int _currentPage = 0`
-
-**Page content** (3 pages, all Uzbek Latin):
-
-| Page | Title | Description |
-|------|-------|-------------|
-| 1 | "MBP ga xush kelibsiz!" | "Eng mazali o'zbek retseptlarini kashf eting" |
-| 2 | "Nima pishirsam?" | "Uyingizdagi masalliqlar bilan nima tayyorlash mumkinligini bilib oling" |
-| 3 | "Sevimlilaringizni saqlang" | "Yoqqan retseptlarni bir joyga yig'ing" |
+**Widget type**: `ConsumerWidget` (needs Riverpod for category data)
 
 **Layout structure**:
 ```
-SafeArea
-  Column
-    Row (top-right): skip button "O'tkazib yuborish" (hidden on last page)
-    Expanded: PageView (3 pages)
-    DotIndicators row
-    Bottom button: "Keyingisi" (Next) on pages 1-2, "Boshlash" (Start) on page 3
+Scaffold
+  backgroundColor: AppColors.background
+  appBar: AppBar
+    title: Text("MBP", style: h1.copyWith(fontSize: 28))
+    centerTitle: false
+    backgroundColor: AppColors.background
+    elevation: 0
+  body: RefreshIndicator
+    onRefresh: () async {
+      ref.invalidate(categoriesProvider);
+      // Wait for reload
+    }
+    child: categoriesProvider.when(
+      loading: () => _buildSkeletonHome()
+      error: (e, _) => _buildErrorState(e, ref)
+      data: (categories) => _buildCategoryList(categories)
+    )
 ```
 
-**Each onboarding page layout**:
-```
-Column (centered)
-  Spacer(flex: 2)
-  Placeholder container (~200x200, secondary color tint, rounded, icon)
-  Spacer(flex: 1)
-  Title text (AppTypography.h2, AppColors.onSurface, center)
-  SizedBox(height: AppSpacing.lg)  — 16dp
-  Description text (AppTypography.body, AppColors.onSurfaceVariant, center)
-  Spacer(flex: 2)
-```
-
-**Dot indicators**:
-- Custom widget using `AnimatedContainer`
-- Active: width 24dp, `AppColors.primary`
-- Inactive: width 8dp, `AppColors.disabled`
-- Height: 8dp, borderRadius: 4dp
-- Transition: 200ms (use `AppAnimations.heartToggle` — 200ms)
-- Horizontal margin: 4dp between dots
-
-**Skip button**:
-- Top-right, `TextButton`, text: "O'tkazib yuborish"
-- Touch target: min 44x44dp
-- Calls `_completeOnboarding()`
-
-**"Boshlash" / "Keyingisi" buttons**:
-- Full-width, 48dp height, pill radius
-- "Boshlash" uses `ElevatedButton` (terracotta primary, white text) — on last page
-- "Keyingisi" uses `OutlinedButton` — on pages 1-2, calls `_pageController.nextPage(duration: AppAnimations.onboardingSwipe, curve: AppAnimations.curveIntro)` — 300ms easeOut
-
-**Complete onboarding** (`_completeOnboarding()`):
+**Category list builder**:
 ```dart
-final prefs = await SharedPreferences.getInstance();
-await prefs.setBool('has_seen_onboarding', true);
-if (!mounted) return;
-context.go('/home');
+Widget _buildCategoryList(List<Category> categories) {
+  // Filter out empty categories happens in CategoryCarousel
+  return ListView.separated(
+    padding: EdgeInsets.only(
+      top: AppSpacing.lg,
+      bottom: AppSpacing.xxl, // Extra space for bottom nav
+    ),
+    itemCount: categories.length,
+    separatorBuilder: (_, __) => SizedBox(height: AppSpacing.sectionGap),
+    itemBuilder: (context, index) => CategoryCarousel(
+      category: categories[index],
+      onRecipeTap: (recipe) => context.push('/home/recipe/${recipe.id}'),
+    ),
+  );
+}
 ```
 
-**Dispose**: `_pageController.dispose()`
+**Skeleton loading state**:
+```dart
+Widget _buildSkeletonHome() {
+  return ListView.builder(
+    itemCount: 4, // Show 4 skeleton categories
+    itemBuilder: (_, __) => Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        // Skeleton category title
+        Padding(
+          padding: EdgeInsets.all(AppSpacing.screenEdge),
+          child: Shimmer.fromColors(
+            child: Container(width: 120, height: 24, color: Colors.white),
+          ),
+        ),
+        // Skeleton carousel
+        SizedBox(
+          height: AppDimensions.recipeCardHeight,
+          child: ListView.builder(
+            scrollDirection: Axis.horizontal,
+            itemCount: 3,
+            itemBuilder: (_, __) => Padding(
+              padding: EdgeInsets.only(left: AppSpacing.screenEdge),
+              child: SkeletonCard(),
+            ),
+          ),
+        ),
+        SizedBox(height: AppSpacing.sectionGap),
+      ],
+    ),
+  );
+}
+```
+
+**Error state**:
+```dart
+Widget _buildErrorState(Object error, WidgetRef ref) {
+  return Center(
+    child: Column(
+      mainAxisAlignment: MainAxisAlignment.center,
+      children: [
+        Icon(Icons.error_outline, size: 48, color: AppColors.error),
+        SizedBox(height: AppSpacing.lg),
+        Text("Ma'lumotlarni yuklashda xatolik", style: AppTypography.body),
+        SizedBox(height: AppSpacing.lg),
+        ElevatedButton(
+          onPressed: () => ref.invalidate(categoriesProvider),
+          child: Text("Qayta urinish"),
+        ),
+      ],
+    ),
+  );
+}
+```
 
 ### Design values used
-| Token | Value | Source |
-|-------|-------|--------|
-| `AppAnimations.onboardingSwipe` | 300ms | `app_animations.dart` |
-| `AppAnimations.contentFadeIn` | 250ms | `app_animations.dart` |
-| `AppAnimations.curveIntro` | `Curves.easeOut` | `app_animations.dart` |
-| `AppColors.primary` | `#E07A5F` | `app_colors.dart` — active dot, start button |
-| `AppColors.disabled` | `#CCCCCC` | `app_colors.dart` — inactive dots |
-| `AppColors.background` | `#FDF5E6` | `app_colors.dart` — screen bg |
-| `AppColors.secondary` | `#F2CC8F` | `app_colors.dart` — placeholder tint |
-| `AppTypography.h2` | 24pt bold | `app_typography.dart` — page titles |
-| `AppTypography.body` | 17pt normal | `app_typography.dart` — descriptions |
-| `AppSpacing.lg` | 16dp | `app_spacing.dart` — screen edge, gaps |
-| `AppSpacing.xl` | 24dp | `app_spacing.dart` — section gaps |
-| `AppDimensions.buttonHeight` | 48dp | `app_dimensions.dart` — button height |
-| `AppDimensions.touchTargetMin` | 44dp | `app_dimensions.dart` — skip button |
+| Token | Value | Usage |
+|-------|-------|-------|
+| `AppColors.background` | #FDF5E6 | Screen background |
+| `AppTypography.h1` | 34pt bold | App title (scaled to 28pt) |
+| `AppSpacing.sectionGap` | 24dp | Between category sections |
+| `AppSpacing.screenEdge` | 16dp | Horizontal padding |
+| `AppSpacing.xxl` | 32dp | Bottom padding for nav clearance |
 
 ### Verification
-- [ ] Onboarding shows 3 swipeable pages
-- [ ] Each page shows placeholder illustration + title + description in Uzbek Latin
-- [ ] Swipe transitions are smooth (300ms easeOut)
-- [ ] Dot indicators update on page change (active = terracotta wide, inactive = gray narrow)
-- [ ] Skip button visible on pages 1-2, hidden on page 3
-- [ ] "Boshlash" button on page 3 navigates to `/home`
-- [ ] Skip button on pages 1-2 also navigates to `/home`
-- [ ] `has_seen_onboarding` flag written to SharedPreferences
-- [ ] `_pageController.dispose()` called in `dispose()`
+- [ ] Home screen loads categories from Supabase
+- [ ] Each category displays as horizontal carousel
+- [ ] Empty categories are hidden (not shown)
+- [ ] Pull-to-refresh triggers skeleton reload
+- [ ] Error state shows retry button
+- [ ] Tapping recipe card navigates to detail (Phase 5 placeholder)
+- [ ] Vertical scroll works smoothly
+- [ ] App bar shows "MBP" title
+- [ ] All text in Uzbek Latin
 
 ---
 
-## Sub-phase 3D: First-Launch Detection & Flow Verification
+## Sub-phase 4H: Flow Verification
 
 ### What to verify
 
-The complete splash → onboarding → home flow:
+Complete end-to-end testing of the navigation flow:
 
-1. **First launch** (no SharedPreferences flag):
-   - App starts → Splash screen shows with fade+scale animation (1.5s)
-   - Animation completes → navigates to Onboarding
-   - User swipes through 3 pages or taps skip
-   - Completes onboarding → `has_seen_onboarding = true` saved → navigates to Home
+1. **First launch flow**:
+   - App starts → Splash (1.5s) → Onboarding (3 pages) → Home tab
+   - `has_seen_onboarding` flag saved
 
-2. **Subsequent launch** (flag exists):
-   - App starts → Splash screen shows with fade+scale animation (1.5s)
-   - Animation completes → navigates directly to Home (skips onboarding)
+2. **Subsequent launch flow**:
+   - App starts → Splash (1.5s) → Home tab (skip onboarding)
 
-3. **Edge cases**:
-   - Back button on onboarding does NOT return to splash
-   - Back button on home does NOT return to splash or onboarding
-   - Skip button works from any onboarding page
-   - "Boshlash" button only on last page
+3. **Navigation shell behavior**:
+   - All 4 tabs switch correctly
+   - Tab state persists (scroll position, form input if any)
+   - Tapping active tab pops to root
+   - Back button does not exit app from Home
 
-### How to test the first-launch flow again
-- Clear SharedPreferences: either uninstall/reinstall the app on simulator, or add a temporary debug button
+4. **Home screen functionality**:
+   - Categories load from Supabase
+   - Horizontal carousels scroll smoothly
+   - Recipe cards display: image, title, cook time, difficulty
+   - Pull-to-refresh triggers reload
+   - Error state shows retry option
+   - Empty categories are hidden
+
+5. **Recipe card interactions**:
+   - Press scales to 0.96x
+   - Tap navigates to detail (placeholder for now)
+
+### Edge cases to test:
+- [ ] Network error on category load → Error state → Retry works
+- [ ] Empty database → Shows empty state or "Hali retseptlar yo'q"
+- [ ] Image load failure → Placeholder icon shown
+- [ ] Very long recipe title → Truncates with ellipsis after 2 lines
+- [ ] Rotating device (if portrait lock not set)
 
 ### Verification
 - [ ] First launch: Splash → Onboarding → Home (complete flow)
 - [ ] Second launch: Splash → Home (onboarding skipped)
-- [ ] Back button never returns to splash or onboarding
+- [ ] All 4 bottom nav tabs work
+- [ ] Home screen shows category carousels with recipe cards
+- [ ] Recipe card press feedback works (0.96x scale)
+- [ ] Pull-to-refresh shows skeleton shimmer (not spinner)
+- [ ] Back button behavior correct (stays in app)
 - [ ] All animations use design system tokens (no hardcoded values)
 - [ ] All text in Uzbek Latin (no English leaked)
 - [ ] `flutter analyze lib/` passes with 0 issues
 
 ---
 
-## Sub-phase 3E: Update README.md
+## Sub-phase 4I: Update README.md
 
 ### What to add
 
-Append Phase 3 changelog to README.md following the existing format (developer + non-developer sections).
+Append Phase 4 changelog to README.md following the existing format.
 
 **For non-developers:**
-The app now has its first real user experience. When you open the app for the first time, you see a brief animated logo, then a 3-screen welcome tour introducing the app's main features — all in Uzbek. On your second visit, the app skips the welcome and goes straight to the main screen. Navigation between screens is now handled by a proper routing system.
+The app now has its main navigation structure. A bottom bar with 4 tabs lets you switch between Home (recipe browsing), Search, "Nima pishirsam?" (ingredient-based discovery), and Favorites. The Home tab displays recipe categories as horizontal scrollable carousels — each category shows recipe cards with images, titles, cooking times, and difficulty badges. The app remembers which tab you were on and your scroll position when switching between tabs.
 
 **For developers:**
-- GoRouter configured with `MaterialApp.router` — replaces direct `home:` widget
-- Routes: `/` (splash), `/onboarding`, `/home` (temp placeholder for Phase 4 shell)
-- Splash screen: `StatefulWidget` + `SingleTickerProviderStateMixin`, `FadeTransition` + `ScaleTransition` (0.8→1.0 scale, 1.5s, easeOut)
-- Onboarding: 3-page `PageView` with `PageController`, custom dot indicators via `AnimatedContainer`
-- First-launch detection: `SharedPreferences.getBool('has_seen_onboarding')` — splash reads, onboarding writes
-- Navigation: `context.go()` for splash→onboarding/home (replaces stack, no back to splash)
-- All visual values from design system tokens (`AppColors`, `AppTypography`, `AppSpacing`, `AppAnimations`)
+- GoRouter `StatefulShellRoute.indexedStack` provides persistent tab navigation with 4 branches
+- Each branch has its own `GlobalKey<NavigatorState>` for independent navigation stacks
+- `NavigationBar` (Material 3) replaces deprecated `BottomNavigationBar`
+- Home screen uses `ConsumerWidget` with `categoriesProvider` and `recipesByCategoryProvider`
+- `RefreshIndicator` with provider invalidation triggers skeleton shimmer reload
+- Reusable components created: `RecipeCard`, `SkeletonCard`, `CategoryCarousel`
+- Shimmer package added for loading animations (900ms cycle)
+- Press feedback via `AnimatedScale` (0.96x, 100ms, easeOut)
+- Empty categories hidden via `SizedBox.shrink()`
+- Placeholder screens for Search, Ingredient, Favorites (Phases 6-8)
 - `flutter analyze lib/` passes with 0 issues
 
 ---
@@ -353,32 +655,85 @@ The app now has its first real user experience. When you open the app for the fi
 ## Execution Order
 
 | Step | Sub-phase | Depends on | Deliverable |
-|------|-----------|-----------|-------------|
-| 1 | 3A | Phase 2 (done) | GoRouter config + `MaterialApp.router` |
-| 2 | 3B | 3A | Splash screen with animation + navigation logic |
-| 3 | 3C | 3A | Onboarding screen with PageView + SharedPreferences |
-| 4 | 3D | 3B + 3C | Full flow verification (first launch + subsequent) |
-| 5 | 3E | 3D | README.md updated with Phase 3 changelog |
+|------|-----------|------------|-------------|
+| 1 | 4A | Phase 3 (done) | Shimmer package + widgets directory |
+| 2 | 4B | 4A | RecipeCard component |
+| 3 | 4C | 4A | SkeletonCard component |
+| 4 | 4D | 4B, 4C | CategoryCarousel component |
+| 5 | 4E | — | NavigationShell widget |
+| 6 | 4F | 4D, 4E | Updated router with StatefulShellRoute |
+| 7 | 4G | 4D, 4F | HomeScreen implementation |
+| 8 | 4H | 4G | Full flow verification |
+| 9 | 4I | 4H | README.md updated |
 
-**Not parallelizable**: Each step depends on the previous. 3B and 3C both need the router from 3A. 3D needs both screens. 3E needs verified results.
+**Parallelization notes:**
+- 4B, 4C can be done in parallel (both depend only on 4A)
+- 4E can be done in parallel with 4B, 4C, 4D
+- 4D needs 4B, 4C (uses both components)
+- 4F needs 4D, 4E (integrates carousel and shell)
+- 4G, 4H, 4I are sequential
 
 ---
 
 ## Files Created/Modified Summary
 
-### New files (3):
+### New files (7):
 ```
-lib/core/config/router.dart
-lib/features/splash/presentation/splash_screen.dart
-lib/features/onboarding/presentation/onboarding_screen.dart
-```
-
-### Modified files (2):
-```
-lib/main.dart  — MaterialApp → MaterialApp.router + routerConfig
-README.md      — Phase 3 changelog appended
+lib/shared/widgets/widgets.dart           — Barrel export
+lib/shared/widgets/recipe_card.dart       — Reusable recipe card
+lib/shared/widgets/skeleton_card.dart     — Shimmer loading placeholder
+lib/shared/widgets/category_carousel.dart — Horizontal carousel per category
+lib/features/navigation/presentation/navigation_shell.dart — Bottom nav shell
+lib/features/home/presentation/home_screen.dart — Home screen with carousels
 ```
 
-### No new dependencies needed
-- `go_router`, `shared_preferences` already in pubspec.yaml
-- `AnimationController`, `FadeTransition`, `ScaleTransition`, `PageView` all from Flutter SDK
+### Modified files (3):
+```
+mbp/pubspec.yaml           — Add shimmer package
+lib/core/config/router.dart — StatefulShellRoute + branches
+README.md                   — Phase 4 changelog
+```
+
+### New dependencies:
+```yaml
+shimmer: ^3.0.0
+```
+
+---
+
+## Quick Reference: Theme Tokens for Phase 4
+
+### Colors
+- `AppColors.background` (#FDF5E6) — screen backgrounds
+- `AppColors.primary` (#E07A5F) — selected tab, buttons
+- `AppColors.surface` (#FFFFFF) — cards, nav bar
+- `AppColors.onSurface` (#333333) — primary text
+- `AppColors.onSurfaceVariant` (#666666) — secondary text
+- `AppColors.disabled` (#CCCCCC) — skeleton base color
+
+### Typography
+- `AppTypography.h1` (34pt bold) — "MBP" app title
+- `AppTypography.h2` (24pt bold) — category headers
+- `AppTypography.bodySemibold` (16pt w600) — recipe card titles
+- `AppTypography.caption` (13pt) — cook time, metadata
+- `AppTypography.tabLabel` (11pt w500) — bottom nav labels
+
+### Spacing
+- `AppSpacing.screenEdge` (16dp) — horizontal margins
+- `AppSpacing.sectionGap` (24dp) — between categories
+- `AppSpacing.cardGap` (8dp) — between cards
+- `AppSpacing.cardPadding` (12dp) — inside cards
+
+### Dimensions
+- `AppDimensions.recipeCardWidth` (160dp)
+- `AppDimensions.recipeCardHeight` (200dp)
+- `AppDimensions.bottomNavHeight` (56dp)
+- `AppDimensions.radiusCard` (8dp)
+- `AppDimensions.elevationCard` (2dp)
+
+### Animations
+- `AppAnimations.microPress` (100ms) — card press
+- `AppAnimations.scalePress` (0.96) — press scale factor
+- `AppAnimations.shimmerCycle` (900ms) — skeleton animation
+- `AppAnimations.pageTransition` (300ms) — screen transitions
+- `AppAnimations.curveIntro` (easeOut) — animation curve
