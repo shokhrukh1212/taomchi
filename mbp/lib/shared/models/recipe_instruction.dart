@@ -26,11 +26,11 @@ class RecipeInstruction {
       );
 
   Map<String, dynamic> toJson() => {
-        'id': id,
-        'recipe_id': recipeId,
-        'step_number': stepNumber,
-        'text_uz': textUz,
-        'image_url': imageUrl,
-        'timer_seconds': timerSeconds,
-      };
+    'id': id,
+    'recipe_id': recipeId,
+    'step_number': stepNumber,
+    'text_uz': textUz,
+    'image_url': imageUrl,
+    'timer_seconds': timerSeconds,
+  };
 }

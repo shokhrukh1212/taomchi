@@ -191,11 +191,7 @@ class _OnboardingPage extends StatelessWidget {
               color: AppColors.secondary.withValues(alpha: 0.3),
               borderRadius: BorderRadius.circular(AppDimensions.radiusChip),
             ),
-            child: Icon(
-              data.icon,
-              size: 80,
-              color: AppColors.primary,
-            ),
+            child: Icon(data.icon, size: 80, color: AppColors.primary),
           ),
 
           const Spacer(),

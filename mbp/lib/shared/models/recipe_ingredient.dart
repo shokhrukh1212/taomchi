@@ -38,15 +38,15 @@ class RecipeIngredient {
       );
 
   Map<String, dynamic> toJson() => {
-        'id': id,
-        'recipe_id': recipeId,
-        'ingredient_id': ingredientId,
-        'group_key': groupKey,
-        'amount': amount,
-        'unit': unit,
-        'display_name_uz': displayNameUz,
-        'note_uz': noteUz,
-        'sort_order': sortOrder,
-        'is_optional': isOptional,
-      };
+    'id': id,
+    'recipe_id': recipeId,
+    'ingredient_id': ingredientId,
+    'group_key': groupKey,
+    'amount': amount,
+    'unit': unit,
+    'display_name_uz': displayNameUz,
+    'note_uz': noteUz,
+    'sort_order': sortOrder,
+    'is_optional': isOptional,
+  };
 }
